@@ -1,37 +1,32 @@
 {
   "ticker": "BRIS",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.08,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 2,
-    "negatif": 1,
-    "netral": 3,
+    "positif": 1,
+    "negatif": 0,
+    "netral": 5,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Analis Jagokan Saham BMRI di Tengah Tantangan Likuiditas Bank Pelat Merah pada 2027",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWdqcFg5SF9zVEhUeXBnbDlMWnlXdnJGdFFEZ0NRdlRla2M2RThJVXJUWG1HSGpBOGdvdUhKQnBxaU5rRXY5ZGtSdmJKLVZORWhjOFJJOGZWZE5Pa3AyZ3NtQ0Qwa0hLVWVyTTJUMDM5WDlEWFZDZ0F6eXp5NDVlemhSSENiaFNzRjEwMXpDMmlwVmVVTWdzM1hTSUNpaUJfTTB1dnVtSzVzYlFFOGFGT3BDM3BXTzVi?oc=5",
-      "pub_date": "Fri, 27 Nov 2026 06:15:24 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "merah"
-      ]
+      "title": "BEI Rombak Konstituen Lima Indeks Saham Syariah",
+      "source": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13aHNZa19ONEJqQTYzVm1FZUpIYUtaNUFYYVE1VGVwNFdJRW5RaVVtMjdxdl9PVFNpTElVa0h3U0lyTHVPRmFrbk5obTI5Vk5KX1A4bXJxQzBjNm9GNDVJZg?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 12:45:11 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
-      "title": "Laba BRIS Naik 10%, Rekomendasi Buy Target Harga Rp2.450",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmtFNFJUSzMtOEl2WE9NVFpHSVFabmpueHNRLVQtajlvS2RWendSS1ctaFV0TFBoaXdORkVVdmk1eEhqRXlHcGJOMzJVLVNoTTFYWGJ5Q1h1czh5a1hxMzFHcFVJQlk3elJsTGZBcWhJR1NNTDZyS25vNHhBc0VKNlFPdVZxWVlUQlJaRjNzbXduYVA2NWplRnJGSFZZVWRzeTVz?oc=5",
-      "pub_date": "Tue, 24 Nov 2026 08:17:18 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "laba",
-        "buy"
-      ]
+      "title": "BEI Rombak Indeks Saham Syariah, Analis Jagokan Saham Tambang hingga Otomotif",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFM1NHdVb0otV3VBXy10UVMwZkdtbnBNbkR4QWZaMDJvMTZ5cE1SR0NuQXVOZGVxaXNUemFwTnhoWXRqTWx6cWhhSkNtNDlCMFRXam5WaXVoT00wNlFyYWRnN0JZLVNiSVM2amtLN2pUMzFUVGNBazd4M2dsRmUwXzBwVTEyZFpJRHFrbm5NQWVDcnphV3R0QjlhUEt6d3JRX1Vrbm5nMFcxdS1HeVJqVlB30gGqAUFVX3lxTE1UYTFKRkxoWFVDY1puQ1dqMGhkMVNTakVsOE9aS2dQWFdBVGdjN0wxeU9xNXF5NGR4T1g5NWxVNHRtNUo4Y2NKZGR6MVNpNmdCTnFweVlPMUd6S01Ndm1LaFZRT0xuYkt2Sm9Mdy1zeEZHSXhjNlc1QzhJQmI1V29EblZld3NRYW9PRXl0bEgzX1hhbXYtc3Y5bEpBNThlWE9NWm1hbEdxb3lB?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 12:17:12 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
       "title": "Rights Issue BRIS: Kapan, Berapa Harganya & Apakah Saham Terdilusi?",
@@ -43,10 +38,21 @@
       "keywords": []
     },
     {
-      "title": "Rights Issue, BSI (BRIS) Mau Terbitkan 6,8 Miliar Saham",
+      "title": "IHSG Sesi I Ditutup Menguat 0,97%, Tapi Asing Lepas 10 Saham Ini",
       "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVlXcTRLLUJDSUNTejliRHVUM0dpZkVPZl82OWtGWGxfLVQ4MUo5dXdUdnFscjBkX2RNU2NpUWVGREZCQVZhTW5vMVc3ZG5SRnlsWFFGcXRUQXd6bEFDbVRWdjg2M2hRTURRNHNOU2plZnQ2Z0p6LUZvY3pKcUNYbWtXMVBuYUJsdDVvaFppczFRUW13UnhZR1VHQUZWdkwzNlI4aEdoV005MWxXVVpHM05RY1VCd9IBuwFBVV95cUxPV1d5T2VuM1VOMExYc1QwMWJMTm44RUJuU0VESlBmb2NNbEtVbkpvV0daNVg5eXVDZ1duaFVZWVl3eFVYRnlSVEJDSHFTeFdsYkU3YVVYNXR1WVpVUkREMHN3azlvUS1QbEVTaTE5dUhRMUttTWkwek5xX0tqQzFKWUtMa3lfUzluWVpmR3hackhWRlZSSlVJOU1rSHZfOTdvUlNjekVTT3V4b0lCV2FNVXlsalVfY2tOOGtJ?oc=5",
-      "pub_date": "Thu, 26 Nov 2026 03:05:37 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTzRyTFlYaHV5UE1Za2xpdHA5VFRZNjF5eVd4NFhPOEt6RnJPWEh5bUtBelBGMmY2LUNQNmc1blhSLUtnYkJzZGM2WkFWM2E3Qmk1b1l0LWJUSFR1dWI0Ry1aeDFodnZpazJtSjQwUkRFN0lVdXMxcHE4aVBaLXhldjFGYkNzZHZFTEFDMlRZXzV0TlF6Y1hNam1MLWhQbGxJb1FMZzBCc3pkTVR4T1RZZmFac2ZLcy14TmdZNEUtUWbSAcYBQVVfeXFMUEhncUUxWjVzc1FKSnduRmp2R3hWNVc3S255LU5OcXVGQ3k3TjZGRHlZSU1QT3Bnd0pES3pEMlhXQW50UkpESG9ra25LcDJpY0NxR2xHR1JBdTN3U0VtY1JmakM0czVUcUl6SnFCVlh4dVNEWmpNcTB6RTJldE9nb1liQU5oMUVoM0lCYjJON2xNdzU3bG95SFZadU1tU1hsYWpBYU9zY3hHc2pSM2J0V0FxazBabXQ4UTNCMHNQeGF1YlVWMjZR?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 06:21:32 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
+      ]
+    },
+    {
+      "title": "BEI Rombak Lima Indeks Syariah Efektif 1 Desember 2026",
+      "source": "Limapagi",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qMnpNYU9GSG5NaHpVeHJMcHZSTnVGWGxtMWJsenNaQS1zaTIwSUoxV3ppMWpveGVlWTI3cFlXdk12SERreEFleERQM1FHRGVhZTNLTV9RVVNPS1BNRVpucm9iWEtodw?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 12:42:12 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -54,22 +60,11 @@
     {
       "title": "BSI (BRIS) Rights Issue Maksimal 6,8 Miliar Saham, Siap Perkuat Modal",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pNVRoajcxSFN5WjBlWDFQVDI2RUotNWtRajBMZlR3dFVqWTdhdXBsYjhONVpfMF9qbUk2amlPcGJjaWpIa3F5OGhTdWV2WDhMRnhoQmNkMkZqbnkzRXpobkVFWGhFUQ?oc=5",
-      "pub_date": "Thu, 26 Nov 2026 05:03:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aWC1CLWFqU19NMncxTTdLemEwWnpaZVVqZTU4ZWxsaUpDVmlfV1RWZFp0Q2lNdmRxdHBTUVh3WDZPbTdRNUlTRUJLVDN2ZzF5UWVsRmxaN3dxY2h3bC1aN1c5OFBtd0x5ZFdlVkdhUDVCR2RGdS1DRDNQMzU1RUU?oc=5",
+      "pub_date": "Thu, 26 Nov 2026 05:03:57 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
-    },
-    {
-      "title": "Terusir dari FTSE, Laba BRIS Tembus Rp6,12 Triliun Kuartal III",
-      "source": "Emitennews.com",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOai1EUC1Bb0NVMGFlaXZra285M3F3Q1lna2pqbEllRWNUR29oSlVFYlhTZWhOOU8zYUhNRWtISXlDN2VnTVNTdmFBX3dBOHBGWVR6TXNkaTBuVVc0YVZwN1BzQzFBcFUxR2pSdzA2ZzNsbk5jelgwY0xmeTNlaWpMbC1xNTVUbmxwbG42R0VJQjhpZw?oc=5",
-      "pub_date": "Tue, 24 Nov 2026 03:29:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "laba"
-      ]
     }
   ]
 }

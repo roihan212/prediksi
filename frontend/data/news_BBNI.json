@@ -1,15 +1,46 @@
 {
   "ticker": "BBNI",
   "overall_sentiment": "BEARISH / NEGATIF",
-  "sentiment_score": -0.25,
+  "sentiment_score": -0.21,
   "status_color": "red",
   "distribution": {
     "positif": 1,
-    "negatif": 4,
-    "netral": 1,
+    "negatif": 3,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Rekomendasi Saham Tim Analis Bareksa: INDF, SMRA & BBNI",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZng5WTRhazRDTWliNnVnTmNoQ1l3SnZZenRyaHc0WHZhYU5xeXFOUXJyU19vVVVucldGNTBqckxoX25OQkZYT2RFODF3UDBKY2dqRlB6LVZ3cmpMdG1udF9jTTFrRkNOWE45WTh0cEZNNENyRlRrTUhtdnBBNEluSWF2VVFVMGdEeVZWZjdtS0NLNUxFRU96WVRDRWt5VTh5RDlaa2lB?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 03:31:27 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Lepas Saham BBRI Rp505,26 Miliar Sepekan, Terbesar Kedua Saat IHSG Naik 3,73%",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3daallEU21RNHVYWnJtY2dnYmFHNERTNmtsZDEtbWVLUjZybk1JWDFBeU45eDFuYks0WGYtS3BkTzJSRU85UjJ4ZzRRdF9Cb196QWxWZE9CMS1iY0p6UllKeUhVd29GNktJamdDUVB3aGtsM19YRGRYSDBUWEhkRW5pVzNyZw?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 07:14:43 GMT",
+      "sentiment_score": -0.75,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "lepas saham"
+      ]
+    },
+    {
+      "title": "Asing borong saham bank-bank ini saat IHSG naik 0,97% di sesi I",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0xaX3p5ek9vdEdjQmd4a21fVHRkcGF4OWIzRjJnR21WdkFHU2RVVFNMcTZUMmRCOTkyY0M4YXZPZWRJX3NUVWlOMmYzM24zY0tnMUxRMUxUaU9CanZKeVM1NzdMSjI4dGEzLXQwLW5QaklwZk5tbVVGSGdDSE5PSnlPdTdMWVp6NS04TmFVNlp6Ul9oeFcwcXBBRzJLZU04Q3ZTZUF0QUl2dw?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 06:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
     {
       "title": "Analis Jagokan Saham BMRI di Tengah Tantangan Likuiditas Bank Pelat Merah pada 2027",
       "source": "KONTAN",
@@ -22,56 +53,23 @@
       ]
     },
     {
-      "title": "Asing Borong Saham BBCA Rp174,55 Miliar, Harga Naik 2,25% di Tengah Penjualan Saham Bank BUMN",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV19SbDlVeV93ZXg0SnBlUHp1SXFOaFM2bmlDSE1Ub0dOaHJFSEU0dUxqcnp4Y0NLajE2dHM1d2s0MkFnSThBYWVDVXdXMnlVLVJNNmkyem9SUXFVOXUzQUU5djJobGhUeWdIZmRydlZmdGxoRnpKdUZRMV9rQVFwQlJ4ZUcyQUY3dG9ObzRkOWRrWUczenJ6aDdEZ0xTbTRpamhod1cwcGpGMmhiOVVCelR6N1ZHamNtX3daRUN3UFE?oc=5",
-      "pub_date": "Tue, 24 Nov 2026 05:15:25 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
-    {
-      "title": "Asing belanja saham-saham ini saat IHSG turun 0,49% di sesi I",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTBOZmlOMWRqMFhKYUFWc0pEOHFpREd1Y2VhZEIyY2NzLThSbVRKU3ExMHQwYmhZSUFrVEN2YkZsY3ROZmlROWFTVDRzaXJZUUZuM01pMHlFZ3NsbWhwQVhVQVZ3NXplOVk3X1UxbG00Q25vellyMFAzNVhLVzBWUjJrSkpyaUh3NVBZWGFmeV9kNG5uYmQ5RE5LVGZVQmxsRVNtM0R6OA?oc=5",
-      "pub_date": "Wed, 25 Nov 2026 05:30:27 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "turun"
-      ]
-    },
-    {
-      "title": "Meski IHSG Merah di Sesi I, Tapi 10 Saham Ini Diborong Asing",
+      "title": "Dana Asing Masuk Rp243,17 M di Sesi I, 10 Saham Ini Banyak Diborong",
       "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc0lteldURkdpNDNISlVLS05Jd2pKT045ZDF2enBfR21CbGRXdXJGVEFBSFcxdXRHMmdTWGN2ZXc3NV9MMkJMdXpocWQydXNSc0V0Wjk0UUJtRXlvYlh0S3VxZ3NaN2lmMXRWQ1FFZTg1RDNOTGZpREY3UG1JdFQ2Q0dxUm4xZjFKMHRoZnd1dnNZdHBLcDNGaURFOU5wYVpCMFVZNjhocEFFcmdTNGlTaWVZa2Y3ZHNZclBsSnRn0gHDAUFVX3lxTE05bWxWcHVqWG9KNklzYTYtTWZLZnh4aXRJdm1xMGhyZERWcl9mbzdaSDR3RF91cHNDR1Z5U1lGZEZBdUg5bVNVdDk4U0xnalAtdk9qSC1felNRS1RNdkJoMDUyeTNmZlRYNFhBX3ZNb3V2OF9hV0F2THg0R2tTWVg3SmxyZnVOdGtUSHhheVphcW14X2FDMjlpQVVuWC03YW1Bc2t4S2hvMWl2VEJ3NjNXMGxKckV0M0F0NzN3MGxZQ0FSYw?oc=5",
-      "pub_date": "Wed, 25 Nov 2026 06:05:34 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "merah"
-      ]
-    },
-    {
-      "title": "Proyeksi BBNI \u2014 Target Harga untuk 2027",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHWkFFc2J4YS1DUThwZHRWRW4zeW5ncmxZcUIyU3VaMjJYTE5ZenBKVzFtYW5KQWlURzJxMzVWZ3hKeVd6b2xGSjV4LXNPMFYzaTBBSTdHbmhsSUoxNEt4ZEVGSmwzNFZyRjU5bDN3d0JLY1Nu?oc=5",
-      "pub_date": "Thu, 25 Jun 2026 12:56:50 GMT",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkwxMmF4WV9PeXE0VUlZS0g3UkpzX29ETjMxQlVTNkVJa3RHQzFpOUdRZndZZ0hLaGtUbXE1R05kTHJWVFVkS1RPWnZZOGN1cjIyTDFQX3NxUXRSRWJZb2dFVUE3Z0piVl9NVS1WVmZPWHhqOWx0VV92aDBVbXczVmU1V1Z0bEhZTjNxR19TX3k0TVI0WFJoRkM4WENhbUgzYy1Danh2TlQ3UlQxVGNBdWtTZk1uT05sZXJnRmRrREFPZWt0ZkHSAcsBQVVfeXFMUG45UUwwMlZlMWp3S2Nmbzh3am9vV05xRVlDeHE3Ym13ZF91OHJCMDVWMEkzOHlWRDFlMTlUREFTSVJqY1R0eng2dW45eEtTaDI3TUxudEJNckR0ODNGZ2ZsbFY3TElSTzZGNXdzNkh0Z1YyZktQTUh5RXVBY1FHTWVnQTBRV09nT242ZzdwQ2ZlOFRHZWxEbjUwR1EtRThjLVdwYnF6UC05MF92OVNEQ0Y3TlRtRno1THZxSjhFMGNhOHJqV0NwNVM2UVE?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 06:10:33 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "IHSG Turun ke 5.197, Mayoritas Saham Tumbang, 3 Big Bank Ini Menghijau",
-      "source": "Emitennews.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR3FneGFQQmhFTGpFUllFTkdCZjJiXzZTcWUxSXlSdEQwWXRnNTd6OWpNSmRlZVRDUlNwMUNWVTFBT0xickpINkNRTHU5alRjbnNsV1VoQXloOTBwczRSbmNEOERnVzlzbUVNUXdQRUZFNjZpR21oMWM3M0hXdnhCNF9wN3NXVC10aTVXRzlxZGFBN0RUUkdOLUR1cGRZVVlf?oc=5",
-      "pub_date": "Mon, 23 Nov 2026 15:02:00 GMT",
+      "title": "Daftar Saham Net Sell Investor Asing di Sepanjang Tahun 2026",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTU9CbVpSS2FsbjBlOW5VTkxOZkU2dk5rR2JCQjJiUWl1V1BHeUh4N3VvYS1hUGFacTUxSnAxNTVENm9lcTZGeDNnTjJ4N1FwbWJERTZQMHNLUWJkekFqUVZ0WV9makw5OUwtbkp3YTNFcjc3RnE4TkpuM0tYVlp2UjRfaXp5cmh6REpzdkdhZlh1WW1tdEM5amJHNUxXY1FoQXQ1MmtJZW02YzRYMk5CQjF3?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 09:35:13 GMT",
       "sentiment_score": -0.5,
       "sentiment_label": "NEGATIF",
       "keywords": [
-        "turun"
+        "sell"
       ]
     }
   ]

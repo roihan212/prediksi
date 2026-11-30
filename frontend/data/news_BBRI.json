@@ -1,15 +1,27 @@
 {
   "ticker": "BBRI",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": -0.08,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.29,
+  "status_color": "green",
   "distribution": {
-    "positif": 2,
-    "negatif": 2,
-    "netral": 2,
+    "positif": 4,
+    "negatif": 1,
+    "netral": 1,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Bedah Saham BBRI 2026: Prospek, Target Harga, Analisis Fundamental, Buyback & Dividen",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWtJTDA3V0FFUHF5M2tEckhwVEUtalQzU2p3cGxmeE5QWWx2MlVsdkE2SU9ScUl2cHQtMHVxRHAtU1NDWUE1NXlsSno3S1h0Q0hDVW1UbWFwT3d4WVdEMlBlS0diR1o4dkVTZHF4bHc3dTRtSVJCZllQblZfdDMyZk52VXVOMkhfUHJCNlpKWkM1UENsemwzcTY1V0taWkdaUDZqTlpEcEVSNkUtWFFEYUhqOEw?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 21:01:36 GMT",
+      "sentiment_score": 1.0,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buyback",
+        "dividen"
+      ]
+    },
     {
       "title": "Rekomendasi Saham Tim Analis Bareksa: INDF, BBRI & EXCL",
       "source": "Bareksa.com",
@@ -20,53 +32,43 @@
       "keywords": []
     },
     {
-      "title": "Analis Jagokan Saham BMRI di Tengah Tantangan Likuiditas Bank Pelat Merah pada 2027",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWdqcFg5SF9zVEhUeXBnbDlMWnlXdnJGdFFEZ0NRdlRla2M2RThJVXJUWG1HSGpBOGdvdUhKQnBxaU5rRXY5ZGtSdmJKLVZORWhjOFJJOGZWZE5Pa3AyZ3NtQ0Qwa0hLVWVyTTJUMDM5WDlEWFZDZ0F6eXp5NDVlemhSSENiaFNzRjEwMXpDMmlwVmVVTWdzM1hTSUNpaUJfTTB1dnVtSzVzYlFFOGFGT3BDM3BXTzVi?oc=5",
-      "pub_date": "Fri, 27 Nov 2026 06:15:24 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "merah"
-      ]
-    },
-    {
-      "title": "Asing Lepas Saham BBRI Rp187,69 Miliar, Harga Turun Tipis ke Rp3.070",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFlUeUVuZTNVOTJMdmVkaDNmSnpkckJJZ2F6RFA5LUJVWUVJSmRfYjY1Q1BYXzhtR1VBUzFaVmxFZmFWdmdwYVVJaWpoTlBZNzN1aFcyQ3RrSS16TW9DdmJvUlF0aEtYQmFNTk93WmxqcGZQcnV1UV9CSG5rS3F5eG9lNk1rMWdjLS0xdHBNbU1BbGk2aGZtckRVNERZRWN6Y1E?oc=5",
-      "pub_date": "Tue, 24 Nov 2026 04:50:21 GMT",
-      "sentiment_score": -1.0,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "lepas saham",
-        "turun"
-      ]
-    },
-    {
-      "title": "BRI Siapkan Strategi Dongkrak ROE Kupedes Jadi Andalan Pemulihan",
-      "source": "Tribun Bone Online",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalAxbW9nSzFrRlJZX2N1TjdxUjZaSVFUY3pvczh2Q28tTnVLSE1RSDRjSi04VjZFNGVwNHBEVmpzV0loSDY5Q3dyNlRGLUozM2VQRWdxWU53RXp1QmM2UGV3em9GbFlqeURRcGZ4V2R5MHpmd0cwS29sdjRkeUFmUmF2SVBrTXZMeHdRZ0Mtc1REVlE5VGdjWmRvYzVxMlE3RFE2cUNUVEE?oc=5",
-      "pub_date": "Fri, 27 Nov 2026 09:38:04 GMT",
+      "title": "Asing borong saham bank-bank ini saat IHSG naik 0,97% di sesi I",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0xaX3p5ek9vdEdjQmd4a21fVHRkcGF4OWIzRjJnR21WdkFHU2RVVFNMcTZUMmRCOTkyY0M4YXZPZWRJX3NUVWlOMmYzM24zY0tnMUxRMUxUaU9CanZKeVM1NzdMSjI4dGEzLXQwLW5QaklwZk5tbVVGSGdDSE5PSnlPdTdMWVp6NS04TmFVNlp6Ul9oeFcwcXBBRzJLZU04Q3ZTZUF0QUl2dw?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 06:00:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "pemulihan"
+        "borong"
       ]
     },
     {
-      "title": "Prabowo: Sudah Kaya Masih Main Goreng Saham, Jutaan Rakyat Jadi Korban",
-      "source": "Kompas.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekNYblpwYkdsejF6T0Rtb0l6Q2hDMGtDSkVpRHFwUElNUjJjQk9RRFFDbHJWMzZZS3JfQUNQYl9vbHhMVXlYZmhnSnBsdkswd1YxcjREZ2E2TkR4QzBVZU01dV9aSUo1TDZvR2VPeXkyZ09DNkUwTW1MYjF5UDBneEliMDlvQ1lENVFxU1pjQnVlT0JacWo1aGRxdVVJM25lblFPV1NLcy1pUU1YYXVlRGVWQThwZW1PbWh5TFJ3?oc=5",
-      "pub_date": "Fri, 27 Nov 2026 14:33:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Asing Lepas Saham BBRI Rp505,26 Miliar Sepekan, Terbesar Kedua Saat IHSG Naik 3,73%",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3daallEU21RNHVYWnJtY2dnYmFHNERTNmtsZDEtbWVLUjZybk1JWDFBeU45eDFuYks0WGYtS3BkTzJSRU85UjJ4ZzRRdF9Cb196QWxWZE9CMS1iY0p6UllKeUhVd29GNktJamdDUVB3aGtsM19YRGRYSDBUWEhkRW5pVzNyZw?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 07:14:43 GMT",
+      "sentiment_score": -0.75,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "lepas saham"
+      ]
     },
     {
-      "title": "Investor Asing Borong Saham BRMS Senilai Rp90,62 Miliar",
+      "title": "Direktur Borong 1,1 Juta Saham BBRI di Harga Rp2.700",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZW93UTFSOEhLdmJLcE9fdi1IbHJrRnJlYjNXVnl1Z19mVDlESzU2MGlyWWItYkREOElONlEwYXpiNHVCX21WNjdiQWtNdm9nenJmQ1ZiSHFKOGxWVWNIenR3Rm5xV3FoZHY2cS1rMUZGNHpqRGNYd1pzZDVQTGdMbnl3R1hMQnVMYUFrU0ZkaXN6UVRWNEo3SUZLeVAwak1iWlh5N0MyZGtMeE9GeEppTlZ30gG3AUFVX3lxTE40bDhpVUc1M0c0VEQ2TExPWGtwRGdzWjl6WkdPejJWTUtBamItQlliUFhFdS15ZzhCcktMY0NOM0pubVFMR3ZlVHJ2YnhaOC1uZGNFSzdYYWFPS2pybmtHa2VxUTctWHZqSXM1TG5ZQzg2c05QNnZDUy1hMW5GYW5zOTQycW5jbzBwRVdQc1hBWUdNUndURmZBdTNaUEhtRDhwN2FMM0dwWFV3X2o0VWk3dGZ5ZzJjMA?oc=5",
+      "pub_date": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Investor Asing Borong Saham BBCA dan BMRI Rp 243 Miliar",
       "source": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQVmJDdWxfWGJKUVo3bmk3MnVhMkw3WGRDY1NTNlJUU1pEVlk3X1ZCb0YwN3Y0b2FnalgxN2tfN0ZLSE5hMWRDMS1lZFFneDA2Ni1OWi03TVhLVTdEbmJEVEpn?oc=5",
-      "pub_date": "Fri, 27 Nov 2026 07:59:58 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZYXNXSERRQ2tzeFMyYnlwLWFpUUJUdXpVNzJVRnRnMG13R1l3bnRldmJjT3dFa2ZFdVFIdW5DVUc0R3pFQ2NoZWFxWHV0OW1uN1FtQXZ6bmFkRzR2?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 06:56:57 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [

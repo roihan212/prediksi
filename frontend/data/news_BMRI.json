@@ -1,37 +1,15 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.42,
+  "sentiment_score": 0.17,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
+    "positif": 2,
     "negatif": 1,
-    "netral": 1,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
-    {
-      "title": "Analis Jagokan Saham BMRI di Tengah Tantangan Likuiditas Bank Pelat Merah pada 2027",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWdqcFg5SF9zVEhUeXBnbDlMWnlXdnJGdFFEZ0NRdlRla2M2RThJVXJUWG1HSGpBOGdvdUhKQnBxaU5rRXY5ZGtSdmJKLVZORWhjOFJJOGZWZE5Pa3AyZ3NtQ0Qwa0hLVWVyTTJUMDM5WDlEWFZDZ0F6eXp5NDVlemhSSENiaFNzRjEwMXpDMmlwVmVVTWdzM1hTSUNpaUJfTTB1dnVtSzVzYlFFOGFGT3BDM3BXTzVi?oc=5",
-      "pub_date": "Fri, 27 Nov 2026 06:15:24 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "merah"
-      ]
-    },
-    {
-      "title": "Asing borong saham bank-bank ini saat IHSG naik 0,97% di sesi I",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0xaX3p5ek9vdEdjQmd4a21fVHRkcGF4OWIzRjJnR21WdkFHU2RVVFNMcTZUMmRCOTkyY0M4YXZPZWRJX3NUVWlOMmYzM24zY0tnMUxRMUxUaU9CanZKeVM1NzdMSjI4dGEzLXQwLW5QaklwZk5tbVVGSGdDSE5PSnlPdTdMWVp6NS04TmFVNlp6Ul9oeFcwcXBBRzJLZU04Q3ZTZUF0QUl2dw?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 06:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
     {
       "title": "Bedah Saham BMRI 2026: Kinerja Bank Mandiri, Dividen & Target Harga",
       "source": "Ajaib",
@@ -44,6 +22,15 @@
       ]
     },
     {
+      "title": "Jumlah pemegang saham dari PT Bank Mandiri (Persero) Tbk \u2013 SWB:PQ9",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEt3cVBPS2xMNFFwN3pJTy0zTmYxN09OT01TYUFnNHlmWnR6clZBQkh5QlVQQjZTMlJuVTRuZUV0Smdzb1pPbXF6bTl0T3Q2anFvNmEyVFN3SjhzTGhxekZxVHR5bmhkNTNja1dYWk5oQmlneUpteWdCTVhCajRENkZpekxtb19WOG9ZQUlzOXFCTXNsUFBxQUlZdHFxTGtQ?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 12:51:53 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
       "title": "Bank Mandiri Buka Suara soal Gadai Saham Perusahaan Haji Isam",
       "source": "beritanasionalupdate.com",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDR1QVRLRFVLYlBUWTVmSVRwY2x6VkQ3T215N1UycE9rUHRlWTlneGE1amoydmFUUWpzeFhyYTBpbEZCdTkwYkp0dHhycllBNVFjUnFKNzdPcmVfV3FHZlJpTmY1QktXTExVSjhIUDM2Z3lYbktWcXlIWjV4VjI2YTZ5cUtsUHRRdk1xa0R0RDNHRWRvODJoMGR5bFUyV3h4TDJ4QWZZdjBpWkFZWkdGUFhn?oc=5",
@@ -53,17 +40,24 @@
       "keywords": []
     },
     {
-      "title": "Laba Bank Mandiri Tumbuh 19,6%, Maybank Sekuritas Rekomendasikan Buy Saham BMRI",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zTk02eHN1THQ0U1E0MkRVU1YtRHIyaVJMSmxfaTdSamlKLVpxTzVncWM2QlgzcUNtNF82a2piMDF3UUxCVEFoZVdodTBSaDJWMXJqajZvZ0l2R2VDTmlxaTEwZGtjZw?oc=5",
-      "pub_date": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
+      "title": "Analis Jagokan Saham BMRI di Tengah Tantangan Likuiditas Bank Pelat Merah pada 2027",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWdqcFg5SF9zVEhUeXBnbDlMWnlXdnJGdFFEZ0NRdlRla2M2RThJVXJUWG1HSGpBOGdvdUhKQnBxaU5rRXY5ZGtSdmJKLVZORWhjOFJJOGZWZE5Pa3AyZ3NtQ0Qwa0hLVWVyTTJUMDM5WDlEWFZDZ0F6eXp5NDVlemhSSENiaFNzRjEwMXpDMmlwVmVVTWdzM1hTSUNpaUJfTTB1dnVtSzVzYlFFOGFGT3BDM3BXTzVi?oc=5",
+      "pub_date": "Fri, 27 Nov 2026 06:15:24 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "laba",
-        "tumbuh",
-        "buy"
+        "merah"
       ]
+    },
+    {
+      "title": "Asing Jual Saham BMRI BRPT dan BRMS Rp 358,9 Miliar",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yXzZEdkFuLXFGX2lnQTVJdWNZb3JhOElqamFUcl8tQkhjbXBNckhhcGgyZU1XekMxb2NYX0hhQzkzTTlOSG0tdGdwUDZuNHY4Ml9RbXhjcTYtVzhOQ3Y3WEg3dHZDYmgxVi1mUGhRYw?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 06:13:32 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
       "title": "BMRI Catat Laba Rp45,5 Triliun hingga Q3 2026, Rekomendasi Saham Buy, Target Harga Rp5.450",

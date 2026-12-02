@@ -1,11 +1,11 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.29,
+  "sentiment_score": 0.5,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
-    "negatif": 1,
+    "positif": 5,
+    "negatif": 0,
     "netral": 1,
     "total_news": 6
   },
@@ -14,7 +14,7 @@
       "title": "Bedah Saham BBRI 2026: Prospek, Target Harga, Analisis Fundamental, Buyback & Dividen",
       "source": "Ajaib",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWtJTDA3V0FFUHF5M2tEckhwVEUtalQzU2p3cGxmeE5QWWx2MlVsdkE2SU9ScUl2cHQtMHVxRHAtU1NDWUE1NXlsSno3S1h0Q0hDVW1UbWFwT3d4WVdEMlBlS0diR1o4dkVTZHF4bHc3dTRtSVJCZllQblZfdDMyZk52VXVOMkhfUHJCNlpKWkM1UENsemwzcTY1V0taWkdaUDZqTlpEcEVSNkUtWFFEYUhqOEw?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 21:01:36 GMT",
+      "pub_date": "Mon, 30 Nov 2026 08:00:00 GMT",
       "sentiment_score": 1.0,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -23,19 +23,33 @@
       ]
     },
     {
-      "title": "Rekomendasi Saham Tim Analis Bareksa: INDF, BBRI & EXCL",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTjBCbDhiUk92MGxBMUpra1kwdV8wVWFYVXhmMDhQbVlDZmtzeHdqQ0l6ZDBiUHcyRU1CUUVlSlFiczEtZjU3aE1yeUM0VnVYNldDV3BUcTVBR2xxOEhNNGZqQ1RUTllXTjNzYW5BbXJiODVfTndPTUpRdjlZdi1xRTRnaE1WR1ZWUnJFdXVZSHRvWTl2OUJTNWFuSUNud2Rt?oc=5",
-      "pub_date": "Fri, 27 Nov 2026 04:19:57 GMT",
+      "title": "Saham Big Banks Berpeluang Lanjut Menguat",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYV9yYnQtWVhtZkdfN3VISWMtbFQ4V1dJR250SVdxWkhHaW5Jall0eEZXUEJzVkZMcHBQLUFnTFFNaU9EXzE2OUt5RUlfRkpWcVBJU09wcW5adG9lVWRYMy1nNG15OUFWSmUweTg1LVFUYjNtdWFTdlFMalZ1TllZWk5R0gF7QVVfeXFMTjF0eWVNN0huT1BFbFZmSXlkVjdDYjRuTy1HN0xTNjdtOU11cE9ITm1NNENmZV9EZF9yaFlKbkN5ZWU3MFdBZTUzUHlxdTNhejZVa0pKVGVORHA4ejBTeGpjcmlCelk2VGViM3hKUHU0UDRsTHpnVWtxaFMw?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 06:20:59 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
+      ]
+    },
+    {
+      "title": "Meski IHSG Turun 0,24% di Sesi I, Tapi Asing Borong 10 Saham Ini",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkNKN1JIVVpBTnJWODBlc0VUclJpWjRINmR3Ukp1WFlLR3ZQdHZsQ3RNY2xzOEpGQk1adWpERXQ3X2tBNWpLanUwaWN4aS1JRDI4S2ZOV1RGcUYtR0hUQ20wbHA3ckg4TnNZaXh4MEI1NmxqQ3BjYlRiT0YzbGwzVUIxVzk5ZjJNSDlZa2RNUnd3S1ozdzFHWGJFdXJJTEZkZGxOVmh1TFY5N0pCZlI4VS1SUDVvb3FJTTA0YmpLNULSAcYBQVVfeXFMT0s1SmNFamRRa3hGTjV2RW44QnI2b2I1ZUl4NTdiRnpTYkNpbUkzVUIwMnFTWG1UV21KY3IyemZCN292eWliaVZ5dEl5NG9TLWR1Ujk1RF9YenZXeWtIMFFjUFJVby1FRFZNbFdxUGJXSlFQYkRrTkRveTdQcmRhVFBmUFFEeFZvT05pSmtqcXNHOFBVazJteFlRVXJKX3RNVUJTcHY2VzVGTlNTUHNxQVBnNmpkZjZBeTFhVDNSdm0yWVFVQUFn?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 05:47:57 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
-      "keywords": []
+      "keywords": [
+        "borong",
+        "turun"
+      ]
     },
     {
-      "title": "Asing borong saham bank-bank ini saat IHSG naik 0,97% di sesi I",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0xaX3p5ek9vdEdjQmd4a21fVHRkcGF4OWIzRjJnR21WdkFHU2RVVFNMcTZUMmRCOTkyY0M4YXZPZWRJX3NUVWlOMmYzM24zY0tnMUxRMUxUaU9CanZKeVM1NzdMSjI4dGEzLXQwLW5QaklwZk5tbVVGSGdDSE5PSnlPdTdMWVp6NS04TmFVNlp6Ul9oeFcwcXBBRzJLZU04Q3ZTZUF0QUl2dw?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 06:00:00 GMT",
+      "title": "Asing Borong Saham Rp619,22 Miliar, BBCA dan BBRI Jadi Incaran",
+      "source": "Infobanknews",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYVRTZkhpaEFaX2l2WDNYcTRUWGNlcnlRZWt5Ny1FUUpqN3ZRdUVBa3dzVFd1TklHNXpjaTlzSjJMZ1R5S3VjQVNaNlFDel9CdzJadnhwdWRTRnU4bFFQakdSVnUxNEpQR0J6SmJiRC15cFZGSjlNZGszaEExQzVJR3kxbTlqZmpTRXFxd0pn?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 03:23:08 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -43,32 +57,21 @@
       ]
     },
     {
-      "title": "Asing Lepas Saham BBRI Rp505,26 Miliar Sepekan, Terbesar Kedua Saat IHSG Naik 3,73%",
+      "title": "Dividen BBRI 2026: Jadwal Cum Date, Besaran & Dividend Yield",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3daallEU21RNHVYWnJtY2dnYmFHNERTNmtsZDEtbWVLUjZybk1JWDFBeU45eDFuYks0WGYtS3BkTzJSRU85UjJ4ZzRRdF9Cb196QWxWZE9CMS1iY0p6UllKeUhVd29GNktJamdDUVB3aGtsM19YRGRYSDBUWEhkRW5pVzNyZw?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 07:14:43 GMT",
-      "sentiment_score": -0.75,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "lepas saham"
-      ]
-    },
-    {
-      "title": "Direktur Borong 1,1 Juta Saham BBRI di Harga Rp2.700",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZW93UTFSOEhLdmJLcE9fdi1IbHJrRnJlYjNXVnl1Z19mVDlESzU2MGlyWWItYkREOElONlEwYXpiNHVCX21WNjdiQWtNdm9nenJmQ1ZiSHFKOGxWVWNIenR3Rm5xV3FoZHY2cS1rMUZGNHpqRGNYd1pzZDVQTGdMbnl3R1hMQnVMYUFrU0ZkaXN6UVRWNEo3SUZLeVAwak1iWlh5N0MyZGtMeE9GeEppTlZ30gG3AUFVX3lxTE40bDhpVUc1M0c0VEQ2TExPWGtwRGdzWjl6WkdPejJWTUtBamItQlliUFhFdS15ZzhCcktMY0NOM0pubVFMR3ZlVHJ2YnhaOC1uZGNFSzdYYWFPS2pybmtHa2VxUTctWHZqSXM1TG5ZQzg2c05QNnZDUy1hMW5GYW5zOTQycW5jbzBwRVdQc1hBWUdNUndURmZBdTNaUEhtRDhwN2FMM0dwWFV3X2o0VWk3dGZ5ZzJjMA?oc=5",
-      "pub_date": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmRCOE83WTFoRkExRnRLcUVxTHFoLVg1VFJEV2ItbU1tOGVjNDZ1cVJrY2xkSm1zQlAzMllZa0taUmNjaVRPSm01ZXRJTWlwbXFkZnZkb0psNHFObnRUYmlWb3JTOHptSXFXRzdBOW5TT1F0YmJMTG5KdFN4RHlPVFhDMVdrV1RZRmZGSmh5Q0o?oc=5",
+      "pub_date": "Tue, 01 Dec 2026 05:18:41 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "borong"
+        "dividen"
       ]
     },
     {
-      "title": "Investor Asing Borong Saham BBCA dan BMRI Rp 243 Miliar",
-      "source": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZYXNXSERRQ2tzeFMyYnlwLWFpUUJUdXpVNzJVRnRnMG13R1l3bnRldmJjT3dFa2ZFdVFIdW5DVUc0R3pFQ2NoZWFxWHV0OW1uN1FtQXZ6bmFkRzR2?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 06:56:57 GMT",
+      "title": "Asing Borong Saham BBCA dan BBRI pada Awal Desember",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY0k0eE5YTG00NUNmUEV4QTdkY2RiQXpnU1BzVkxUWjh2UG12b1F1cnctNkIzR0VobTZfaW0tc1lkX0E2bTAzZHdoamlLdU4yNHFhc2U5Q1B0cGpRRFlOcEdpekhrX2FUaUM4eEZtY1FocS1SQmdBcHFXS2FiOG9EcTN3?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 06:22:30 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [

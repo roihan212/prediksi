@@ -1,15 +1,27 @@
 {
   "ticker": "BBCA",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.33,
+  "sentiment_score": 0.5,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
+    "positif": 5,
     "negatif": 0,
-    "netral": 2,
+    "netral": 1,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "IHSG Lompat 1%, Investor Asing Net Buy Rp600 M: Borong Saham BBCA",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekk4SkJBeDl2WmhXRjNJXzkySXJwQVRWeXc3bUZmOG9NS0hBT2oxcmdKNnltdURCcHlfbUJIMDdqMjdpYXhiZUNwTWdpRHh0c0FSd1Jhc1kzazVMTXh5a2VTazFxaFBka1M3ZjNQc29WMFFudTJPN3ZUb19UbGNzNjRvRHFzVDgwOVFmX2dCZkNZWEpvdVM4elBaWnFWb3hJTHJvUDZDN0xJajhUVXpVaWZ5STU?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 00:29:02 GMT",
+      "sentiment_score": 1.0,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buy",
+        "borong"
+      ]
+    },
     {
       "title": "Saham BBCA Jadi Incaran Utama Asing, Net Buy Rp877,66 Miliar di Pekan Terakhir November 2026",
       "source": "Ajaib",
@@ -19,6 +31,17 @@
       "sentiment_label": "POSITIF",
       "keywords": [
         "buy"
+      ]
+    },
+    {
+      "title": "Investor Asing Borong Saham BBCA Rp 420,49 Miliar",
+      "source": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mYnpmeXBWZzMwQ0dDVm4tN25QOEI4VGFjN1JCQkRMZEZ3alBtQ1Z0eHQyY0ZYVWhoSzZvcndSdHhPY2gzM2pBbGNLOVFuQlVXdURaaWNOeGl4dkctdnM0b21R?oc=5",
+      "pub_date": "Tue, 01 Dec 2026 23:09:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
       ]
     },
     {
@@ -44,33 +67,10 @@
       ]
     },
     {
-      "title": "Investor Asing Borong Saham BBCA dan BMRI Rp 243 Miliar",
-      "source": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZYXNXSERRQ2tzeFMyYnlwLWFpUUJUdXpVNzJVRnRnMG13R1l3bnRldmJjT3dFa2ZFdVFIdW5DVUc0R3pFQ2NoZWFxWHV0OW1uN1FtQXZ6bmFkRzR2?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 06:56:57 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
-    {
-      "title": "BI Rate Naik, Kenapa Saham BBCA Menguat Saat Bank BUMN Melemah?",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVTUtUWlpSEladllGTlllUDUwOVotYlJnN243U2ZhRmJPdENxNGltTUtyNmdBWk14bVVoZGxSSjhGVEJPUjdyd1lTWjlwdFJsdzZ6ODAwUGRBaDEtTHh0LVMwR25MZ1l3OXp5NW4yd2lzYS1KWHhBUVJTb19SN0NCOGtVbHdMdmhYaUtGbW5pOGZ3N2NSWm1UaUxsMXJWM0p1UUQ5cW9vNnBUUGVVNlE?oc=5",
-      "pub_date": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "menguat",
-        "melemah"
-      ]
-    },
-    {
-      "title": "Asing Jual Bersih Rp1,57 Triliun, BBCA Pimpin Pembelian Saham",
-      "source": "infotoday.id",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tdTVneXA1aVRPbldMSzZUdTU2TGhIMUZxNmNYRi1BRDZybktLZEY1MGNWR3BvZmUzVnVQeThoV2xwcE41R1dnMUhpU1VNcmFncWlheDI3SWh4bTVMYllpRk03SFZ4MmQyQk5kNA?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 17:22:00 GMT",
+      "title": "Investor Asing Mulai Buru Saham Bank, Intip Prospek Saham BBCA hingga BBNI di 2027",
+      "source": "InvestorTrust",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSElyRXk0eGo1Njg2M2hQN05XWWF5Yy03MUlTTXFoOHdPdUd0V0g4RmRxZ0lyc29kc1pBVnBKXzZPay1CeXdyR3ZOdEV5MmJmck1JSGdleHFIc0xxMThndHR5NzhWcVlVTG84UEhiSWRweUU4LVlQLW5CbmMwLWdKRk5QTkxuVkRXb0NtbkJRaHRieG1tcm5uY0IyZ2xIYmJNVUFVYmtGSHpmRkg4VEVwX1BBRFh4dW90ZEpZbg?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 00:05:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

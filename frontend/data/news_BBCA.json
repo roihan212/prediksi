@@ -1,79 +1,78 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.5,
-  "status_color": "green",
+  "overall_sentiment": "BEARISH / NEGATIF",
+  "sentiment_score": -0.25,
+  "status_color": "red",
   "distribution": {
-    "positif": 5,
-    "negatif": 0,
+    "positif": 1,
+    "negatif": 4,
     "netral": 1,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "IHSG Lompat 1%, Investor Asing Net Buy Rp600 M: Borong Saham BBCA",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekk4SkJBeDl2WmhXRjNJXzkySXJwQVRWeXc3bUZmOG9NS0hBT2oxcmdKNnltdURCcHlfbUJIMDdqMjdpYXhiZUNwTWdpRHh0c0FSd1Jhc1kzazVMTXh5a2VTazFxaFBka1M3ZjNQc29WMFFudTJPN3ZUb19UbGNzNjRvRHFzVDgwOVFmX2dCZkNZWEpvdVM4elBaWnFWb3hJTHJvUDZDN0xJajhUVXpVaWZ5STU?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 00:29:02 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "buy",
-        "borong"
-      ]
-    },
-    {
-      "title": "Saham BBCA Jadi Incaran Utama Asing, Net Buy Rp877,66 Miliar di Pekan Terakhir November 2026",
+      "title": "Saham BBCA Diborong Asing Rp353,71 Miliar saat IHSG Turun 0,76%",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObEI1T0RLUHU2X2F3cURUamhzQjkzUzhpeWY1dERZRkc4aHlBS3RMaWxaZWY3dmlSbHc0d1BNck0teVlIUFpnZ1E5VG1PT2FLdzR2U25CWHM3Z0VJb0NpTFY2T0ltYnBZaVd4dUNmeDhBbVQ3b3R6VFcyQW9mSE9xbmNSTmpUTzlkYWY3QndYaVlndUJoZ2REbTY5Y2hYdzdaSUlLM0xSamMyUHdzMnlN?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 07:44:49 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWNLVDczMmN6dERCOHJUWVZLY01ubS1lR2t6akVIdzdTTElRRTJVVEVlazZpQW5ueFF0ZUw3alVFcmxDelE1NlhzbUt3U19vM2Q3NzZ0ZzEzZFc4SWFySTB6dlAtMUo0QUdPXzRWdHE1RDNqanB6WXRQOHVXUS1mWktB?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 03:46:55 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "buy"
+        "turun"
       ]
     },
     {
-      "title": "Investor Asing Borong Saham BBCA Rp 420,49 Miliar",
-      "source": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mYnpmeXBWZzMwQ0dDVm4tN25QOEI4VGFjN1JCQkRMZEZ3alBtQ1Z0eHQyY0ZYVWhoSzZvcndSdHhPY2gzM2pBbGNLOVFuQlVXdURaaWNOeGl4dkctdnM0b21R?oc=5",
-      "pub_date": "Tue, 01 Dec 2026 23:09:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "title": "Penyebab Saham BCA (BBCA) Turun Tajam Tinggalkan Level Rp6.000 Hari Ini",
+      "source": "Bisnis.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2hjTFBaTkI3Ri1nb0swZldtUkpvQ0t2WVlRTXUxUnN2SE5TdHFKMWVNbm5iZFQ5MmdnWnM3NkdjYnJMVHJDT25hM2JfN3pVam1JcFM2cm5paHhWRFpSQ3ZQUUlTYjZrdGpLdkVyTGpYY2lvQ0JmU1dZbndYcUVSakE1WVFEN0xtX1JnejdUM1ZEMjRNWDlEaVVqZkJWZTE4RC1hdGhjWXFsWXZFZHc5S3BwY1BBM1NZMV9wVVpJMA?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 11:06:04 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "borong"
+        "turun"
       ]
     },
     {
-      "title": "BCA Umumkan Pembagian Dividen Interim dengan Akumulasi Tahun 2026 Rp80 per Saham, Naik 45,5% YoY",
-      "source": "BCA.co.id",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc0lTRHhmMFdPSzhLOG5IX3J2LUJhNGZoc2w3eURmLTNZLUh1dlM4Wm1jcDhXeUgtRnBSTExLNDllY0lYUnQ0U3BHRl95VEtnSF9zVEpWMXgxeXlLbU5TTlBPOVdJZWJ5UUFvXy1uVjQySG55UFYzYWczX2dVdDdqalNFeUI4SzJtS0ZiZ2t4TFhzME9CVW00YTBXUTR1UzdKRjVOeFhzWFNGXzJnY2NNWERDN1AxTUw3Q25YT0NxdjlYbFRhYkY2dUNZaHJOazJYLUs3dlljVFN6eW8tYlZfbW0wZlcyYmNXWEN1a21xWnJuZEdVYVhpSDBoMmJzZw?oc=5",
-      "pub_date": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Bank Central Asia (BBCA) Tebar Dividen Interim Rp4,31 Triliun",
-      "source": "BCA Sekuritas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHN2WWdjc1pfX0lUZkN3VWlfOWg4RnVrVWdHb2FmLXkyR0xSaFcwRmd2TEplbHRpa3d0ek9LWmY2WEk0aFIwVTFPZGpPVE1IeVlhWWxSMkNoZmJ6Q1E4c1NVb2lvMnhHcjR6c1NrT0g3YW1DOXVFenJpd0ctbW9PX2ZYMnZCRWFUTDJTakI0VEtFaUpXUGNaTlkxZVl5N1dBY3liMDFNR2NnUDJuNXhrR0RsQQ?oc=5",
-      "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Investor Asing Mulai Buru Saham Bank, Intip Prospek Saham BBCA hingga BBNI di 2027",
-      "source": "InvestorTrust",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSElyRXk0eGo1Njg2M2hQN05XWWF5Yy03MUlTTXFoOHdPdUd0V0g4RmRxZ0lyc29kc1pBVnBKXzZPay1CeXdyR3ZOdEV5MmJmck1JSGdleHFIc0xxMThndHR5NzhWcVlVTG84UEhiSWRweUU4LVlQLW5CbmMwLWdKRk5QTkxuVkRXb0NtbkJRaHRieG1tcm5uY0IyZ2xIYmJNVUFVYmtGSHpmRkg4VEVwX1BBRFh4dW90ZEpZbg?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 00:05:00 GMT",
+      "title": "BBCA Saham Apa? Sektor, Kategori & Papan Pencatatan",
+      "source": "Pluang",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBid19pU3hCZWcxY3FLTDJ3cDBNcGxQV2tZZXNXcExZSDY1d0tjMmowQkNWcURKeTVzLUpTQnJncXkyOTdmdEFGb1FGMENkaXBUcWtrRGlZR3VVenZwV2xSZmVxNA?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 01:21:09 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "Saham BBCA Anjlok 2,83 Persen ke Rp 6.000",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44dmdRTlF0amdISFpNckVEUWs2bUtyRzZXWDBDMXVOQVZPY0ptbUsxd3RaZEU0YjJoSDBSdmxjOWJXaTZmdWtfNl9CdHhXNTVnUEhzZXh2dUhCZ2hhMF9nTDBZdGc3ZG8taWoxcg?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 08:14:26 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "anjlok"
+      ]
+    },
+    {
+      "title": "Saham-saham ini dilepas asing saat IHSG gagal menguat di sesi I",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVi01eFJidVF0bFpoQ0UyVHVFNWsyVWZXUlFPMWZ0YTktVm00TUVEYmtYeTlfNVRuWmllN1IycmwybmhkQUJxWk95ekx2djNoMzNrRHE4N0ZWU1ZqLUxHSmpmczlFQThUbTJZc3A3Q3lVOHVqcEZmV2xmejZ2REpuekFmUWFMUERaTVZRYVN4TENkUFlHanZmVFoyT2UxaHNBcXdfX3AtVnpmcU0?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 05:40:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
+      ]
+    },
+    {
+      "title": "IHSG Balik Arah Jadi Merah, Saham-saham Ini Bikin Berat",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOTcxZFY0d3IwZU5VNnl5TFktN1VuOTB4MHRESXkycU1YXzRKVi11aUVqeTVyYkVqVzRtbFVNbDB0TEFhZ1lJYUNTQTlJaWdYYXdLMmx5dW13ZUFacjVTZmNlNENJeEVQaG9VTm9wRy1hOTBWV0JidTctZWxWMktNLVNvMFV0bjl0NlJ4RGszR2FZdEVzcm5YU2x0Sm9uOEh0Uldwd25rMWJpdw?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 06:35:00 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "merah"
+      ]
     }
   ]
 }

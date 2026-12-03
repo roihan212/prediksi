@@ -1,40 +1,32 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.21,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.04,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 3,
-    "negatif": 1,
+    "positif": 2,
+    "negatif": 2,
     "netral": 2,
     "total_news": 6
   },
   "articles": [
     {
+      "title": "Saham BBNI Turun ke Rp3.650, tetapi Penguatan Sebulan Masih 15,14%",
+      "source": "infotoday.id",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMjZfY0NPY0I0QWpIb0szRW10TUdjSGQyMXF3MWdNSmhuX2pDb3F5aURSdGxSUFJKVmxNX1RsU0NGQVdaMy1TRkNoWVZoekdxM2p0Z1Uyb2w2VlpjT184MzlUdGxzSW8wV2RKRHZvNHdDZ01TYnZKSTUwQVlBZmhXVUhlbGhSZnBhRjJTUmp0Ukw?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 22:40:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "penguatan",
+        "turun"
+      ]
+    },
+    {
       "title": "Rekomendasi Saham Tim Analis Bareksa: INDF, SMRA & BBNI",
       "source": "Bareksa.com",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZng5WTRhazRDTWliNnVnTmNoQ1l3SnZZenRyaHc0WHZhYU5xeXFOUXJyU19vVVVucldGNTBqckxoX25OQkZYT2RFODF3UDBKY2dqRlB6LVZ3cmpMdG1udF9jTTFrRkNOWE45WTh0cEZNNENyRlRrTUhtdnBBNEluSWF2VVFVMGdEeVZWZjdtS0NLNUxFRU96WVRDRWt5VTh5RDlaa2lB?oc=5",
       "pub_date": "Mon, 30 Nov 2026 03:31:27 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Saham Big Banks Berpeluang Lanjut Menguat",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYV9yYnQtWVhtZkdfN3VISWMtbFQ4V1dJR250SVdxWkhHaW5Jall0eEZXUEJzVkZMcHBQLUFnTFFNaU9EXzE2OUt5RUlfRkpWcVBJU09wcW5adG9lVWRYMy1nNG15OUFWSmUweTg1LVFUYjNtdWFTdlFMalZ1TllZWk5R0gF7QVVfeXFMTjF0eWVNN0huT1BFbFZmSXlkVjdDYjRuTy1HN0xTNjdtOU11cE9ITm1NNENmZV9EZF9yaFlKbkN5ZWU3MFdBZTUzUHlxdTNhejZVa0pKVGVORHA4ejBTeGpjcmlCelk2VGViM3hKUHU0UDRsTHpnVWtxaFMw?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 06:20:59 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "menguat"
-      ]
-    },
-    {
-      "title": "Investor Asing Mulai Buru Saham Bank, Intip Prospek Saham BBCA hingga BBNI di 2027",
-      "source": "InvestorTrust",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSElyRXk0eGo1Njg2M2hQN05XWWF5Yy03MUlTTXFoOHdPdUd0V0g4RmRxZ0lyc29kc1pBVnBKXzZPay1CeXdyR3ZOdEV5MmJmck1JSGdleHFIc0xxMThndHR5NzhWcVlVTG84UEhiSWRweUU4LVlQLW5CbmMwLWdKRk5QTkxuVkRXb0NtbkJRaHRieG1tcm5uY0IyZ2xIYmJNVUFVYmtGSHpmRkg4VEVwX1BBRFh4dW90ZEpZbg?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 00:05:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -51,26 +43,38 @@
       ]
     },
     {
-      "title": "Asing Kompak Buru Saham Blue Chip saat IHSG Hijau",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXgzSTlaZjJkam00b0Q4VGVqeDE1dWljamdkQzlKOVpiUDU4enVYWEhUYmQ3U3NJRTM2QlF1ZXFKeGJZcndKT0ozTDZUTE1RWDgzLUhGejhLWkdRUlZsYk9DUHYyUmU0VHdiSnpqOEdMUjh1dm1VVlB2NTFmaGRKRDZKamhUZUlGTTFWc0ZyWVlPcHl0MGhHeGp0SnVqZUlUZDFUZ29fdnhJY0RHN2phetIBtgFBVV95cUxQdTFBeDl2VFN3ZzJxSVZzb2RwWERUbnJmVklSS0JlNG9vRWtpM2ZUcnJ6YndLX1EtVEJYaUlwM2dROVEyNDQxeHBYeHQ0ejh5ZTNHNjNFVEZoVDluOXk1MFo4NmxobWIyak96MmtuazE1c2tEalE4TTBQWU9RYno3dVBQcnFiU09VbDl6ajZXXzhRWDRNdUdnRHA0WFlxbzZldXRJZXJoakJKdVdldHdDYng1UXcwZw?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 00:20:20 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "hijau"
-      ]
-    },
-    {
-      "title": "IHSG Lompat 1%, Investor Asing Net Buy Rp600 M: Borong Saham BBCA",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekk4SkJBeDl2WmhXRjNJXzkySXJwQVRWeXc3bUZmOG9NS0hBT2oxcmdKNnltdURCcHlfbUJIMDdqMjdpYXhiZUNwTWdpRHh0c0FSd1Jhc1kzazVMTXh5a2VTazFxaFBka1M3ZjNQc29WMFFudTJPN3ZUb19UbGNzNjRvRHFzVDgwOVFmX2dCZkNZWEpvdVM4elBaWnFWb3hJTHJvUDZDN0xJajhUVXpVaWZ5STU?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 00:29:02 GMT",
+      "title": "Saham Bank Menguat Seiring Masuknya Dana Asing dan Pertumbuhan Laba",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkF3Q2pIOWZVMTY0Szg4RUFZdDNINnRhRUxkZVdMb2U1YVU3WHp4SzBHWGpQeVI3R210NFVJbzc1MGF3Wl9LazBCbWR4VVFsdm1lWVNmUlhBRUdNUXg2TjNhQWphaHRGMHZXTXNJVkxMVW43d1R3c1ZzN3hlOWhsRS11LVNVUXd5TzBSMHNoS0hCTFh1cWZmS0tDbHhxTUc3d05ocNIBngFBVV95cUxObmJBVmtodXUtdnpXQzJpU1lhbXJiRzJObEc0UUFuMWFBc1g3c09nVjc1VEdWbmQ2Z2VFV29RMUhZU0llWkpGZUI3enFRY19QeTh2QlZJZjlUeUN0aktzUFFreWp4d05kN3FOY0RKclB0OFFDMWotM0RJTjFiLVV3S2dMZkNDWDVFUVFJZWkzREsyRnI3SGxTRmJpdnMtQQ?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 07:38:47 GMT",
       "sentiment_score": 1.0,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "buy",
+        "menguat",
+        "pertumbuhan",
+        "laba"
+      ]
+    },
+    {
+      "title": "Asing borong saham bank-bank ini saat IHSG naik 0,97% di sesi I",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0xaX3p5ek9vdEdjQmd4a21fVHRkcGF4OWIzRjJnR21WdkFHU2RVVFNMcTZUMmRCOTkyY0M4YXZPZWRJX3NUVWlOMmYzM24zY0tnMUxRMUxUaU9CanZKeVM1NzdMSjI4dGEzLXQwLW5QaklwZk5tbVVGSGdDSE5PSnlPdTdMWVp6NS04TmFVNlp6Ul9oeFcwcXBBRzJLZU04Q3ZTZUF0QUl2dw?oc=5",
+      "pub_date": "Mon, 30 Nov 2026 06:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
         "borong"
+      ]
+    },
+    {
+      "title": "Saham BBNI Diskon di Tengah Koreksi IHSG, Bagaimana Prospeknya?",
+      "source": "Kompas.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXJXM2JYNXZvRC1vN0xIeW5nMXlSdXF2WnVLd2dEWjkzY3o0T2tiWjBVc1RrcmhpTkVkTHFET3pVOWNURWlRVURzQWozeWpORmhzS0Zhb01MaWkxUFBfNm5BUTlhOGZKT1pEeHhVczJ6ejIwOWtSNUV4LWRObmFrZkhCZjBZQnlCZUZvVG9GaFE1MG9qcGxhbGY2cThjMzFaZ1dTLUNpOFZjUnJmX2s2cWsxcw?oc=5",
+      "pub_date": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "koreksi"
       ]
     }
   ]

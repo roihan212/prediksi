@@ -1,23 +1,25 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
+  "sentiment_score": 0.33,
   "status_color": "green",
   "distribution": {
-    "positif": 2,
+    "positif": 3,
     "negatif": 0,
-    "netral": 4,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Saham Bank Mandiri Bertahan di Rp 4.040 Usai Tekanan Jual",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92NFViMG05d3lIcEdiMERsb3hmZTFISVY2SC0wYklHbmVjLU13VlU2NW1fVjVKWERnUTZ2c0lUdWIyTC16Sk12Z3RaLXhxSjJ3dGJmWGJOZVJQNjcyM0lONEdPUS0wSzA?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 05:22:36 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Momentum Pemulihan Saham Bank Mandiri (BMRI)",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdkFibk5OeXozdXYteW9hUkU4SzJrT3JWVHhET25ka2ZvM1NlRVRDYmRrX2R5Xzdvb1Zlc0NVRFZxNkMzTDhfU0NKbUFUZklySGpYYTB1V3FHaE9YOU00Z0JsamRIbkMyd2d0OWIyQjl5dFg4anNZM1BhbUpyUWx0dWJB?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 05:17:22 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "pemulihan"
+      ]
     },
     {
       "title": "Bedah Saham BMRI 2026: Kinerja Bank Mandiri, Dividen & Target Harga",
@@ -31,45 +33,44 @@
       ]
     },
     {
-      "title": "Bank Mandiri (BMRI) Siapkan Rp 1 Triliun untuk Lunasi Obligasi Desember 2026",
+      "title": "Saham Big Banks Masih Jadi Pillihan di Tengah Gejolak Pasar, Simak Rekomendasinya",
       "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXQ2V2s5WEk3MExHanBrMWtWbl8zMGlqc01Cb0RxTVEydjc5bDkyQWJ6bkwtcUJncXVRUmVGMWZyTWdwUlh5QkFNbFJIRVNsQW5MYTYtZkRjQW5fc3hFLXlrbk1VejJOMGIwS3hFTTZ3WTdGdW1vNEdwNHBUSFhHVE5pRzBPejVPTXBkRnZmZUVKQlR4WUtLVHR2YUJjWTdCOEtGdEdWU3hLYTVXRXfSAacBQVVfeXFMTzJTSUlLOV9ZMkFhNEhIMzdnUXpMMWZWWkhVQUtZdThMeTRfZlZIOGUxcG5feDg1M19nM05wejkxRkp4OEZ3SENfdDBJS1dLengtSHJzWGlRZXEzYkU3aS1mZGppZG9DZTJDWUNCYWFJZzJRY2RWcmMxczl3UGhqa3diZ05iN2JXRnhWbzJXR0ltRmZ5YnVpN1BJUTNFM25XV21Qb2VUeTQ?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 15:28:48 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnIyNkZVWW5mUFBFY2oxN2hOZWJuTWFhb0F5YlpJdVVZTm16Y0M3Y0dCRFliaGZuaVB4VnctSnlfcXZzYXpaQTZBZUMxX3hpNVBjTGExWndjRXkzTmRtVENyWjQxNWwxZ0FiOEJSMnBGNGZtWFlxOXJpRVk1OGliU2lWWVFNbGctUDZKcC10TnhXd2FmNHBSSmFiWFpZd2JhZWlvU2ZTOEgxQ2t2OGIxcndicWZnUdIBrwFBVV95cUxObmJuVmtyTVh3UEo5OERESGdPbTRFNk1lSVlXODRtUkVuM2pRMHhJWWVzZWo3aG9uTW8yQ0hBa1RLWVpmdnJ3RHpUUlk5N00wU1FJMU5sNVBDNEhyenlmZXlsMGs0b1ppbUpJeUUzZWdXNlZxRFRNLVhndHRkYlMtV1VrMW1wWHFERThzZ3JMRHhPVTVVdTFmU0JHWVVrcFZrNHpjbC01amxXak01WTE4?oc=5",
+      "pub_date": "Fri, 04 Dec 2026 05:49:22 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Dividen Bank Mandiri (BMRI) Sudah Ex-Date, Masih Menarik Dikoleksi atau Justru Rawan Koreksi?",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPakYwUUNEdndmdnJ5OEZFWmdrS05KUVdxMXdOczA5Qk0xaXRna29QYU1Qdzc2Q0xlWTlDYWp6TTJqaHB2aTVJRDZQM3JTSjVubm1vRFZKclZlRkl3Wnd3WThfTHFmSE1kd0NWUHhoTkJjdGdpUzNLNm1kZTN1YThKeTJLVXdkZGRvMGd3cUJHYlJaNzl3WTNZdWJPdHhrQzRjZVUtOE9WREpiR1VUcExBU29pY1hraEJuLVZBNVpTYU4wVXJxY1FvcmJpY3EzWVpXQlhB?oc=5",
-      "pub_date": "Mon, 25 May 2026 07:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "dividen",
-        "koreksi"
-      ]
-    },
-    {
-      "title": "Polemik Rekening Donasi Pati, Pakar Ekonomi Umsura Soroti Risiko Kepercayaan dan Saham Bank Mandiri",
-      "source": "Universitas Muhammadiyah Surabaya",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWNvQVJpRDA0OXNDTGZ5cVBIcWhzQjY4QWhNYkttQnZCdWJseUFpTHhURVpYVG1jakoweFhXZzN0RTR4OWF6NEQ5LWY4UjBJcmo2dkpScXNUNGJZVVV5a3hENXN0OFhuRGxUUlNTcjBNUTZOdDdZbTctQk5XX25ONTc4WnB0a1BjSVVVNHJjWm1EVWFjeUZaREt3WGRHRE5ZcWpTdGN4cGVmZHM5OGpZSW1BWTJUQTJBeTYwVnprOThIeTlYaU0xemNkc2FXTktxemc?oc=5",
-      "pub_date": "Wed, 26 Aug 2026 04:03:24 GMT",
+      "title": "Bank Mandiri Buka Suara soal Gadai Saham Perusahaan Haji Isam",
+      "source": "beritanasionalupdate.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDR1QVRLRFVLYlBUWTVmSVRwY2x6VkQ3T215N1UycE9rUHRlWTlneGE1amoydmFUUWpzeFhyYTBpbEZCdTkwYkp0dHhycllBNVFjUnFKNzdPcmVfV3FHZlJpTmY1QktXTExVSjhIUDM2Z3lYbktWcXlIWjV4VjI2YTZ5cUtsUHRRdk1xa0R0RDNHRWRvODJoMGR5bFUyV3h4TDJ4QWZZdjBpWkFZWkdGUFhn?oc=5",
+      "pub_date": "Mon, 19 Oct 2026 07:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Dividen BMRI 2026: Rincian Interim & Final",
-      "source": "Pluang",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTRUZjYWdyOTY2RDYwQjdVVVZnSDVzSk5qMlhpNGkzUC1FdmFoMGtNSkVDZ3JYS01TRDdXQ0hJLVJBM1puMXlXcVlseHBySkZmTEdhR0J4UTFUanhMNHQxMWZSdnJnZw?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 10:51:33 GMT",
-      "sentiment_score": 0.5,
+      "title": "Bank Mandiri Catat Pertumbuhan Laba Tertinggi pada Kuartal III 2026",
+      "source": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZkpxMkZxOU43S1dmN3hENUdUeEN3VVVHYTk1UjlIR3ExZ2RkWWJCNXl0Q0wtUHpEVjctZWZNdW04OWtQcXdRR29pNWVYTzZqOVpXTlRPb3M5MjJ4MUhPMWdjLXk?oc=5",
+      "pub_date": "Fri, 04 Dec 2026 07:40:04 GMT",
+      "sentiment_score": 1.0,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "dividen"
+        "pertumbuhan",
+        "laba",
+        "tertinggi"
       ]
+    },
+    {
+      "title": "Saham Bank Mandiri Bertahan di Rp 4.040 Usai Tekanan Jual",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92NFViMG05d3lIcEdiMERsb3hmZTFISVY2SC0wYklHbmVjLU13VlU2NW1fVjVKWERnUTZ2c0lUdWIyTC16Sk12Z3RaLXhxSjJ3dGJmWGJOZVJQNjcyM0lONEdPUS0wSzA?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 05:22:36 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     }
   ]
 }

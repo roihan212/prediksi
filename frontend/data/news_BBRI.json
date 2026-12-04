@@ -1,12 +1,12 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.5,
+  "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
-    "positif": 5,
+    "positif": 2,
     "negatif": 0,
-    "netral": 1,
+    "netral": 4,
     "total_news": 6
   },
   "articles": [
@@ -23,43 +23,28 @@
       ]
     },
     {
-      "title": "BRI Catat Laba Rp 44,29 Triliun dan Target Saham Rp 4.010",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3YjNMNFF2QU05Zm95cGxDMXhBQl8zQ3hHSkhHSjJ2eTZkTXdWeVM0dXh1NEZ5SFdYbXgzR2ZfanNYN25RTVJ2T29TcHpMbHZBUkNmdlVKZWJzdw?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 11:54:42 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "laba"
-      ]
+      "title": "Lampaui Target Kredit, Intip Rekomendasi Saham BRI (BBRI) dan Prospek 2027 Ini",
+      "source": "InvestorTrust",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWRUbHNpY2U5c3BoUUF5NlhtcEhpeko3NUVwd1pFemMzSHYwNzdTbVl0Rmppd2xmdk4yV3BWOXJrSTdrWkQ0Z3M2MmtEd0JZZXgycmQ1amNaM2s1alhQT1MxT0Vsd2w2LVcyWklYeTFfRVlpaUQ0ajlXMzNfZWlqOWdXSUZrS3M4NkE3b0hfaXRiRVByaWRCdVlsaF9DTU5Ha3FGdVgwRTZHLXM?oc=5",
+      "pub_date": "Fri, 04 Dec 2026 01:09:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
-      "title": "Saham-saham ini dilepas asing saat IHSG gagal menguat di sesi I",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVi01eFJidVF0bFpoQ0UyVHVFNWsyVWZXUlFPMWZ0YTktVm00TUVEYmtYeTlfNVRuWmllN1IycmwybmhkQUJxWk95ekx2djNoMzNrRHE4N0ZWU1ZqLUxHSmpmczlFQThUbTJZc3A3Q3lVOHVqcEZmV2xmejZ2REpuekFmUWFMUERaTVZRYVN4TENkUFlHanZmVFoyT2UxaHNBcXdfX3AtVnpmcU0?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 05:40:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "menguat"
-      ]
+      "title": "Saham Big Banks Masih Jadi Pillihan di Tengah Gejolak Pasar, Simak Rekomendasinya",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnIyNkZVWW5mUFBFY2oxN2hOZWJuTWFhb0F5YlpJdVVZTm16Y0M3Y0dCRFliaGZuaVB4VnctSnlfcXZzYXpaQTZBZUMxX3hpNVBjTGExWndjRXkzTmRtVENyWjQxNWwxZ0FiOEJSMnBGNGZtWFlxOXJpRVk1OGliU2lWWVFNbGctUDZKcC10TnhXd2FmNHBSSmFiWFpZd2JhZWlvU2ZTOEgxQ2t2OGIxcndicWZnUdIBrwFBVV95cUxObmJuVmtyTVh3UEo5OERESGdPbTRFNk1lSVlXODRtUkVuM2pRMHhJWWVzZWo3aG9uTW8yQ0hBa1RLWVpmdnJ3RHpUUlk5N00wU1FJMU5sNVBDNEhyenlmZXlsMGs0b1ppbUpJeUUzZWdXNlZxRFRNLVhndHRkYlMtV1VrMW1wWHFERThzZ3JMRHhPVTVVdTFmU0JHWVVrcFZrNHpjbC01amxXak01WTE4?oc=5",
+      "pub_date": "Fri, 04 Dec 2026 05:49:22 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
-      "title": "Dividen BBRI 2026 Capai Rp346 per Saham, Cek Rincian Jadwal dan Perhitungan Yield",
-      "source": "Stabilitas.id",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa291MDdnYms0dnVzNUUzNTNkWjhpTUcwaWVGX25US2EzWW9XSEFJUy00ZUI4S2U4NExnN2loLVNadmh2a1pBa2VhMFBsQ2FQMTAyMlllVTZ5S3NnVmt0dWcwRS13ZERoWXVBR3UyY3hyeUJjbEd1ZF81M196TTktN0wwQkRyU2htYW50RkU3QXpfSTdyaXRiMTBMLVBqcWh6cHg4X19sSEdKM3c?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 05:56:10 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "IHSG Merah di Sesi I, Tapi Asing Terpantau Borong 10 Saham Ini",
+      "title": "IHSG Merah di Sesi I, Tapi Asing Malah Borong 10 Saham Ini",
       "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYm9TdF9rc2h2a0F2em5JNjFVX0xaRndGbVZUZWZUUDViQmgxQTJnSURkMzBDVFRzYlZCUmgyVGFXQ1hMalpmZjBvRnBKMjRHVm05b2xUR1dudFZVbV82ODNNV3AxcVc1YTFTTWIwT2ZFZHloS3NrclZmSzlNTEpOcXRKRGNDMmQybndxYzhvZUxLUmZjVjJwLWRtQlFKcjFuNjQ0WUQ1eF9RbjFfenBHUGJDcldFOHVkU3ZOSjR4b3fSAcYBQVVfeXFMT1Q2M2djNmFFMlhYdHowYWdIV1dFc3dTSUM4UkxVTUhnQm9hdWowWGtkd2dORkpQU0wtckFES2p0TEhEU0FWdmhSNmFCNy11a3lOaS1HaTVlSXdQbmhOVlNzWGZxNnY2ejlFSlBUTDVEUXMxb2dUNEFFbkpmeXFYU0JnOWFRT0M5eW0zYXQyLVlMSDQxTEdIenVzdnpQd0tVd0huU2ktMXJUczcwekpWLXRIRUJ2MHdvSjBYbUdlNjNXMTdXMXp3?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 06:14:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1RXUUFhbGNQODZWOWtGVV9Ga3FrejJVc1NfaWJNeXlEYVpTVm0wRWdWSHdBak5tbHZ4cXpuTWRsUlRSMGpPZkhfdXZKeVZwVUlXNmNqX2RtVDhOaVhtWERiUm5zN2ViTTFqeVdJSjVLREcyTzhJRVBBMjU1bWM3YXpsS001Qjc5R0VJMkhoWF93UDJYX2k3NElIR19xYXhZUUlmZm1xT0Y5T0laRWlKTk51WmpHQXZicXVj0gHAAUFVX3lxTFBBTGRvX0pFSVJlZmJtNU9xaG45eGJBRl9sdk1nOTlJV0toM3NPOVlaNXBKQ2lVZVRlV2QtR1hjMjRZYTVhMUh2dzIwMUhDVld0ZTFnc1hiM1VlOHhTdVN2dXFsOUltMUE1RU1SUlVxZG04TEw1NGdMM2RIYVJVajgxcEhMNHpJVi0yN3AyS3ZPVFNUaVBvLW5HZE5KbzZWd0Fuck53bEFsRjBLTF9CajVsMkZDV014alRKdll5N2ZXdg?oc=5",
+      "pub_date": "Fri, 04 Dec 2026 06:13:10 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": [
@@ -77,6 +62,15 @@
       "keywords": [
         "dividen"
       ]
+    },
+    {
+      "title": "Pemegang Saham BBRI Bertambah 38 Ribu, Free Float Tetap Jumbo 46,28% per Maret 2026",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGhvb2dxYkFaMWR0VmVSMTREdGtaTHJEV3FEY09NVUV2SW41NmhxT1FhZnJ5RjBfbXZmaHJwSzh4NGRva3NaeGF5dm03Q3FWVFZIanFwUndVa3M3UmpnSHRSTGE4U2pVWDlHbVB2Z2FpdEI5X2hfS0F2ZHFMN09vVXBlbXgwUmdVUnZJQTBoSVFLQ1hsWkZMZGFIZ0FrYXh0Y05lU1pWZGV3SGxBRXpyYnVHbHN1QkhyZVR5aTFISGkyRGRwc053?oc=5",
+      "pub_date": "Mon, 20 Apr 2026 07:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     }
   ]
 }

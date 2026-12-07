@@ -1,76 +1,13 @@
 {
   "ticker": "BBNI",
   "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": -0.12,
+  "sentiment_score": 0.0,
   "status_color": "yellow",
   "distribution": {
     "positif": 0,
-    "negatif": 1,
-    "netral": 5,
-    "total_news": 6
+    "negatif": 0,
+    "netral": 0,
+    "total_news": 0
   },
-  "articles": [
-    {
-      "title": "Saham Big Banks Masih Jadi Pillihan di Tengah Gejolak Pasar, Simak Rekomendasinya",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnIyNkZVWW5mUFBFY2oxN2hOZWJuTWFhb0F5YlpJdVVZTm16Y0M3Y0dCRFliaGZuaVB4VnctSnlfcXZzYXpaQTZBZUMxX3hpNVBjTGExWndjRXkzTmRtVENyWjQxNWwxZ0FiOEJSMnBGNGZtWFlxOXJpRVk1OGliU2lWWVFNbGctUDZKcC10TnhXd2FmNHBSSmFiWFpZd2JhZWlvU2ZTOEgxQ2t2OGIxcndicWZnUdIBrwFBVV95cUxObmJuVmtyTVh3UEo5OERESGdPbTRFNk1lSVlXODRtUkVuM2pRMHhJWWVzZWo3aG9uTW8yQ0hBa1RLWVpmdnJ3RHpUUlk5N00wU1FJMU5sNVBDNEhyenlmZXlsMGs0b1ppbUpJeUUzZWdXNlZxRFRNLVhndHRkYlMtV1VrMW1wWHFERThzZ3JMRHhPVTVVdTFmU0JHWVVrcFZrNHpjbC01amxXak01WTE4?oc=5",
-      "pub_date": "Fri, 04 Dec 2026 05:49:22 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "IHSG Merah di Sesi I, Tapi Asing Malah Borong 10 Saham Ini",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1RXUUFhbGNQODZWOWtGVV9Ga3FrejJVc1NfaWJNeXlEYVpTVm0wRWdWSHdBak5tbHZ4cXpuTWRsUlRSMGpPZkhfdXZKeVZwVUlXNmNqX2RtVDhOaVhtWERiUm5zN2ViTTFqeVdJSjVLREcyTzhJRVBBMjU1bWM3YXpsS001Qjc5R0VJMkhoWF93UDJYX2k3NElIR19xYXhZUUlmZm1xT0Y5T0laRWlKTk51WmpHQXZicXVj0gHAAUFVX3lxTFBBTGRvX0pFSVJlZmJtNU9xaG45eGJBRl9sdk1nOTlJV0toM3NPOVlaNXBKQ2lVZVRlV2QtR1hjMjRZYTVhMUh2dzIwMUhDVld0ZTFnc1hiM1VlOHhTdVN2dXFsOUltMUE1RU1SUlVxZG04TEw1NGdMM2RIYVJVajgxcEhMNHpJVi0yN3AyS3ZPVFNUaVBvLW5HZE5KbzZWd0Fuck53bEFsRjBLTF9CajVsMkZDV014alRKdll5N2ZXdg?oc=5",
-      "pub_date": "Fri, 04 Dec 2026 06:13:10 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "borong",
-        "merah"
-      ]
-    },
-    {
-      "title": "Analis Tetap Unggulkan Saham Bank Besar hingga Akhir Tahun",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hSGMxalJPX1NZQWwyUnZQa0NoZDZJZEIzeS1NUXB2QjV4N1VVWERkUVppR21zZUNCUFFjemVHZThOd1p6dE1MRDdmb3RjdG9nUFRFMFRDQUo5V2pXcUlxQmRMakxMdWlRWEE?oc=5",
-      "pub_date": "Fri, 04 Dec 2026 05:51:28 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Saham BBNI Turun ke Rp3.650, tetapi Penguatan Sebulan Masih 15,14%",
-      "source": "infotoday.id",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMjZfY0NPY0I0QWpIb0szRW10TUdjSGQyMXF3MWdNSmhuX2pDb3F5aURSdGxSUFJKVmxNX1RsU0NGQVdaMy1TRkNoWVZoekdxM2p0Z1Uyb2w2VlpjT184MzlUdGxzSW8wV2RKRHZvNHdDZ01TYnZKSTUwQVlBZmhXVUhlbGhSZnBhRjJTUmp0Ukw?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 22:40:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "penguatan",
-        "turun"
-      ]
-    },
-    {
-      "title": "Asing Lepas Saham BBRI Rp505,26 Miliar Sepekan, Terbesar Kedua Saat IHSG Naik 3,73%",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3daallEU21RNHVYWnJtY2dnYmFHNERTNmtsZDEtbWVLUjZybk1JWDFBeU45eDFuYks0WGYtS3BkTzJSRU85UjJ4ZzRRdF9Cb196QWxWZE9CMS1iY0p6UllKeUhVd29GNktJamdDUVB3aGtsM19YRGRYSDBUWEhkRW5pVzNyZw?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 07:14:43 GMT",
-      "sentiment_score": -0.75,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "lepas saham"
-      ]
-    },
-    {
-      "title": "Investor Asing Mulai Buru Saham Bank, Intip Prospek Saham BBCA hingga BBNI di 2027",
-      "source": "InvestorTrust",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSElyRXk0eGo1Njg2M2hQN05XWWF5Yy03MUlTTXFoOHdPdUd0V0g4RmRxZ0lyc29kc1pBVnBKXzZPay1CeXdyR3ZOdEV5MmJmck1JSGdleHFIc0xxMThndHR5NzhWcVlVTG84UEhiSWRweUU4LVlQLW5CbmMwLWdKRk5QTkxuVkRXb0NtbkJRaHRieG1tcm5uY0IyZ2xIYmJNVUFVYmtGSHpmRkg4VEVwX1BBRFh4dW90ZEpZbg?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 00:05:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    }
-  ]
+  "articles": []
 }

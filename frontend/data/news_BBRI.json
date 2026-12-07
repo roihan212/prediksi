@@ -1,76 +1,13 @@
 {
   "ticker": "BBRI",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.25,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.0,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 2,
+    "positif": 0,
     "negatif": 0,
-    "netral": 4,
-    "total_news": 6
+    "netral": 0,
+    "total_news": 0
   },
-  "articles": [
-    {
-      "title": "Bedah Saham BBRI 2026: Prospek, Target Harga, Analisis Fundamental, Buyback & Dividen",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWtJTDA3V0FFUHF5M2tEckhwVEUtalQzU2p3cGxmeE5QWWx2MlVsdkE2SU9ScUl2cHQtMHVxRHAtU1NDWUE1NXlsSno3S1h0Q0hDVW1UbWFwT3d4WVdEMlBlS0diR1o4dkVTZHF4bHc3dTRtSVJCZllQblZfdDMyZk52VXVOMkhfUHJCNlpKWkM1UENsemwzcTY1V0taWkdaUDZqTlpEcEVSNkUtWFFEYUhqOEw?oc=5",
-      "pub_date": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "buyback",
-        "dividen"
-      ]
-    },
-    {
-      "title": "Lampaui Target Kredit, Intip Rekomendasi Saham BRI (BBRI) dan Prospek 2027 Ini",
-      "source": "InvestorTrust",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWRUbHNpY2U5c3BoUUF5NlhtcEhpeko3NUVwd1pFemMzSHYwNzdTbVl0Rmppd2xmdk4yV3BWOXJrSTdrWkQ0Z3M2MmtEd0JZZXgycmQ1amNaM2s1alhQT1MxT0Vsd2w2LVcyWklYeTFfRVlpaUQ0ajlXMzNfZWlqOWdXSUZrS3M4NkE3b0hfaXRiRVByaWRCdVlsaF9DTU5Ha3FGdVgwRTZHLXM?oc=5",
-      "pub_date": "Fri, 04 Dec 2026 01:09:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Saham Big Banks Masih Jadi Pillihan di Tengah Gejolak Pasar, Simak Rekomendasinya",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnIyNkZVWW5mUFBFY2oxN2hOZWJuTWFhb0F5YlpJdVVZTm16Y0M3Y0dCRFliaGZuaVB4VnctSnlfcXZzYXpaQTZBZUMxX3hpNVBjTGExWndjRXkzTmRtVENyWjQxNWwxZ0FiOEJSMnBGNGZtWFlxOXJpRVk1OGliU2lWWVFNbGctUDZKcC10TnhXd2FmNHBSSmFiWFpZd2JhZWlvU2ZTOEgxQ2t2OGIxcndicWZnUdIBrwFBVV95cUxObmJuVmtyTVh3UEo5OERESGdPbTRFNk1lSVlXODRtUkVuM2pRMHhJWWVzZWo3aG9uTW8yQ0hBa1RLWVpmdnJ3RHpUUlk5N00wU1FJMU5sNVBDNEhyenlmZXlsMGs0b1ppbUpJeUUzZWdXNlZxRFRNLVhndHRkYlMtV1VrMW1wWHFERThzZ3JMRHhPVTVVdTFmU0JHWVVrcFZrNHpjbC01amxXak01WTE4?oc=5",
-      "pub_date": "Fri, 04 Dec 2026 05:49:22 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "IHSG Merah di Sesi I, Tapi Asing Malah Borong 10 Saham Ini",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT1RXUUFhbGNQODZWOWtGVV9Ga3FrejJVc1NfaWJNeXlEYVpTVm0wRWdWSHdBak5tbHZ4cXpuTWRsUlRSMGpPZkhfdXZKeVZwVUlXNmNqX2RtVDhOaVhtWERiUm5zN2ViTTFqeVdJSjVLREcyTzhJRVBBMjU1bWM3YXpsS001Qjc5R0VJMkhoWF93UDJYX2k3NElIR19xYXhZUUlmZm1xT0Y5T0laRWlKTk51WmpHQXZicXVj0gHAAUFVX3lxTFBBTGRvX0pFSVJlZmJtNU9xaG45eGJBRl9sdk1nOTlJV0toM3NPOVlaNXBKQ2lVZVRlV2QtR1hjMjRZYTVhMUh2dzIwMUhDVld0ZTFnc1hiM1VlOHhTdVN2dXFsOUltMUE1RU1SUlVxZG04TEw1NGdMM2RIYVJVajgxcEhMNHpJVi0yN3AyS3ZPVFNUaVBvLW5HZE5KbzZWd0Fuck53bEFsRjBLTF9CajVsMkZDV014alRKdll5N2ZXdg?oc=5",
-      "pub_date": "Fri, 04 Dec 2026 06:13:10 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "borong",
-        "merah"
-      ]
-    },
-    {
-      "title": "Dividen BBRI 2026: Jadwal Cum Date, Besaran & Dividend Yield",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmRCOE83WTFoRkExRnRLcUVxTHFoLVg1VFJEV2ItbU1tOGVjNDZ1cVJrY2xkSm1zQlAzMllZa0taUmNjaVRPSm01ZXRJTWlwbXFkZnZkb0psNHFObnRUYmlWb3JTOHptSXFXRzdBOW5TT1F0YmJMTG5KdFN4RHlPVFhDMVdrV1RZRmZGSmh5Q0o?oc=5",
-      "pub_date": "Tue, 01 Dec 2026 05:18:41 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Pemegang Saham BBRI Bertambah 38 Ribu, Free Float Tetap Jumbo 46,28% per Maret 2026",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGhvb2dxYkFaMWR0VmVSMTREdGtaTHJEV3FEY09NVUV2SW41NmhxT1FhZnJ5RjBfbXZmaHJwSzh4NGRva3NaeGF5dm03Q3FWVFZIanFwUndVa3M3UmpnSHRSTGE4U2pVWDlHbVB2Z2FpdEI5X2hfS0F2ZHFMN09vVXBlbXgwUmdVUnZJQTBoSVFLQ1hsWkZMZGFIZ0FrYXh0Y05lU1pWZGV3SGxBRXpyYnVHbHN1QkhyZVR5aTFISGkyRGRwc053?oc=5",
-      "pub_date": "Mon, 20 Apr 2026 07:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    }
-  ]
+  "articles": []
 }

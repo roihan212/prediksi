@@ -1,76 +1,13 @@
 {
   "ticker": "BMRI",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.33,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.0,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 3,
+    "positif": 0,
     "negatif": 0,
-    "netral": 3,
-    "total_news": 6
+    "netral": 0,
+    "total_news": 0
   },
-  "articles": [
-    {
-      "title": "Momentum Pemulihan Saham Bank Mandiri (BMRI)",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdkFibk5OeXozdXYteW9hUkU4SzJrT3JWVHhET25ka2ZvM1NlRVRDYmRrX2R5Xzdvb1Zlc0NVRFZxNkMzTDhfU0NKbUFUZklySGpYYTB1V3FHaE9YOU00Z0JsamRIbkMyd2d0OWIyQjl5dFg4anNZM1BhbUpyUWx0dWJB?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 05:17:22 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "pemulihan"
-      ]
-    },
-    {
-      "title": "Bedah Saham BMRI 2026: Kinerja Bank Mandiri, Dividen & Target Harga",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42Vkk3X20yci1MZ0l0elVXVm01UGlyQzJ6czAydjBqWXNqNE1hb2lSS21HQ1pxV1NUWkllZGlSRWV0UVFzU2x4Y2NoWkNEVFdYZVdaU0xVd2tjMng5aVlGdzkzRjdYUEVtcDJxWkNUM3N6X205SF9HRWFTX2pFUQ?oc=5",
-      "pub_date": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Saham Big Banks Masih Jadi Pillihan di Tengah Gejolak Pasar, Simak Rekomendasinya",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnIyNkZVWW5mUFBFY2oxN2hOZWJuTWFhb0F5YlpJdVVZTm16Y0M3Y0dCRFliaGZuaVB4VnctSnlfcXZzYXpaQTZBZUMxX3hpNVBjTGExWndjRXkzTmRtVENyWjQxNWwxZ0FiOEJSMnBGNGZtWFlxOXJpRVk1OGliU2lWWVFNbGctUDZKcC10TnhXd2FmNHBSSmFiWFpZd2JhZWlvU2ZTOEgxQ2t2OGIxcndicWZnUdIBrwFBVV95cUxObmJuVmtyTVh3UEo5OERESGdPbTRFNk1lSVlXODRtUkVuM2pRMHhJWWVzZWo3aG9uTW8yQ0hBa1RLWVpmdnJ3RHpUUlk5N00wU1FJMU5sNVBDNEhyenlmZXlsMGs0b1ppbUpJeUUzZWdXNlZxRFRNLVhndHRkYlMtV1VrMW1wWHFERThzZ3JMRHhPVTVVdTFmU0JHWVVrcFZrNHpjbC01amxXak01WTE4?oc=5",
-      "pub_date": "Fri, 04 Dec 2026 05:49:22 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Bank Mandiri Buka Suara soal Gadai Saham Perusahaan Haji Isam",
-      "source": "beritanasionalupdate.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDR1QVRLRFVLYlBUWTVmSVRwY2x6VkQ3T215N1UycE9rUHRlWTlneGE1amoydmFUUWpzeFhyYTBpbEZCdTkwYkp0dHhycllBNVFjUnFKNzdPcmVfV3FHZlJpTmY1QktXTExVSjhIUDM2Z3lYbktWcXlIWjV4VjI2YTZ5cUtsUHRRdk1xa0R0RDNHRWRvODJoMGR5bFUyV3h4TDJ4QWZZdjBpWkFZWkdGUFhn?oc=5",
-      "pub_date": "Mon, 19 Oct 2026 07:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Bank Mandiri Catat Pertumbuhan Laba Tertinggi pada Kuartal III 2026",
-      "source": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZkpxMkZxOU43S1dmN3hENUdUeEN3VVVHYTk1UjlIR3ExZ2RkWWJCNXl0Q0wtUHpEVjctZWZNdW04OWtQcXdRR29pNWVYTzZqOVpXTlRPb3M5MjJ4MUhPMWdjLXk?oc=5",
-      "pub_date": "Fri, 04 Dec 2026 07:40:04 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "pertumbuhan",
-        "laba",
-        "tertinggi"
-      ]
-    },
-    {
-      "title": "Saham Bank Mandiri Bertahan di Rp 4.040 Usai Tekanan Jual",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92NFViMG05d3lIcEdiMERsb3hmZTFISVY2SC0wYklHbmVjLU13VlU2NW1fVjVKWERnUTZ2c0lUdWIyTC16Sk12Z3RaLXhxSjJ3dGJmWGJOZVJQNjcyM0lONEdPUS0wSzA?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 05:22:36 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    }
-  ]
+  "articles": []
 }

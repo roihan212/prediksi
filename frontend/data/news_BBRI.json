@@ -4,10 +4,76 @@
   "sentiment_score": 0.0,
   "status_color": "yellow",
   "distribution": {
-    "positif": 0,
-    "negatif": 0,
-    "netral": 0,
-    "total_news": 0
+    "positif": 3,
+    "negatif": 2,
+    "netral": 1,
+    "total_news": 6
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Asing Borong Saham BBRI Rp264,52 Miliar Sepekan, Berbalik dari Aksi Jual Pekan Sebelumnya",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkdILWpBMFNjOVVHQ3ZIM2VjVkpqVXpVZEZsejdtOUEzRDB4eHFCQnYzc21JSzFQcWhsM3lKb18wckUxa0o1VDhHT2dwMml5SzZQSjgyNUg3RWwzVVI1WFdmT01idkR6R0g5MHhUb1BURXR0N2hUS2dYb1FpS0FielRyeUdZT0k?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 04:26:47 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "BRI Masuki Usia 131 Tahun, Nilai Saham BBRI Melonjak 36 Kali Sejak IPO",
+      "source": "rmolsumsel.id",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFBlN2lVakhGbWR1VndhTFVvTUpEeWNVaEFaYkl0QzM1WHpyZk5yUEhDcm1VYkN4NzcwM1RsbTJHZ2dsZ1ZTOWU3SXd4RnRrS2ZjZmFrRFZvOWdiYUpzMVd6Q2FvZmdyVWJQbi1yNExjYzFzT3JjTEliMjZrb3VoUmp3c0FHaDhUSVl3N29xNXJTSFVaQTlDdUo0Yw?oc=5",
+      "pub_date": "Sun, 06 Dec 2026 20:26:18 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "melonjak"
+      ]
+    },
+    {
+      "title": "Direktur Borong 1,1 Juta Saham BBRI di Harga Rp2.700",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZW93UTFSOEhLdmJLcE9fdi1IbHJrRnJlYjNXVnl1Z19mVDlESzU2MGlyWWItYkREOElONlEwYXpiNHVCX21WNjdiQWtNdm9nenJmQ1ZiSHFKOGxWVWNIenR3Rm5xV3FoZHY2cS1rMUZGNHpqRGNYd1pzZDVQTGdMbnl3R1hMQnVMYUFrU0ZkaXN6UVRWNEo3SUZLeVAwak1iWlh5N0MyZGtMeE9GeEppTlZ30gG3AUFVX3lxTE40bDhpVUc1M0c0VEQ2TExPWGtwRGdzWjl6WkdPejJWTUtBamItQlliUFhFdS15ZzhCcktMY0NOM0pubVFMR3ZlVHJ2YnhaOC1uZGNFSzdYYWFPS2pybmtHa2VxUTctWHZqSXM1TG5ZQzg2c05QNnZDUy1hMW5GYW5zOTQycW5jbzBwRVdQc1hBWUdNUndURmZBdTNaUEhtRDhwN2FMM0dwWFV3X2o0VWk3dGZ5ZzJjMA?oc=5",
+      "pub_date": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Saham BBRI Turun 1,3 Persen ke Rp3.040 Jelang Nataru",
+      "source": "infotoday.id",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pTVFIMHFVM05VS19rVnZpTmlDUTdMR0ZDSDhWX1ZIWS1Pbk5zUGhOTExPVmhRa0dlamhpWGpGbHlUd3JtSzUyend4bUVsWHN0SE5pRTFIdU1tNGd6cDNJZC14TUdoQQ?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 10:25:04 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "turun"
+      ]
+    },
+    {
+      "title": "Transaksi di saham Indonesia terendah sejak 2023, IHSG melemah 0,1%",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOG1lRUM5UWlOLS1VUzZPZy02YmVMbmQzaC1yWVhHcE1iQ19NNGs5WUtsa2pLNE9BMG9iQTl6ckNUX3gyQWprdUtUXzFIT1J0aGhBLXBRTDZSSnRTcFNIaW5oZ0d6SXo0V0lSa2JKMy10N19oNGRFWThwU2t5Skt3TVMtSUNkaFJqaUEzbWZPZk1Wb05nakVXWFZJRFJ1Y3JobmdxRWRTLUdHcWVlYVE?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 09:50:00 GMT",
+      "sentiment_score": -1.0,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "terendah",
+        "melemah"
+      ]
+    },
+    {
+      "title": "Lampaui Target Kredit, Intip Rekomendasi Saham BRI (BBRI) dan Prospek 2027 Ini",
+      "source": "InvestorTrust",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWRUbHNpY2U5c3BoUUF5NlhtcEhpeko3NUVwd1pFemMzSHYwNzdTbVl0Rmppd2xmdk4yV3BWOXJrSTdrWkQ0Z3M2MmtEd0JZZXgycmQ1amNaM2s1alhQT1MxT0Vsd2w2LVcyWklYeTFfRVlpaUQ0ajlXMzNfZWlqOWdXSUZrS3M4NkE3b0hfaXRiRVByaWRCdVlsaF9DTU5Ha3FGdVgwRTZHLXM?oc=5",
+      "pub_date": "Fri, 04 Dec 2026 01:09:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    }
+  ]
 }

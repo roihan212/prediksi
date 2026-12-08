@@ -1,13 +1,79 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.17,
+  "status_color": "green",
   "distribution": {
-    "positif": 0,
-    "negatif": 0,
-    "netral": 0,
-    "total_news": 0
+    "positif": 3,
+    "negatif": 1,
+    "netral": 2,
+    "total_news": 6
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Saham BBCA di Ambang Fase Krusial",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTFNCdDVhLWkwbzdkU2wwd25PcndVU2E5WGlpc05TTmMwQ0RuMzlobGR4MFlURXRaQ1hTZ1BjY1NnNmRTUVdsS3hJMndzY1hveGZfbVlmd2FOT1loWTU3VFdVM1BOTEFtTWdJVUZHMVUxb3JFWWc?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 06:02:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Kembali Borong Saham BBCA Rp331,31 Miliar, Harga Naik 2,52% Usai Sehari Dilepas",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54Uy05czJKTXpTV202Qk4zWlZiaVpfQ2g3dFM2NnhZWDVOcEJJblVLWXBVQkVNQ1JVWUZwWnh4N3JQMmsxd2F2RmRvSUNlRE1FdjdJSFVwMEpDSkZTZ3pjczZhbFhFR1Z3LWRFcVdzU0NoU0JnM1ZRT2JFVXFlQQ?oc=5",
+      "pub_date": "Sun, 06 Dec 2026 12:28:24 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Asing Borong BBCA Rp 2,67 Triliun Sebulan, Waktunya Masuk atau Tunggu Koreksi?",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTldQZEEybXZlQ051MFk2RjlOVVNsVm9Xa0p1RUlpdnh2Z3dGQ2FzdTZoOU44a2Uzd3ZpUkZfTUFsTktJTi1VQXkzSU80cnFqa1hSc0QzeHJfYk5sQmZuSVUxZVVfS2JxUXMzNVZtQUtGQTNjWFdGS2c3cTV2SW5JTGpUako3Mm1HOEdvWUtDZWxNckQwUzNNNmd3c2JyTFYzeThTakNReDJxVVBDd3c?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 22:49:51 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "borong",
+        "koreksi"
+      ]
+    },
+    {
+      "title": "Bank Central Asia (BBCA) Tebar Dividen Interim Rp4,31 Triliun",
+      "source": "BCA Sekuritas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHN2WWdjc1pfX0lUZkN3VWlfOWg4RnVrVWdHb2FmLXkyR0xSaFcwRmd2TEplbHRpa3d0ek9LWmY2WEk0aFIwVTFPZGpPVE1IeVlhWWxSMkNoZmJ6Q1E4c1NVb2lvMnhHcjR6c1NrT0g3YW1DOXVFenJpd0ctbW9PX2ZYMnZCRWFUTDJTakI0VEtFaUpXUGNaTlkxZVl5N1dBY3liMDFNR2NnUDJuNXhrR0RsQQ?oc=5",
+      "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "BCA Umumkan Pembagian Dividen Interim dengan Akumulasi Tahun 2026 Rp80 per Saham, Naik 45,5% YoY",
+      "source": "BCA.co.id",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc0lTRHhmMFdPSzhLOG5IX3J2LUJhNGZoc2w3eURmLTNZLUh1dlM4Wm1jcDhXeUgtRnBSTExLNDllY0lYUnQ0U3BHRl95VEtnSF9zVEpWMXgxeXlLbU5TTlBPOVdJZWJ5UUFvXy1uVjQySG55UFYzYWczX2dVdDdqalNFeUI4SzJtS0ZiZ2t4TFhzME9CVW00YTBXUTR1UzdKRjVOeFhzWFNGXzJnY2NNWERDN1AxTUw3Q25YT0NxdjlYbFRhYkY2dUNZaHJOazJYLUs3dlljVFN6eW8tYlZfbW0wZlcyYmNXWEN1a21xWnJuZEdVYVhpSDBoMmJzZw?oc=5",
+      "pub_date": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Penyebab Saham BCA (BBCA) Turun Tajam Tinggalkan Level Rp6.000 Hari Ini",
+      "source": "Bisnis.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2hjTFBaTkI3Ri1nb0swZldtUkpvQ0t2WVlRTXUxUnN2SE5TdHFKMWVNbm5iZFQ5MmdnWnM3NkdjYnJMVHJDT25hM2JfN3pVam1JcFM2cm5paHhWRFpSQ3ZQUUlTYjZrdGpLdkVyTGpYY2lvQ0JmU1dZbndYcUVSakE1WVFEN0xtX1JnejdUM1ZEMjRNWDlEaVVqZkJWZTE4RC1hdGhjWXFsWXZFZHc5S3BwY1BBM1NZMV9wVVpJMA?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 11:06:04 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "turun"
+      ]
+    }
+  ]
 }

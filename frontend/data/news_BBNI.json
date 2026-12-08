@@ -1,13 +1,81 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.25,
+  "status_color": "green",
   "distribution": {
-    "positif": 0,
-    "negatif": 0,
-    "netral": 0,
-    "total_news": 0
+    "positif": 4,
+    "negatif": 1,
+    "netral": 1,
+    "total_news": 6
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Dividen Bank Negara Indonesia (BBNI)",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OenNWSks2eVp0aW1QdGlhdFdWZVl1VGp0ZC1vTmV2QXAza1dkdFVLOWRCWU5HTkJoeHB6aHphOUhUWG1pSWVhUjlIY285dTVUNC04RTB6VmZ2amo5S0pLWWNBVDljVWtnckRwNmh4M1g2a1BDcFVn?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 04:09:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Asing Borong Saham BBCA, Ramai-Ramai Jual BBRI, BMRI dan BBNI di Sesi I Selasa (8/12)",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONGxhYWJJcXllSnRCTlRmR182Z2VKdTFlaWhvdThUWk9zTmh3MDZhZF84WUROMklWNlJCMlBPdFlaekVVS3REekZIaU9EX3VNUlFLa1lTOVlvVGxtRGlOTjNYeHp5elBGOHVPVll1MFhqSGp3eW40S2kzTGZnWTV0cXlwWDV5MDQyemh1ZWRfOUxORzRXTHhxR2hERmhVM1RISi1Ea0hPWlJtV3NCZ2FhWl9Kak9pUdIBrwFBVV95cUxNcXdSMWV1aTFBNmF5bk9aRWpCbDhlbThMbFkyZG5oRWp6blF6dTVaX21QVTJCRWJ1RkJDcFNFUWt0X1B6QnozQmlPejYwdFZ4NTRvVTBEOU52U1U1Yy05Y05tdThIVjd5aFQ0Nmppbm5KVXJWNVQ3UHJBX1EzQ2tpcnJhaFRXTmhDNW9yc0tHWmhoQnJJWXd4YndaU3VpX2I0akpvSzYwZnhNZWxLUTVz?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 06:23:31 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Saham Bank Besar Tertekan Risiko Kenaikan Suku Bunga The Fed",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qQU1lM0h0MFJSdkdJa3FrOEI0RGw3dXRSV2FlM21kWFg2QkJwNTBFS1YyRnI0a2pITGpSTno0UFc2VU5kTkxiM2VtU1RlOHBDZUNYX0pOb1QtNGZ3aU9hNkVtUG0wZw?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 07:44:54 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "kenaikan",
+        "tertekan"
+      ]
+    },
+    {
+      "title": "Saham BBNI Diskon di Tengah Koreksi IHSG, Bagaimana Prospeknya?",
+      "source": "Kompas.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXJXM2JYNXZvRC1vN0xIeW5nMXlSdXF2WnVLd2dEWjkzY3o0T2tiWjBVc1RrcmhpTkVkTHFET3pVOWNURWlRVURzQWozeWpORmhzS0Zhb01MaWkxUFBfNm5BUTlhOGZKT1pEeHhVczJ6ejIwOWtSNUV4LWRObmFrZkhCZjBZQnlCZUZvVG9GaFE1MG9qcGxhbGY2cThjMzFaZ1dTLUNpOFZjUnJmX2s2cWsxcw?oc=5",
+      "pub_date": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "koreksi"
+      ]
+    },
+    {
+      "title": "Investor Pilih Saham Bank dan Konsumer Andalkan Dividen",
+      "source": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBneHRiN3ozN3Ayd1NXaEU3TERRM1ZaS2pvREFLQ0ZsTlRKMkVHaFpZcDkwWG9tRlVRRUNPLU11SEJ6Z1dLVFZSbnNGVkt0c2VERGJ2NnBOZFg1ZVJEUlp5dHlR?oc=5",
+      "pub_date": "Sun, 06 Dec 2026 07:23:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Saham Bank dan Konsumer Jadi Andalan Pemburu Dividen",
+      "source": "infotoday.id",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TY3BHY3JzYVBlR0lqR2RGWEpRRWlpTU44cWZ2M2RnU1BRT1psSFUtSmRtYTZiaUZLbWV6Vm84TmhVZmtxajFIUjBlelQzVGVDWGxCdVB6LUhuWGJRUVF5VUczUlF4eHRwX2dzRw?oc=5",
+      "pub_date": "Sun, 06 Dec 2026 07:25:23 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    }
+  ]
 }

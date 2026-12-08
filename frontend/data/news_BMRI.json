@@ -1,13 +1,79 @@
 {
   "ticker": "BMRI",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.5,
+  "status_color": "green",
   "distribution": {
-    "positif": 0,
+    "positif": 5,
     "negatif": 0,
-    "netral": 0,
-    "total_news": 0
+    "netral": 1,
+    "total_news": 6
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjaWV6cVlSQ1h6aEVnSW9qbDU4NFNDbDhoUHhySVJ1ZU1pLU5INDhfWFBhcXJoSVM1dEw3dWFWbGhiZWJVdmctUHUtNnUtdWc3Si11SlF3azFsQWcyU0lGVHdMOWJOZw?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 11:32:44 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Daftar Saham & Jadwal Dividen Interim 2026: ADRO, BMRI, BBCA, UNVR",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1B0cmpXQ1NBdXBnZlF3SkFyWkdWWk8yLU42ZnRGRWd6MTAtMFhzM21MYmhPWHp5WEV0cFZVM3ltZzJMQjlkazBYR3dGUGx0TDVUVHFYT3JWZGlIUVNLN2xzazd1RVVaY01GU3RzWTh0RzFzNkNUelQxaV94SnVSLUlFN003UG85SVp1WjNqNDVoU2dsMnNB?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Harga kembali di bawah Rp4000, Direktur BMRI borong saham Rp2,8 miliar",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnZ1WHJsYjFpa1E0MGhxSnpKcnRpc1pqUW01aXVuRnpZei15a01FdUVUTlY5aUpRcWRLRVMtam4tRGtOUlJHZmZTMGhrXzAwSGJVRzNxYWxKeGJwRkt1X281eEpEZW9iX0cxQVN5bFFYQW9Kby1aamdfQUJ0N0k0M2RNbzI4TVNUNWlWNEVBYjl4LW9IWHlMMlZfTnZJdmI0el9za1FHYjFPeG91MU9CZUFGMA?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 09:10:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Laba Bersih Bank Mandiri (BMRI) Tumbuh 16% November 2026, Simak Rekomendasi Sahamnya",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkhmVTZzZXBLS1NFMWo3eDNFNVVOR2M3VTAzU3dJUGJmWnpsWDhwYmRHbTRRU1ZlRG92MUdTMHFCUzR0R2tiQ0lBcjllVFVEM0JVX21xaVN4NUR0bjZNZVh4WE1yeWRQaVVVVk9JU3VEWF8zYXNjT3BOaWF3cWVFOHZIVllGRERzNko5b2RlS2pOdW5iMkZ3cG1QSjVDRV9YVUgxVTJINFJveXFtQWR1bjkyYUxXQdIBrwFBVV95cUxNT2ZmRFVlQnh1ekFyeTJiaGpQdGhyYU5Pblk0M3ZDSjFtVE1hYmxWUU5mcVBCYmlkM2NPV3FDLXZQb3pzakRSS1lCV1E5WlRNTTRvLTFCNG9hbTBvdVFOM01iUzIxRWE3VjVzQUZwWGNkaHJmQ2J5Q2VQMnpFZ3JFSXY5OHYyYVhFblJ1VEpYWVlUdFp0QVVuMnFPbW1URXZDNTRnY3p5WmxJdHVvaFhv?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 05:54:03 GMT",
+      "sentiment_score": 1.0,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "laba",
+        "tumbuh"
+      ]
+    },
+    {
+      "title": "Timothy Utama Borong 700.000 Lembar Saham BMRI, Segini Nilainya",
+      "source": "Infobanknews",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUxoWlZMbVdpMVI0dDdZNzJRTHFET2kzazVvdDhJRTZsMXlIV0Nfb29TZUZTdF9LNUk3VkdBREJ4T3didnFnN0s3UGdJRnphcGZwVG5YNkN3NmJVcEFNcmF4eVpqeEdSUFJvbWhfc0NzOVZ4ZWxhYkhwdGRUdkc1bUJnenUxTjNESjh4enhCZmk?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 09:23:32 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Kinerja Bank Mandiri (BMRI) Solid hingga November, Bagaimana dengan Target Harga Sahamnya?",
+      "source": "InvestorTrust",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQWx4dHpqMlhOMzFtcEF4UktfTERhSUxiN21OMWhReVVoc1lVczB4QXl6R2x1UkFyeUREMzdaOFpaVVNkLU04M2ZFWXVMRnU0a3ZWWG5pd1N6RFh4ZExzdGJfcTRlbWhxUE5ETnZ3aE5lNmh0Ql8wekVFa2NHaExtZGVnblB3VGFTZDg0TU9Nbl9GTW5XOEYxbnR5alpqVWtSS3ZXVkduVGl0VUIxZG9LTVpjZ05vVk1fZmQtTlpQc2hXTVk?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 05:55:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    }
+  ]
 }

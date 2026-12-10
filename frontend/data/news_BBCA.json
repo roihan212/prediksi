@@ -1,7 +1,7 @@
 {
   "ticker": "BBCA",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
+  "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
     "positif": 3,
@@ -11,23 +11,26 @@
   },
   "articles": [
     {
-      "title": "Saham BBCA di Ambang Fase Krusial",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTFNCdDVhLWkwbzdkU2wwd25PcndVU2E5WGlpc05TTmMwQ0RuMzlobGR4MFlURXRaQ1hTZ1BjY1NnNmRTUVdsS3hJMndzY1hveGZfbVlmd2FOT1loWTU3VFdVM1BOTEFtTWdJVUZHMVUxb3JFWWc?oc=5",
-      "pub_date": "Mon, 07 Dec 2026 06:02:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Asing Kembali Borong Saham BBCA Rp331,31 Miliar, Harga Naik 2,52% Usai Sehari Dilepas",
+      "title": "Asing Borong Saham BBCA hingga Rp182 Miliar pada 8 Desember 2026, Jadi Net Buy Terbesar di Bursa",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54Uy05czJKTXpTV202Qk4zWlZiaVpfQ2g3dFM2NnhZWDVOcEJJblVLWXBVQkVNQ1JVWUZwWnh4N3JQMmsxd2F2RmRvSUNlRE1FdjdJSFVwMEpDSkZTZ3pjczZhbFhFR1Z3LWRFcVdzU0NoU0JnM1ZRT2JFVXFlQQ?oc=5",
-      "pub_date": "Sun, 06 Dec 2026 12:28:24 GMT",
-      "sentiment_score": 0.5,
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LbnNyMzFJTHNmZDRWcG5VczBfVGtQOTNVaWhRdDVNQW9nYm9TczU2a2I1bWpZVTliaUk3MGFEMzZRZ3dWQ1gxdkpZVExFUTB2V1JQOV9JLUJSLUJzdlVpTkVtMERMcWVnRHNUdnRGUUVzV2hfNFE?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 05:08:42 GMT",
+      "sentiment_score": 1.0,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "borong"
+        "borong",
+        "buy"
+      ]
+    },
+    {
+      "title": "Saham BCA Anjlok Nyaris 3%, Ada Apa?",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEhJQl9IdS1rUk5GRk01MzhZS3E2OUh3c3RPcDR3bGxQSjBELUUwVWN5dzBRb1VCMXEtT1ppUFd1SUJfUjFGdmt6Si1HMWdmZU5jeDRZMVNwUTQwTnFSYmx6N0otZUswQ0Jhbk1iX2lYRG1HcEFUc0d4TmlpRi1FdkxtSVJEYVNmY3R0dnctLUVxd0c4SlRMWkhWa9IBoAFBVV95cUxQZTBNdXJLMnZSZ0t1SmgtaGVrbjJKNUlublctNU02aWlGazNHV3VieUw4MzdqSWtCQ1NNeU1HUWMzQUlGd0Y1dDc4QUU5N09rNlBjWW9MWUVqTDA1TDh0MUZaNlJpWGdBNWwxUmVKWXJsSUVKZzVFTkVjTXBhWHJTUHpQSkMtMTVMRGdpZmg3amt5QTVKbVYzOGhlQlRFTmNm?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 09:31:34 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "anjlok"
       ]
     },
     {
@@ -54,6 +57,15 @@
       ]
     },
     {
+      "title": "Investor menanti sinyal kebijakan The Fed, IHSG ambles 1,68%",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmlNQUV1Rm5FRXBJZE5uNEI5c0pMV2dOcmdUdHpGYWg3OHprMUpqMnlvVENzdDBrQVRjazQ4UHpCTTBPWnJwd0N0U0VZTGRSV0lpT1VXN2NKMENSUEZkMUREMXVpeE9yczJPNWNqY3VEVHFOcVU0a1lJalRPdUQ0OEFWMnYxOWo0Wm5DTkRmV0VvaFRZSEpIRUpCOHEycjV4UExjUg?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 10:10:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
       "title": "BCA Umumkan Pembagian Dividen Interim dengan Akumulasi Tahun 2026 Rp80 per Saham, Naik 45,5% YoY",
       "source": "BCA.co.id",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc0lTRHhmMFdPSzhLOG5IX3J2LUJhNGZoc2w3eURmLTNZLUh1dlM4Wm1jcDhXeUgtRnBSTExLNDllY0lYUnQ0U3BHRl95VEtnSF9zVEpWMXgxeXlLbU5TTlBPOVdJZWJ5UUFvXy1uVjQySG55UFYzYWczX2dVdDdqalNFeUI4SzJtS0ZiZ2t4TFhzME9CVW00YTBXUTR1UzdKRjVOeFhzWFNGXzJnY2NNWERDN1AxTUw3Q25YT0NxdjlYbFRhYkY2dUNZaHJOazJYLUs3dlljVFN6eW8tYlZfbW0wZlcyYmNXWEN1a21xWnJuZEdVYVhpSDBoMmJzZw?oc=5",
@@ -62,17 +74,6 @@
       "sentiment_label": "POSITIF",
       "keywords": [
         "dividen"
-      ]
-    },
-    {
-      "title": "Penyebab Saham BCA (BBCA) Turun Tajam Tinggalkan Level Rp6.000 Hari Ini",
-      "source": "Bisnis.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2hjTFBaTkI3Ri1nb0swZldtUkpvQ0t2WVlRTXUxUnN2SE5TdHFKMWVNbm5iZFQ5MmdnWnM3NkdjYnJMVHJDT25hM2JfN3pVam1JcFM2cm5paHhWRFpSQ3ZQUUlTYjZrdGpLdkVyTGpYY2lvQ0JmU1dZbndYcUVSakE1WVFEN0xtX1JnejdUM1ZEMjRNWDlEaVVqZkJWZTE4RC1hdGhjWXFsWXZFZHc5S3BwY1BBM1NZMV9wVVpJMA?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 11:06:04 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "turun"
       ]
     }
   ]

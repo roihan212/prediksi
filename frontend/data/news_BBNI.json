@@ -4,12 +4,24 @@
   "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
+    "positif": 3,
     "negatif": 1,
-    "netral": 1,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Asing Net Buy Saham BBCA Rp 80,62 Miliar, Net Sell di Tiga Saham Bank BUMN",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjNDcHMzc0ExNjRmVThHdExzNUtjdC1IV2hrNVdjUENPMlhRWHJvbU13cnhmRDE3aXIxaW5ld0JGMWFyVDhQRVpfcVhyNDhBWGkxRUpzb0RXbGVjTzdSSXBTWEl2d3l3SWI1dEhkdUNSNkJQX3JtTm1sMXlndFdOZzNwYzljV0tYWTBUdGtHQlZPbFl0aW1TSXRtYzhkT19fYTZzTXBSVU5PakXSAaQBQVVfeXFMUDdkZ1pxM2JGTzVrLXlTX3Z6QjRTSmNZZ2JFTElUZHdWYXFxRWE2MEhiMHhSTzZkcWpYUE12dFpXckhvLVNoUlpyeTFPN0lHX0o3WlgzX2J2UndWWjV4SVAwMWxGNjhpQmFFMmRrdWF6OHMzZGpkNVRTcUVnM0lFc3c3MnhtMmQ0b1NyUmhsRXI5SGxpMHNVMDRYU25lb3hMMnpYdzA?oc=5",
+      "pub_date": "Wed, 09 Dec 2026 06:57:58 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "buy",
+        "sell"
+      ]
+    },
     {
       "title": "Dividen Bank Negara Indonesia (BBNI)",
       "source": "investor.id",
@@ -23,25 +35,13 @@
     },
     {
       "title": "Asing Borong Saham BBCA, Ramai-Ramai Jual BBRI, BMRI dan BBNI di Sesi I Selasa (8/12)",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONGxhYWJJcXllSnRCTlRmR182Z2VKdTFlaWhvdThUWk9zTmh3MDZhZF84WUROMklWNlJCMlBPdFlaekVVS3REekZIaU9EX3VNUlFLa1lTOVlvVGxtRGlOTjNYeHp5elBGOHVPVll1MFhqSGp3eW40S2kzTGZnWTV0cXlwWDV5MDQyemh1ZWRfOUxORzRXTHhxR2hERmhVM1RISi1Ea0hPWlJtV3NCZ2FhWl9Kak9pUdIBrwFBVV95cUxNcXdSMWV1aTFBNmF5bk9aRWpCbDhlbThMbFkyZG5oRWp6blF6dTVaX21QVTJCRWJ1RkJDcFNFUWt0X1B6QnozQmlPejYwdFZ4NTRvVTBEOU52U1U1Yy05Y05tdThIVjd5aFQ0Nmppbm5KVXJWNVQ3UHJBX1EzQ2tpcnJhaFRXTmhDNW9yc0tHWmhoQnJJWXd4YndaU3VpX2I0akpvSzYwZnhNZWxLUTVz?oc=5",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xeGhqdVFiODZPMjhyOG9LWHpoQ1g2V0tOeFhFRXFEUS1WYzZmRUNsUG1XRkxaRjZ2N0Y3UXV3SXJ0WkMzZFdZM0plY1hhR1BxWGxZWkx0a2IzRDNid0FMRV9rWG9WQQ?oc=5",
       "pub_date": "Tue, 08 Dec 2026 06:23:31 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
         "borong"
-      ]
-    },
-    {
-      "title": "Saham Bank Besar Tertekan Risiko Kenaikan Suku Bunga The Fed",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qQU1lM0h0MFJSdkdJa3FrOEI0RGw3dXRSV2FlM21kWFg2QkJwNTBFS1YyRnI0a2pITGpSTno0UFc2VU5kTkxiM2VtU1RlOHBDZUNYX0pOb1QtNGZ3aU9hNkVtUG0wZw?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 07:44:54 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "kenaikan",
-        "tertekan"
       ]
     },
     {
@@ -56,25 +56,24 @@
       ]
     },
     {
-      "title": "Investor Pilih Saham Bank dan Konsumer Andalkan Dividen",
-      "source": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBneHRiN3ozN3Ayd1NXaEU3TERRM1ZaS2pvREFLQ0ZsTlRKMkVHaFpZcDkwWG9tRlVRRUNPLU11SEJ6Z1dLVFZSbnNGVkt0c2VERGJ2NnBOZFg1ZVJEUlp5dHlR?oc=5",
-      "pub_date": "Sun, 06 Dec 2026 07:23:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
+      "title": "Cara Mudah Beli Saham BNI di Ajaib",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBESnVCS01NRmlPd3lQcFZqWG9XU3E5U3pmMm1VNS1MZGN6Mkt2bmI1RjVrYmNPUWpXM1NyaTJrRXZXTzhmczE5bzlFbFI2bmpMc0E4Z0dKaG5TbFQzZmdMdGpFMkt6X0I3dFFUN2dfbw?oc=5",
+      "pub_date": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
-      "title": "Saham Bank dan Konsumer Jadi Andalan Pemburu Dividen",
-      "source": "infotoday.id",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TY3BHY3JzYVBlR0lqR2RGWEpRRWlpTU44cWZ2M2RnU1BRT1psSFUtSmRtYTZiaUZLbWV6Vm84TmhVZmtxajFIUjBlelQzVGVDWGxCdVB6LUhuWGJRUVF5VUczUlF4eHRwX2dzRw?oc=5",
-      "pub_date": "Sun, 06 Dec 2026 07:25:23 GMT",
-      "sentiment_score": 0.5,
+      "title": "Laba Bersih BBNI Q3 2026 Naik 7%, Rekomendasi Tetap Buy, Target Harga Saham Rp4.650",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWZMVlVraFlPY1VWRHRibkxReDBfOVpMcFEtOWVFbzNRenhGZlNuVXZ4enVackd6VXc3Qm1WZjktcG9hUWNzR1dyb1BLN21uSmlmYzcyVGdURUNwY3RCUkhUNk5fWHVpdHh0TTR1emlmWDZDMzI0aEd2dHI5ZGUtWXJxY3hfQ1BoS0liZzFKZkVhODFPMnBKTnotbFcycTcySFI4NmNfTDZWX3NVRmVoWWpqY2dQemhfSF9VbWlHX0tKY3Z6a2c?oc=5",
+      "pub_date": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "sentiment_score": 1.0,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "dividen"
+        "laba",
+        "buy"
       ]
     }
   ]

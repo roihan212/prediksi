@@ -1,12 +1,12 @@
 {
   "ticker": "BRIS",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.17,
+  "status_color": "green",
   "distribution": {
-    "positif": 0,
+    "positif": 1,
     "negatif": 0,
-    "netral": 6,
+    "netral": 5,
     "total_news": 6
   },
   "articles": [
@@ -29,10 +29,31 @@
       "keywords": []
     },
     {
-      "title": "5 Emiten Indonesia Keluar dari Indeks Syariah FTSE Russell, Mengapa BRIS Ikut Terdepak?",
-      "source": "bataviapos.id",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMEpNMnVmbHRINkVvVlZaUDNQdkJmMXRjaFcxYzBteUhEZGtua3BsY2JKYkJaRTJGMHRyc0wtY1l4OWNxSlNjYVZCUl9aUU1KMEJvNUtQMFo2Z2k4MDRJaFFJbXVUN3JVamZlNEl6OVkzUTRpckZWZWd6SDhQWEVPaXMzaG5VUGlJSmRWMWJEaXg4TWNMT2tOOG9oU0ZneFItT0NKZnczZ3V3ZEV5ZVRCS3V4Y25DMDk3ckdYTnBNVWZ5eHF5ZE5ldFF3?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 01:48:24 GMT",
+      "title": "Ramalan Nasib Saham BRIS Usai Terdepak dari Indeks Syariah",
+      "source": "Bisnis Indonesia Premium",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdFFlemNtT3ZyNTJNbng1d3RXRTJZeFA0YVhfbGVibEE5QXRrNXJsVzQxX1NKWFhfWlR1Y0JrcTkyWDNISmRIbXc4OVJDVHFVMk1TZGdIYlFxZ3ZKZGtITk5vSXpNYklnaXFDUXp1a3RCNC13MEg0UlNTeEpPMFVld2RpMWQ3ejZNeHQxZHdFN3F5aWEyMVlMNlpKUW9VMjgyVTNfdjFXZ0VCc0RPdExrNQ?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 23:45:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Laba BRIS Naik 10%, Rekomendasi Buy Target Harga Rp2.450",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmtFNFJUSzMtOEl2WE9NVFpHSVFabmpueHNRLVQtajlvS2RWendSS1ctaFV0TFBoaXdORkVVdmk1eEhqRXlHcGJOMzJVLVNoTTFYWGJ5Q1h1czh5a1hxMzFHcFVJQlk3elJsTGZBcWhJR1NNTDZyS25vNHhBc0VKNlFPdVZxWVlUQlJaRjNzbXduYVA2NWplRnJGSFZZVWRzeTVz?oc=5",
+      "pub_date": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 1.0,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "laba",
+        "buy"
+      ]
+    },
+    {
+      "title": "Rights Issue BSI Sebaiknya Jangan Berhenti pada Pemenuhan Free Float",
+      "source": "Infobanknews",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXZrRC03TEhYNGdIWUY0dEV4NXQ2WElSMktCWkNycUhuWDdfcVN2M0tjdzFPRDdKT1M4NTI3STRLUGFYc1lUcGNEaXRSTkdQd29EeVEwS2N5MnRjYVJEVDZJVkstVTZrSXNqZ25LUWx0UExLSlplSFdZVFcxWk44ZTlFaHV6OHNrNTB6OE1zbmxxaFE4cm9ncA?oc=5",
+      "pub_date": "Sat, 05 Dec 2026 03:27:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -42,24 +63,6 @@
       "source": "Hulondalo",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUlNVjZEcmowQUFlTE1WbE9LazNoNDQxTW9iSWpPaHNnT292R1dMSXNfN1dweDlBUTVfdS15MGkzcFFiNld4QmlJRnRfNWRLZC1wczhRdTdZVDhBS0l2YXpFWUoxREIycng2eDJpOHR5ajdDazlmVUJnUlBDWXR4R25KZGE1SnhPSHZGbVRHdWwzbVNQelBsRnhJRmZ5cWZsbElkQm9sdVhhMjVLeVp2QThSZWxOUXd4QU5ObnBGQ1BObDI1clhDRU9tVXPSAdIBQVVfeXFMT000QUVnWlhrS2dMWFhwSUl5OWJkd0JyVnBEWDlTTXlkaXVkaGp5MUlnai1hbllzYXZ4em9VQzdZOUs3c0RHclBLWjBjN0xwLUp6bmtTVmRaZ0kxampfUXJjT05KcWVRc1NZQlY3WDlkN0JvbEdsX0R4NXZzS2xnajAxb3M2RG5pTlNGc1N4ajJvakNGaGtzVndoMTYxQWlKWmp1ZW1NUWdpQWpJaEFBUEljR2pXYzJSdlhtRW9tSTFmV01tUTVfS2hQakhGN0N4MEFR?oc=5",
       "pub_date": "Thu, 03 Dec 2026 07:59:47 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Ramai Rumor BSI, Bank Tak Syariah Indonesia, Benarkah Sudah Tak Sesuai Prinsip Syariah? - Kabar Baitullah",
-      "source": "Kabar Baitullah",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFlqZ3YxZHhabThWQW5KODhVY3RNVTh4eXF2Z2t1WC1WaEthWC1OMDZlLWx5VUw3cWszMzdaUEx6YTNpV3BmVkRzc25MeEk0TGRDRlBhOGExbGZJOGY4TVZIUXRndW5ucUxKLUlmd2NTXzZCZ3ROazdNaUNQYUFzWUtPemRVcW0tQVFVX2RuaGt4S1E2eGplWVpCVHVVQVMtcDdkMnJ1aTVCYXZFc0JSQVE5TWRwS29PZ0dVZTdnT0tqUHdaTWE2SFVaZUNROTZNSkRYcnZGUDBQVjhU0gHiAUFVX3lxTFBJanlsVTUwaXRNZTIxendjY2NlQ3NXU0ZiTlAzQ2FIOVZMWUNNUW1EWnlJRUhTa3ZBTENqajE0NFBjN2U3cWFCdVcxMVJRYTFTYVNoQXd3cmhLeFhVX1hFWm4xSzF5RUh5ZkQ3bUpCSnh1YmZvYnJjNmZhR0prc3UzTndpUUFURG4zMjVfM3ZvU3dTNEVnWENiNEx1MXRnLWJVNnF4QlpsUWV5c1pnNjFsb21FMjVvWWtRMFIxbU5CeWVBTVRtdXBteGw4aUxWcmgwZWZpbm41bkEzNS1CVnd3elE?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 09:51:33 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Rights Issue BSI Sebaiknya Jangan Berhenti pada Pemenuhan Free Float",
-      "source": "Infobanknews",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXZrRC03TEhYNGdIWUY0dEV4NXQ2WElSMktCWkNycUhuWDdfcVN2M0tjdzFPRDdKT1M4NTI3STRLUGFYc1lUcGNEaXRSTkdQd29EeVEwS2N5MnRjYVJEVDZJVkstVTZrSXNqZ25LUWx0UExLSlplSFdZVFcxWk44ZTlFaHV6OHNrNTB6OE1zbmxxaFE4cm9ncA?oc=5",
-      "pub_date": "Sat, 05 Dec 2026 03:27:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

@@ -1,26 +1,32 @@
 {
   "ticker": "BBNI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.25,
+  "sentiment_score": 0.17,
   "status_color": "green",
   "distribution": {
-    "positif": 3,
+    "positif": 2,
     "negatif": 1,
-    "netral": 2,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Asing Net Buy Saham BBCA Rp 80,62 Miliar, Net Sell di Tiga Saham Bank BUMN",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjNDcHMzc0ExNjRmVThHdExzNUtjdC1IV2hrNVdjUENPMlhRWHJvbU13cnhmRDE3aXIxaW5ld0JGMWFyVDhQRVpfcVhyNDhBWGkxRUpzb0RXbGVjTzdSSXBTWEl2d3l3SWI1dEhkdUNSNkJQX3JtTm1sMXlndFdOZzNwYzljV0tYWTBUdGtHQlZPbFl0aW1TSXRtYzhkT19fYTZzTXBSVU5PakXSAaQBQVVfeXFMUDdkZ1pxM2JGTzVrLXlTX3Z6QjRTSmNZZ2JFTElUZHdWYXFxRWE2MEhiMHhSTzZkcWpYUE12dFpXckhvLVNoUlpyeTFPN0lHX0o3WlgzX2J2UndWWjV4SVAwMWxGNjhpQmFFMmRrdWF6OHMzZGpkNVRTcUVnM0lFc3c3MnhtMmQ0b1NyUmhsRXI5SGxpMHNVMDRYU25lb3hMMnpYdzA?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 06:57:58 GMT",
+      "title": "Saham Big Banks Bergerak Variatif Usai The Fed Kerek Suku Bunga",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWWHkxd01PajlSNWxWVkpTTy04QUtkR3pYSU5menBUNE15aUQ4dkxDbmExNG1NUHhSUGNPMjJvX29FeHJvVXpKd1QtWEk4NTRyYnlHZDhHQ3A4SkdoMUVabXp2OHVIZw?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 05:43:20 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
-      "keywords": [
-        "buy",
-        "sell"
-      ]
+      "keywords": []
+    },
+    {
+      "title": "Saham Big Banks Bergerak Variatif Usai The Fed Kerek Suku Bunga",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFotal9vTFJuejNMWGxDMHctcXVRTzdrREFvbjNKMUVnSUVrRm9TdlYwcXoxOE5PZkdVcHVWM0NySkFiNnhMNy1SYXVPcXdJUllpZ0U1UDNuQzk5RklzTVdZRGpkdk9ZcXdTTGxTQlFIdWtWRl9fQ1VQXzdVblZ1bWJKQ3dNOVFKTnNzVC1udVRSaUlQblU5ZTgwR2dlcVnSAZgBQVVfeXFMTzBNeURlUGJ1c1FIbGFuODkteWVsejRQTUpBSzh3bk9ZblJkOUE0ZV93YnFDQjdwMTcxTEIxMi16WVZ6ODZEWGVZMXpQaklMVmgza1BXWHFESGw2ejF6SVh1bGltZXBVdHBOSnBFajAtUjF1SDNlWHhtX2g3UVViZUtoZ0NUcG1tV3pXc1NCeWdmeXZrcDAyQ2I?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 05:43:20 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
       "title": "Dividen Bank Negara Indonesia (BBNI)",
@@ -31,28 +37,6 @@
       "sentiment_label": "POSITIF",
       "keywords": [
         "dividen"
-      ]
-    },
-    {
-      "title": "Asing Borong Saham BBCA, Ramai-Ramai Jual BBRI, BMRI dan BBNI di Sesi I Selasa (8/12)",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xeGhqdVFiODZPMjhyOG9LWHpoQ1g2V0tOeFhFRXFEUS1WYzZmRUNsUG1XRkxaRjZ2N0Y3UXV3SXJ0WkMzZFdZM0plY1hhR1BxWGxZWkx0a2IzRDNid0FMRV9rWG9WQQ?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 06:23:31 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
-    {
-      "title": "Saham BBNI Diskon di Tengah Koreksi IHSG, Bagaimana Prospeknya?",
-      "source": "Kompas.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXJXM2JYNXZvRC1vN0xIeW5nMXlSdXF2WnVLd2dEWjkzY3o0T2tiWjBVc1RrcmhpTkVkTHFET3pVOWNURWlRVURzQWozeWpORmhzS0Zhb01MaWkxUFBfNm5BUTlhOGZKT1pEeHhVczJ6ejIwOWtSNUV4LWRObmFrZkhCZjBZQnlCZUZvVG9GaFE1MG9qcGxhbGY2cThjMzFaZ1dTLUNpOFZjUnJmX2s2cWsxcw?oc=5",
-      "pub_date": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "koreksi"
       ]
     },
     {
@@ -74,6 +58,17 @@
       "keywords": [
         "laba",
         "buy"
+      ]
+    },
+    {
+      "title": "BRIDS Soroti Pelemahan Teknikal Saham Bank Himbara",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52eGFaeThLZEtwN21UMnlYanpoNEgyaFZhSzV6YUYxQlhtS3BKVjJaYTJGc01rMjlENV9ZSVdURllJc29vOW1meHplMHZQTmNLMFJqelVOZDluNWVzQ2ozbkJFQjlHRUk?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 05:38:40 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "pelemahan"
       ]
     }
   ]

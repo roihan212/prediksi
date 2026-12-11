@@ -1,48 +1,65 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.25,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.08,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 3,
+    "positif": 2,
     "negatif": 1,
-    "netral": 2,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Asing Borong Saham BBCA hingga Rp182 Miliar pada 8 Desember 2026, Jadi Net Buy Terbesar di Bursa",
+      "title": "Saham BBCA Turun 2,89% ke Rp5.875, Jadi Pemberat Terbesar IHSG Saat Asing Kembali Jual",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LbnNyMzFJTHNmZDRWcG5VczBfVGtQOTNVaWhRdDVNQW9nYm9TczU2a2I1bWpZVTliaUk3MGFEMzZRZ3dWQ1gxdkpZVExFUTB2V1JQOV9JLUJSLUJzdlVpTkVtMERMcWVnRHNUdnRGUUVzV2hfNFE?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 05:08:42 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong",
-        "buy"
-      ]
-    },
-    {
-      "title": "Saham BCA Anjlok Nyaris 3%, Ada Apa?",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEhJQl9IdS1rUk5GRk01MzhZS3E2OUh3c3RPcDR3bGxQSjBELUUwVWN5dzBRb1VCMXEtT1ppUFd1SUJfUjFGdmt6Si1HMWdmZU5jeDRZMVNwUTQwTnFSYmx6N0otZUswQ0Jhbk1iX2lYRG1HcEFUc0d4TmlpRi1FdkxtSVJEYVNmY3R0dnctLUVxd0c4SlRMWkhWa9IBoAFBVV95cUxQZTBNdXJLMnZSZ0t1SmgtaGVrbjJKNUlublctNU02aWlGazNHV3VieUw4MzdqSWtCQ1NNeU1HUWMzQUlGd0Y1dDc4QUU5N09rNlBjWW9MWUVqTDA1TDh0MUZaNlJpWGdBNWwxUmVKWXJsSUVKZzVFTkVjTXBhWHJTUHpQSkMtMTVMRGdpZmg3amt5QTVKbVYzOGhlQlRFTmNm?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 09:31:34 GMT",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JMjd6ZXpjODNkMjFuaEtsbjU4NXpubzdKMTF0UkdYWW1QOGdldW5oNldGVm5zbU1NMnd6OEtXckhmRU5tdzBxOWstQ0ZPWjVVNGRtczFRY3AySGpQQ2ZXZmItY09RcVhsU3RMS0dwSF9aT00?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 03:16:28 GMT",
       "sentiment_score": -0.5,
       "sentiment_label": "NEGATIF",
       "keywords": [
-        "anjlok"
+        "turun"
       ]
     },
     {
-      "title": "Asing Borong BBCA Rp 2,67 Triliun Sebulan, Waktunya Masuk atau Tunggu Koreksi?",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTldQZEEybXZlQ051MFk2RjlOVVNsVm9Xa0p1RUlpdnh2Z3dGQ2FzdTZoOU44a2Uzd3ZpUkZfTUFsTktJTi1VQXkzSU80cnFqa1hSc0QzeHJfYk5sQmZuSVUxZVVfS2JxUXMzNVZtQUtGQTNjWFdGS2c3cTV2SW5JTGpUako3Mm1HOEdvWUtDZWxNckQwUzNNNmd3c2JyTFYzeThTakNReDJxVVBDd3c?oc=5",
-      "pub_date": "Mon, 07 Dec 2026 22:49:51 GMT",
+      "title": "Saham BBCA di Ambang Fase Krusial",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTFNCdDVhLWkwbzdkU2wwd25PcndVU2E5WGlpc05TTmMwQ0RuMzlobGR4MFlURXRaQ1hTZ1BjY1NnNmRTUVdsS3hJMndzY1hveGZfbVlmd2FOT1loWTU3VFdVM1BOTEFtTWdJVUZHMVUxb3JFWWc?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 06:02:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "IHSG Hijau, Tapi Investor Asing Malah Net Sell Rp261 Miliar - Market",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEJVQnl1dUxfWDQ5T3EyZEtOREc1TXNUaWNJUTNIVHdDNVliTWpFWHUxRzJIcW9QcThpdnVCMmhoSjIzX2ZCR2o3TFVWY01KNm1YbzJTXzI5eFNseWh6NnFFazY1SmpOdzByaHhRdm1OSkZfVDl0QXlOdU9tb29hblZocFBZbS1MaVVLbWw0NUNyUVI4djhBT0ItcTZmal9jbTQ2VWtaTzRFZmExbXd3?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 23:06:32 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": [
-        "borong",
-        "koreksi"
+        "hijau",
+        "sell"
+      ]
+    },
+    {
+      "title": "Saham Big Banks Bergerak Variatif Usai The Fed Kerek Suku Bunga",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWWHkxd01PajlSNWxWVkpTTy04QUtkR3pYSU5menBUNE15aUQ4dkxDbmExNG1NUHhSUGNPMjJvX29FeHJvVXpKd1QtWEk4NTRyYnlHZDhHQ3A4SkdoMUVabXp2OHVIZw?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 05:43:20 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Jelang pemilihan Wakil Presiden RI, IHSG ditutup menguat 0,95%",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmpuZjU3aDdmOUZsNFV1M2hLQTV4eWlFQ1dncEJSMnVuLVREUWdvWE5GLTktWjdsOU1ncGhuXzBBODFFR242c3hMTmRTMFoyZU43UHhGOGJiaEdiWWlqY3VrdFFZZ21PZzVPV3JKbTI3Z3pZeXVPX1lOeDhybjdfTmY1VHhoT0VlQTgxdzh1NVpNRXBiVVpubFdvUnBYMmZaMnBTUjFFNA?oc=5",
+      "pub_date": "Thu, 10 Dec 2026 10:10:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
       ]
     },
     {
@@ -50,26 +67,6 @@
       "source": "BCA Sekuritas",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHN2WWdjc1pfX0lUZkN3VWlfOWg4RnVrVWdHb2FmLXkyR0xSaFcwRmd2TEplbHRpa3d0ek9LWmY2WEk0aFIwVTFPZGpPVE1IeVlhWWxSMkNoZmJ6Q1E4c1NVb2lvMnhHcjR6c1NrT0g3YW1DOXVFenJpd0ctbW9PX2ZYMnZCRWFUTDJTakI0VEtFaUpXUGNaTlkxZVl5N1dBY3liMDFNR2NnUDJuNXhrR0RsQQ?oc=5",
       "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Investor menanti sinyal kebijakan The Fed, IHSG ambles 1,68%",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmlNQUV1Rm5FRXBJZE5uNEI5c0pMV2dOcmdUdHpGYWg3OHprMUpqMnlvVENzdDBrQVRjazQ4UHpCTTBPWnJwd0N0U0VZTGRSV0lpT1VXN2NKMENSUEZkMUREMXVpeE9yczJPNWNqY3VEVHFOcVU0a1lJalRPdUQ0OEFWMnYxOWo0Wm5DTkRmV0VvaFRZSEpIRUpCOHEycjV4UExjUg?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 10:10:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "BCA Umumkan Pembagian Dividen Interim dengan Akumulasi Tahun 2026 Rp80 per Saham, Naik 45,5% YoY",
-      "source": "BCA.co.id",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc0lTRHhmMFdPSzhLOG5IX3J2LUJhNGZoc2w3eURmLTNZLUh1dlM4Wm1jcDhXeUgtRnBSTExLNDllY0lYUnQ0U3BHRl95VEtnSF9zVEpWMXgxeXlLbU5TTlBPOVdJZWJ5UUFvXy1uVjQySG55UFYzYWczX2dVdDdqalNFeUI4SzJtS0ZiZ2t4TFhzME9CVW00YTBXUTR1UzdKRjVOeFhzWFNGXzJnY2NNWERDN1AxTUw3Q25YT0NxdjlYbFRhYkY2dUNZaHJOazJYLUs3dlljVFN6eW8tYlZfbW0wZlcyYmNXWEN1a21xWnJuZEdVYVhpSDBoMmJzZw?oc=5",
-      "pub_date": "Fri, 20 Nov 2026 08:00:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [

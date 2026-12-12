@@ -1,12 +1,12 @@
 {
   "ticker": "BRIS",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
+  "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
-    "positif": 1,
+    "positif": 2,
     "negatif": 0,
-    "netral": 5,
+    "netral": 4,
     "total_news": 6
   },
   "articles": [
@@ -15,6 +15,15 @@
       "source": "Ajaib",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTNvRG9LMTlzVkg3NXBiOGJXbFN5WHRYaC1QMXd0YUNHMG1WOFRaV3ByZHNleVhRUDZSb1pXNHNteEl4RFh2MzhrV1c4VU5XZ0hLUkpFaU0wNzFhOVVQOG4xUmVoMEZUakxCMVpMYV80VXlWZWQ2UzRGYUg3clMzNDVLZFRhd3o1OG5CVGZiamhld3JNVlRxWUJB?oc=5",
       "pub_date": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BEI Ungkap Alasan Saham BSI (BRIS) Tak Masuk Indeks Saham Syariah",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1kzQ0JPV2J0RFJ2anJXYkIySURjTmFOdjgtWVJ2X0pOR3NkTnpaYXBIa1lxNERXRTFmS3dEOUNQR1I5UzRCanV5SHd4RVg3LV84dk1FV0NNbE4tUkgxcWJXaEVlMTgyS2tnbVJvQXFNQXZzS0R5QmMyZkFheTBnbW9yRlJBLTJVWEpxdEtKWkRJMk1YdUFpRDYzNU0xQ0doVkFmSVZOWDJRX0k2d3M4dUFwNzg5ZTJNVkZ2dGdpOWJRQl96Q3fSAcsBQVVfeXFMUG4zNTZaZHVqM1RGSUF5Qnk1QVBaZ3N6RXlsOFJIUEFSeUw3b3JaZDZRN1YwOUxzRm1taEZvdDh2LVZoTDk5RUp4RTFCcDZWQ3lGZE9Tb1FKcXhPSjRLTjV0bmd6ajJkX19LYTZKeVgxTnRPWlJWS1E0MHNPNjRHbmZYQUVjUXNvMWctZGFUZkZWN280SlZGWHUwUVFpVy1HMnVQRUxXeDI1N0tXeUdMdThybWx6YWdvZmxiMktsT3R1RDRZNlFheGs4OUE?oc=5",
+      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -29,13 +38,15 @@
       "keywords": []
     },
     {
-      "title": "Memahami Penghapusan BRIS dari Indeks Saham Syariah",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThELWJYTkJBbUlsbGJsSVhHdkFpTVhGQTBXZ3JMNVpuY215X2pPOHhMeGloUnhYZTVqM0o5cDhjZUcyVjJ4TUNVVVpGM0VNd3VGbC1EWGdUQ2V0anRtU2VyOUxVTWZZOUIzaHpVZEMxRk9zd2lTVmEtbk0tcEJuTFQ0MUluXzdJS09iSnoxcmNhUEpndVZLMFE2YjdOMURPV3BNWUpKNGtuckJJWDZtU0Jn?oc=5",
-      "pub_date": "Sat, 05 Dec 2026 08:43:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Asing Lego Saham Bank Himbara pada Sesi I Jumat (11/12), BBCA dan BRIS Catat Net Buy",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MUFBMbm5pWUpJd0txaTRNRnduNVd1cHZsUndkMXZlajVDQ0hod1pnZUZ1R0xFWE80cU9IMTJOYVpfSGVWa3RjODNMQmd5ZldxOVdYQnBZMmtnNzdaZEpmbTlPQXR5UQ?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 06:47:54 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buy"
+      ]
     },
     {
       "title": "Laba BRIS Naik 10%, Rekomendasi Buy Target Harga Rp2.450",
@@ -50,19 +61,10 @@
       ]
     },
     {
-      "title": "Bukan HSC, MEDC Ikut Tergusur dari Indeks Syariah FTSE Bersama BRIS",
+      "title": "BEI Keluarkan BRIS dari Lima Indeks Saham Syariah",
       "source": "Emitennews.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ1R6cDZYakNsVHhfTXB0NUVUWjJnWkcwTXlaeTFKMktoLUl3TmljRGVOMk1yeVhYNDQ3ZGdYdmRHMjlaUVZRcmt2c3gyR1J3RHc1RFYzUDJiak1DS205b294TVI1S2xJWDFydnl4VXV0YWVjMWY5WlFnN19WQi01MUliaF9saEQwTy1FZHlVOUxpOHJ2RjR1SF9NNEU4UlU?oc=5",
-      "pub_date": "Mon, 07 Dec 2026 14:20:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Ramalan Nasib Saham BRIS Usai Terdepak dari Indeks Syariah",
-      "source": "Bisnis Indonesia Premium",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdFFlemNtT3ZyNTJNbng1d3RXRTJZeFA0YVhfbGVibEE5QXRrNXJsVzQxX1NKWFhfWlR1Y0JrcTkyWDNISmRIbXc4OVJDVHFVMk1TZGdIYlFxZ3ZKZGtITk5vSXpNYklnaXFDUXp1a3RCNC13MEg0UlNTeEpPMFVld2RpMWQ3ejZNeHQxZHdFN3F5aWEyMVlMNlpKUW9VMjgyVTNfdjFXZ0VCc0RPdExrNQ?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 23:45:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkwwZkJKMXo2TTc3NkNwZU14d0locjV4NmJTd29YTUdway0zVUlfTUtuWmZYNG9EQzdOWFN1WmxHdUc5bjdhamNhY0dDemdyYmgteXdTSkpBLUNBWlZVeGo2Y2o2UzJ5c0c2VTY0Y3Z4ZTViMlE1a0twS3dpSTZFR2IwSQ?oc=5",
+      "pub_date": "Sat, 28 Nov 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

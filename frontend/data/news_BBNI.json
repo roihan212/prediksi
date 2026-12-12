@@ -1,32 +1,44 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
-  "status_color": "green",
+  "overall_sentiment": "BEARISH / NEGATIF",
+  "sentiment_score": -0.25,
+  "status_color": "red",
   "distribution": {
-    "positif": 2,
-    "negatif": 1,
-    "netral": 3,
+    "positif": 1,
+    "negatif": 3,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Saham Big Banks Bergerak Variatif Usai The Fed Kerek Suku Bunga",
+      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWWHkxd01PajlSNWxWVkpTTy04QUtkR3pYSU5menBUNE15aUQ4dkxDbmExNG1NUHhSUGNPMjJvX29FeHJvVXpKd1QtWEk4NTRyYnlHZDhHQ3A4SkdoMUVabXp2OHVIZw?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 05:43:20 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12XzhDMHJreUJSbmxObFJ4ZWRvdXFYeEQySzVRSGtyVFY3UWFWQkZrR1pOS3B3RHh5OWdVeXRrMy1iTkg2UVQ1ejVTckhlM05KcFlxQ19Ib1lTQWp1MDBrYWFaMDFyQQ?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Saham Big Banks Bergerak Variatif Usai The Fed Kerek Suku Bunga",
+      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
       "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFotal9vTFJuejNMWGxDMHctcXVRTzdrREFvbjNKMUVnSUVrRm9TdlYwcXoxOE5PZkdVcHVWM0NySkFiNnhMNy1SYXVPcXdJUllpZ0U1UDNuQzk5RklzTVdZRGpkdk9ZcXdTTGxTQlFIdWtWRl9fQ1VQXzdVblZ1bWJKQ3dNOVFKTnNzVC1udVRSaUlQblU5ZTgwR2dlcVnSAZgBQVVfeXFMTzBNeURlUGJ1c1FIbGFuODkteWVsejRQTUpBSzh3bk9ZblJkOUE0ZV93YnFDQjdwMTcxTEIxMi16WVZ6ODZEWGVZMXpQaklMVmgza1BXWHFESGw2ejF6SVh1bGltZXBVdHBOSnBFajAtUjF1SDNlWHhtX2g3UVViZUtoZ0NUcG1tV3pXc1NCeWdmeXZrcDAyQ2I?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 05:43:20 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDFlSWNpU0YxQng3Wm52djJua2RYTGQ0ZTJfd1JLYXRURlFmc2hiUmFvV3h1MjY2NDRmdnBOSU93MHBLRHVDd3BhZkxSRElueFRrZjZ1UFdqZGU1Y21zdlh2UzIybXdkdzV1SHhIUS1tYlVrRVJMeGphUnB4ZWMtZWxqakwxVXpYRVlOY000ekVIZDUtVWRXN0dLQy04SEXSAZcBQVVfeXFMT3NGbF9Zb3cyQ1Y5cHF3Q2ZkQkVsTTh6b0NyQUloZUswTmlMT2lPeWpldFFHVDdUZnd3UnptbUZET1pzem9zcUJDWmtDVnhuSExSbTZtdEdXalhkNXZSWUVEZWdnbWRjMS1MS1E3UHBnNGFwMWNoamFIODYtWkpNTjdsWmh1LUhCejA4YzZyVnZoTEwwcERINA?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "IHSG Melemah, Saham Big Banks Kompak Bergerak Turun",
+      "source": "Infobanknews",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0xPamR3UG9jUU5hLWJ1RkNBdW9GRXhrTF8xbXRQcFhwNE5zZXZNbTUyb0NQZmtyVURLMlVmS1lqSUNHOGNHVE9IUmdtSmJYdGZVcHh4SmJqUnlMdWFyUGoyV0JTZjJNSUgxR0tjd2k1dGFYdUh2dkR0aUxKclZYVA?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 10:23:00 GMT",
+      "sentiment_score": -1.0,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "melemah",
+        "turun"
+      ]
     },
     {
       "title": "Dividen Bank Negara Indonesia (BBNI)",
@@ -40,35 +52,25 @@
       ]
     },
     {
-      "title": "Cara Mudah Beli Saham BNI di Ajaib",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBESnVCS01NRmlPd3lQcFZqWG9XU3E5U3pmMm1VNS1MZGN6Mkt2bmI1RjVrYmNPUWpXM1NyaTJrRXZXTzhmczE5bzlFbFI2bmpMc0E4Z0dKaG5TbFQzZmdMdGpFMkt6X0I3dFFUN2dfbw?oc=5",
-      "pub_date": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Laba Bersih BBNI Q3 2026 Naik 7%, Rekomendasi Tetap Buy, Target Harga Saham Rp4.650",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWZMVlVraFlPY1VWRHRibkxReDBfOVpMcFEtOWVFbzNRenhGZlNuVXZ4enVackd6VXc3Qm1WZjktcG9hUWNzR1dyb1BLN21uSmlmYzcyVGdURUNwY3RCUkhUNk5fWHVpdHh0TTR1emlmWDZDMzI0aEd2dHI5ZGUtWXJxY3hfQ1BoS0liZzFKZkVhODFPMnBKTnotbFcycTcySFI4NmNfTDZWX3NVRmVoWWpqY2dQemhfSF9VbWlHX0tKY3Z6a2c?oc=5",
-      "pub_date": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "laba",
-        "buy"
-      ]
-    },
-    {
-      "title": "BRIDS Soroti Pelemahan Teknikal Saham Bank Himbara",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52eGFaeThLZEtwN21UMnlYanpoNEgyaFZhSzV6YUYxQlhtS3BKVjJaYTJGc01rMjlENV9ZSVdURllJc29vOW1meHplMHZQTmNLMFJqelVOZDluNWVzQ2ozbkJFQjlHRUk?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 05:38:40 GMT",
+      "title": "IHSG Tertekan Jelang Pemilihan Wapres, Asing Lepas 10 saham di Sesi I",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeW9Yd2dENjg1eW5rRGUxYnNUYXNQVXUySlhONnUtdEg5LUJZNEEydUtFLXBSTGlzN00wWS1NdEJBM0ZuaEE4T3EydnJlZDBkU1Zsd2U5dDBhSmdLQzhoMW5tdm5OZ0RrRW9rVDE0TjQwYlFzX285WktBNE9hQjJHTUxoOFo4dC14TXlpcGJzd1NTc01Da2NCR0NCUGZaeWVGYy1wSDQ3MTRzRHZ4VGF5MnJkcnpCd1JOYVotZV9Wb2FZaFNhMEJyTE9n0gHPAUFVX3lxTFBUSy1wMktWLWZqaENBd1A0WGdXVm1Ub2pKQXp4RXJLWlhMVVdNdEQ0QkwxWGxlVW04VURKXzJ2dm05U01LWEFuWUo4d3loYkxHekFFWGd6Si11Y2tJOUlTUnFEMnZsNjdnM2ZNWGo0elJxWXFRRGFGOW1ZV2VsWW9uTlREdV9VWUhUMXJrcEh3bzZ5bGxGVEpHT3VLamZITWtjalh3aF8wdXdwMk1mSTh4QkJPZjhDWkFVQ1VuTm53b09jUW9kenNnc0FpaEtiWQ?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 05:26:02 GMT",
       "sentiment_score": -0.5,
       "sentiment_label": "NEGATIF",
       "keywords": [
-        "pelemahan"
+        "tertekan"
+      ]
+    },
+    {
+      "title": "Empat Saham Bank Jumbo Anjlok Usai Penetapan Amran",
+      "source": "Demokratis.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nR2M4WXdxNFZ2SlREXzRMNTdXTnZxSF90VkZJX0hNY201TVR2Q1NpZVNPdkVJWGZSQWlCelJXUGdYRGRFWkVDdVdjN2NIdmE4bGZIZXdzalJJWGE0M3hNNEx3LUk?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 11:07:25 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "anjlok"
       ]
     }
   ]

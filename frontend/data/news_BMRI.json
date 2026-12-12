@@ -1,59 +1,54 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.58,
+  "sentiment_score": 0.17,
   "status_color": "green",
   "distribution": {
-    "positif": 6,
+    "positif": 2,
     "negatif": 0,
-    "netral": 0,
+    "netral": 4,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjaWV6cVlSQ1h6aEVnSW9qbDU4NFNDbDhoUHhySVJ1ZU1pLU5INDhfWFBhcXJoSVM1dEw3dWFWbGhiZWJVdmctUHUtNnUtdWc3Si11SlF3azFsQWcyU0lGVHdMOWJOZw?oc=5",
-      "pub_date": "Mon, 07 Dec 2026 11:32:44 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
-    {
-      "title": "Bagaimana Ekspansi Kredit Korporasi Menjaga Pertumbuhan Laba Saham BMRI?",
-      "source": "Kabar Banyuwangi",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSEpFbkJGU1hRUzRsWEQzbHp3M21mSzVpRFBIa2ZGQy1oOTJVSUt2X0NRNFJvMEdlTmQ4WDhJUnBSVE40OEpsNG52SjZqZWFIbkg0V3hUZTBtOHZDSTF4akFlZFQ5SmhKcXd5LVMzMjRxZDRtdUw1QzUybWIzb3BPMVRrUmJxRklFSW44NWJUVmpLNWxsLVRHN1ZpSVA5ZFpzNkhN?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 13:13:00 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "ekspansi",
-        "pertumbuhan",
-        "laba"
-      ]
-    },
-    {
-      "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkduM1FZRFhXQ0lxTDVTTmRhVktiTHJ0RjQ3UnNDWGQ4UWRSbzVVanRMTEttNTJYMkg1QkRDZlhIZ0Z0Vk1fR1dzX2pmSzdTVy14M245cWw3cXQyRXNzR211dk1yWFYzazhHSndOMlhHalFPQm9pWFZDdk1aa2l4LWhHZ3BwdHRJdTJzUW1sSE9mcUJBa3ltcnBsR3hyRnZiakJZNjhCY9IBoAFBVV95cUxPcENQV0MyZjdqbGxDZTQyN0JUV1p6aENrQ2llbDhLOHVYUkZVVmdySkV1WElHLWFqRGgwT3dxa2Z5SFYzcVJpMkMyV0JCdlBuYzNHaHppTWhzUXp4bGl2clVWbWk3aWFFcTJCcjZKWUdfR3ptX3Q2WWNfbTkwNXBVMDJFdUlqVzJiT3ctYVpQWG9jcGlDdUVMTXMxaVJ4ekVn?oc=5",
-      "pub_date": "Mon, 07 Dec 2026 11:32:44 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
-    {
-      "title": "Daftar Saham & Jadwal Dividen Interim 2026: ADRO, BMRI, BBCA, UNVR",
+      "title": "Saham BMRI Jadi Incaran Jual Asing Terbesar, Ditutup Turun ke Rp3.900 Saat IHSG Menguat",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1B0cmpXQ1NBdXBnZlF3SkFyWkdWWk8yLU42ZnRGRWd6MTAtMFhzM21MYmhPWHp5WEV0cFZVM3ltZzJMQjlkazBYR3dGUGx0TDVUVHFYT3JWZGlIUVNLN2xzazd1RVVaY01GU3RzWTh0RzFzNkNUelQxaV94SnVSLUlFN003UG85SVp1WjNqNDVoU2dsMnNB?oc=5",
-      "pub_date": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PdV9MalFPcUxjWjZXSlZ4S2R6WUpVWmo4Y3l6YXNuVkpzZWhqRE5DQzNvd3FCN0I5SnFtdXBpaGVXRWVfd1Z0MW5iNWRYLV9YbnFxMkdpRW80d083b3NfMmw0S0xzVjdGMktkaDlDLWdWMjBhb3ctclA0aXg?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 07:02:20 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "menguat",
+        "turun"
+      ]
+    },
+    {
+      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12XzhDMHJreUJSbmxObFJ4ZWRvdXFYeEQySzVRSGtyVFY3UWFWQkZrR1pOS3B3RHh5OWdVeXRrMy1iTkg2UVQ1ejVTckhlM05KcFlxQ19Ib1lTQWp1MDBrYWFaMDFyQQ?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDFlSWNpU0YxQng3Wm52djJua2RYTGQ0ZTJfd1JLYXRURlFmc2hiUmFvV3h1MjY2NDRmdnBOSU93MHBLRHVDd3BhZkxSRElueFRrZjZ1UFdqZGU1Y21zdlh2UzIybXdkdzV1SHhIUS1tYlVrRVJMeGphUnB4ZWMtZWxqakwxVXpYRVlOY000ekVIZDUtVWRXN0dLQy04SEXSAZcBQVVfeXFMT3NGbF9Zb3cyQ1Y5cHF3Q2ZkQkVsTTh6b0NyQUloZUswTmlMT2lPeWpldFFHVDdUZnd3UnptbUZET1pzem9zcUJDWmtDVnhuSExSbTZtdEdXalhkNXZSWUVEZWdnbWRjMS1MS1E3UHBnNGFwMWNoamFIODYtWkpNTjdsWmh1LUhCejA4YzZyVnZoTEwwcERINA?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Sinyal Optimisme, Timothy Utama Borong 7 Ribu Lot Saham Bank Mandiri",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZXltLTladE8zVFJPZk8tOU4tWmV2VTVKa3FZbmw5QXdnLVFUczB3UjBiZFN3aGNHWE9YUkVQcTJpWTM4UXZDUFA0a2UyeThIMi1MVUk4VUpMQXRqVkI5MFdhX2N4d01TOHRaNUhRR25mNXZzaUlZTDkxQ1BCTVZaRkI1SU9rMWlDNzQway1wSi16dkR2c0pJbHlIbFR2REk1?oc=5",
+      "pub_date": "Mon, 07 Dec 2026 08:52:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "dividen"
+        "borong"
       ]
     },
     {
@@ -68,15 +63,13 @@
       ]
     },
     {
-      "title": "Timothy Utama Borong 700.000 Lembar Saham BMRI, Segini Nilainya",
-      "source": "Infobanknews",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUxoWlZMbVdpMVI0dDdZNzJRTHFET2kzazVvdDhJRTZsMXlIV0Nfb29TZUZTdF9LNUk3VkdBREJ4T3didnFnN0s3UGdJRnphcGZwVG5YNkN3NmJVcEFNcmF4eVpqeEdSUFJvbWhfc0NzOVZ4ZWxhYkhwdGRUdkc1bUJnenUxTjNESjh4enhCZmk?oc=5",
-      "pub_date": "Mon, 07 Dec 2026 09:23:32 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
+      "title": "Sensus Ekonomi 2026: Menyediakan Data Akurat Untuk Memperkuat Arah Pembangunan Ekonomi Nasional",
+      "source": "https://beritanasionalupdate.com/",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDR1QVRLRFVLYlBUWTVmSVRwY2x6VkQ3T215N1UycE9rUHRlWTlneGE1amoydmFUUWpzeFhyYTBpbEZCdTkwYkp0dHhycllBNVFjUnFKNzdPcmVfV3FHZlJpTmY1QktXTExVSjhIUDM2Z3lYbktWcXlIWjV4VjI2YTZ5cUtsUHRRdk1xa0R0RDNHRWRvODJoMGR5bFUyV3h4TDJ4QWZZdjBpWkFZWkdGUFhn?oc=5",
+      "pub_date": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     }
   ]
 }

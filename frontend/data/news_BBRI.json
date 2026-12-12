@@ -1,15 +1,35 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": -0.08,
+  "sentiment_score": 0.0,
   "status_color": "yellow",
   "distribution": {
-    "positif": 1,
+    "positif": 2,
     "negatif": 1,
-    "netral": 4,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12XzhDMHJreUJSbmxObFJ4ZWRvdXFYeEQySzVRSGtyVFY3UWFWQkZrR1pOS3B3RHh5OWdVeXRrMy1iTkg2UVQ1ejVTckhlM05KcFlxQ19Ib1lTQWp1MDBrYWFaMDFyQQ?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BRI Konsisten Tumbuhkan Fundamental Terus Menguat di Usia ke 131 Tahun",
+      "source": "Pasardana",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmNtaEtuR3RjLVhISGYwS05OR25Kb2UwZkJmcUxodUMxZVItRWtMQkxPRUVucndBb043Qlh1dWFvV2dIRUs0TkJXRnptZUxqQ2FMRmRwV00tbkZSY1FTY21hQ0RraWp0bDE3blBkN2k1b3p1ZDJuUnFuTVc0RE9IQU9JdUpiMFRTTHkwSTIzSmVDcWpaNXQzWS1iNTdoUkRoSUVzR3dhV3NsQQ?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 03:40:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
+      ]
+    },
     {
       "title": "Asing Lepas Saham BBRI Rp163 Miliar pada 8 Desember 2026, Jadi Net Sell Terbesar di Bursa",
       "source": "Ajaib",
@@ -23,37 +43,10 @@
       ]
     },
     {
-      "title": "131 Tahun BRI, Harga Saham BBRI Naik 36 Kali Lipat Sejak IPO 2003 - Sapa Nusa",
-      "source": "Sapanusa",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3hCVm96cXV2VmpqOWtGamZ1R2s0MzI5WFNoM19vUXRiUkluZGduTzRTUkFkdDJmemgtbUtaT0pBdlNmbnEwdzBETTZISURCcHkyTzhhd0trdVBacThtRG1ZV1d0OHkwRDFXMmd2Z1U3UW9UQ1QyQWg5OFNYV1dFTGxiT3hfbGFHOUloYVJxZnVhSTBPeFZxYXlEd2oyaFYwTWhGaExYYm4wVFVhX21uQ3pxUdIBuAFBVV95cUxPd1NLdUFKVVhXZUNDcWIxUFBCYjlwTjVNdjFXMHVIcGRQbUtLalFtR1lOTW5ZWWhRb0xJakxCNlY0VFRBTjFLQjFKZkIxV0xpM1dPcnlrTkhlcVVhLW80bWk1VGNUeW9XS2N5bVMxQjdUWXRuLWFDNWNlNjA5TWZsMFBIbkhTTm5WZlpvczVEeG11NUZ1aTJuTWYtLVJrdGtjTnJPZmp4ZUNPT1Bhd0loSjJkUW5EZ0lh?oc=5",
-      "pub_date": "Mon, 07 Dec 2026 07:18:51 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Saham Big Banks Bergerak Variatif Usai The Fed Kerek Suku Bunga",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWWHkxd01PajlSNWxWVkpTTy04QUtkR3pYSU5menBUNE15aUQ4dkxDbmExNG1NUHhSUGNPMjJvX29FeHJvVXpKd1QtWEk4NTRyYnlHZDhHQ3A4SkdoMUVabXp2OHVIZw?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 05:43:20 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "131 Tahun BRI: Lebih dari Dua Dekade BBRI Melantai di Bursa Saham dengan Fundamental Kuat",
-      "source": "VOI.ID",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaVRLaDZWUTJaWFM2bjloT2tsVEpHWmo5SnhyMThXa0RWZnBTSXc2ZTgyX0d0UXk0blNlUlozOXN0YW8xTk5qczI3WkV1VnowTEwwQWVDWlhGMTZLQmJJakNNLUd2bmxqRDR2YUtoVVU4V1ZiempzaWtNcjZ1NzgtejllcXZ6YW5KTlphMlduVEFIbUktd3RHU29tZGNiTUczM3FqaS02N01nRWxVN19uLWVSUlV6LTEt?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 10:27:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
       "title": "Dividen Masuk Hitungan, Target Saham BBRI Segini",
       "source": "investor.id",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjhVTm44bFJnQVZsTlMtdmN2Y0ZVd3FkUVpkNjhnMDhhbjFYUFhxeVFvbDVWZWxlMVZtQXFyS0h1Xy1mVXBrV3ZnN0pyWmk1RjVKaXFlNEhzY3RlR3dFZVBmTXlZSmNMX3ZpOUM3ZVgwOVpKX0VtT0tRSWxnbjBibWdIZjFrc0pZ?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 11:51:12 GMT",
+      "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -61,10 +54,19 @@
       ]
     },
     {
-      "title": "Saham Big Banks Bergerak Variatif Usai The Fed Kerek Suku Bunga",
+      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
       "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFotal9vTFJuejNMWGxDMHctcXVRTzdrREFvbjNKMUVnSUVrRm9TdlYwcXoxOE5PZkdVcHVWM0NySkFiNnhMNy1SYXVPcXdJUllpZ0U1UDNuQzk5RklzTVdZRGpkdk9ZcXdTTGxTQlFIdWtWRl9fQ1VQXzdVblZ1bWJKQ3dNOVFKTnNzVC1udVRSaUlQblU5ZTgwR2dlcVnSAZgBQVVfeXFMTzBNeURlUGJ1c1FIbGFuODkteWVsejRQTUpBSzh3bk9ZblJkOUE0ZV93YnFDQjdwMTcxTEIxMi16WVZ6ODZEWGVZMXpQaklMVmgza1BXWHFESGw2ejF6SVh1bGltZXBVdHBOSnBFajAtUjF1SDNlWHhtX2g3UVViZUtoZ0NUcG1tV3pXc1NCeWdmeXZrcDAyQ2I?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 05:43:20 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDFlSWNpU0YxQng3Wm52djJua2RYTGQ0ZTJfd1JLYXRURlFmc2hiUmFvV3h1MjY2NDRmdnBOSU93MHBLRHVDd3BhZkxSRElueFRrZjZ1UFdqZGU1Y21zdlh2UzIybXdkdzV1SHhIUS1tYlVrRVJMeGphUnB4ZWMtZWxqakwxVXpYRVlOY000ekVIZDUtVWRXN0dLQy04SEXSAZcBQVVfeXFMT3NGbF9Zb3cyQ1Y5cHF3Q2ZkQkVsTTh6b0NyQUloZUswTmlMT2lPeWpldFFHVDdUZnd3UnptbUZET1pzem9zcUJDWmtDVnhuSExSbTZtdEdXalhkNXZSWUVEZWdnbWRjMS1MS1E3UHBnNGFwMWNoamFIODYtWkpNTjdsWmh1LUhCejA4YzZyVnZoTEwwcERINA?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BRI Catat Kapitalisasi Pasar Rp436,955 Triliun",
+      "source": "Limapagi",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qdjR2NjZTRjM5dVZNN3dBcDlPZWEtbFliTFVJTC1rOFJOR0xtT01tS2FOOXVDRFNNdU1VSVRuNFA0T0t1WGpDWklHWU1oSkZhTDNmbkg4bm45dDBOX2U2U3BvY1JEdw?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 11:30:22 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

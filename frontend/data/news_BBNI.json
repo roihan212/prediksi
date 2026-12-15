@@ -1,77 +1,13 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "BEARISH / NEGATIF",
-  "sentiment_score": -0.25,
-  "status_color": "red",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.0,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 1,
-    "negatif": 3,
-    "netral": 2,
-    "total_news": 6
+    "positif": 0,
+    "negatif": 0,
+    "netral": 0,
+    "total_news": 0
   },
-  "articles": [
-    {
-      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12XzhDMHJreUJSbmxObFJ4ZWRvdXFYeEQySzVRSGtyVFY3UWFWQkZrR1pOS3B3RHh5OWdVeXRrMy1iTkg2UVQ1ejVTckhlM05KcFlxQ19Ib1lTQWp1MDBrYWFaMDFyQQ?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDFlSWNpU0YxQng3Wm52djJua2RYTGQ0ZTJfd1JLYXRURlFmc2hiUmFvV3h1MjY2NDRmdnBOSU93MHBLRHVDd3BhZkxSRElueFRrZjZ1UFdqZGU1Y21zdlh2UzIybXdkdzV1SHhIUS1tYlVrRVJMeGphUnB4ZWMtZWxqakwxVXpYRVlOY000ekVIZDUtVWRXN0dLQy04SEXSAZcBQVVfeXFMT3NGbF9Zb3cyQ1Y5cHF3Q2ZkQkVsTTh6b0NyQUloZUswTmlMT2lPeWpldFFHVDdUZnd3UnptbUZET1pzem9zcUJDWmtDVnhuSExSbTZtdEdXalhkNXZSWUVEZWdnbWRjMS1MS1E3UHBnNGFwMWNoamFIODYtWkpNTjdsWmh1LUhCejA4YzZyVnZoTEwwcERINA?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "IHSG Melemah, Saham Big Banks Kompak Bergerak Turun",
-      "source": "Infobanknews",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0xPamR3UG9jUU5hLWJ1RkNBdW9GRXhrTF8xbXRQcFhwNE5zZXZNbTUyb0NQZmtyVURLMlVmS1lqSUNHOGNHVE9IUmdtSmJYdGZVcHh4SmJqUnlMdWFyUGoyV0JTZjJNSUgxR0tjd2k1dGFYdUh2dkR0aUxKclZYVA?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 10:23:00 GMT",
-      "sentiment_score": -1.0,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "melemah",
-        "turun"
-      ]
-    },
-    {
-      "title": "Dividen Bank Negara Indonesia (BBNI)",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OenNWSks2eVp0aW1QdGlhdFdWZVl1VGp0ZC1vTmV2QXAza1dkdFVLOWRCWU5HTkJoeHB6aHphOUhUWG1pSWVhUjlIY285dTVUNC04RTB6VmZ2amo5S0pLWWNBVDljVWtnckRwNmh4M1g2a1BDcFVn?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 04:09:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "IHSG Tertekan Jelang Pemilihan Wapres, Asing Lepas 10 saham di Sesi I",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeW9Yd2dENjg1eW5rRGUxYnNUYXNQVXUySlhONnUtdEg5LUJZNEEydUtFLXBSTGlzN00wWS1NdEJBM0ZuaEE4T3EydnJlZDBkU1Zsd2U5dDBhSmdLQzhoMW5tdm5OZ0RrRW9rVDE0TjQwYlFzX285WktBNE9hQjJHTUxoOFo4dC14TXlpcGJzd1NTc01Da2NCR0NCUGZaeWVGYy1wSDQ3MTRzRHZ4VGF5MnJkcnpCd1JOYVotZV9Wb2FZaFNhMEJyTE9n0gHPAUFVX3lxTFBUSy1wMktWLWZqaENBd1A0WGdXVm1Ub2pKQXp4RXJLWlhMVVdNdEQ0QkwxWGxlVW04VURKXzJ2dm05U01LWEFuWUo4d3loYkxHekFFWGd6Si11Y2tJOUlTUnFEMnZsNjdnM2ZNWGo0elJxWXFRRGFGOW1ZV2VsWW9uTlREdV9VWUhUMXJrcEh3bzZ5bGxGVEpHT3VLamZITWtjalh3aF8wdXdwMk1mSTh4QkJPZjhDWkFVQ1VuTm53b09jUW9kenNnc0FpaEtiWQ?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 05:26:02 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "tertekan"
-      ]
-    },
-    {
-      "title": "Empat Saham Bank Jumbo Anjlok Usai Penetapan Amran",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nR2M4WXdxNFZ2SlREXzRMNTdXTnZxSF90VkZJX0hNY201TVR2Q1NpZVNPdkVJWGZSQWlCelJXUGdYRGRFWkVDdVdjN2NIdmE4bGZIZXdzalJJWGE0M3hNNEx3LUk?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 11:07:25 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "anjlok"
-      ]
-    }
-  ]
+  "articles": []
 }

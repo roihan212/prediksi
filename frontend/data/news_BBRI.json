@@ -1,75 +1,77 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
+  "sentiment_score": -0.08,
   "status_color": "yellow",
   "distribution": {
     "positif": 2,
-    "negatif": 1,
-    "netral": 3,
+    "negatif": 2,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12XzhDMHJreUJSbmxObFJ4ZWRvdXFYeEQySzVRSGtyVFY3UWFWQkZrR1pOS3B3RHh5OWdVeXRrMy1iTkg2UVQ1ejVTckhlM05KcFlxQ19Ib1lTQWp1MDBrYWFaMDFyQQ?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
+      "title": "Giliran BBRI Diserang JP Morgan, padahal Dividennya Gurih",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnhYVWh3VjNiR3FhcHVSLXYxNkZjWkJoLU5TMHczVm1MaGM1YmllYmZEcTVZVjdXQWR0OVR3WnNMQ2ZrWUdhOUxoeFhCWUJyV3RQdE1xTDRZbDNlU1p0SHQ3cUdxVG11MEdHNVU5NEdUSHRBenN4WTJFbi1YWU5sNVUzaklEU1U0UC15bVVtZjB5U3c2eFE?oc=5",
+      "pub_date": "Sun, 13 Dec 2026 12:17:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "BRI Konsisten Tumbuhkan Fundamental Terus Menguat di Usia ke 131 Tahun",
-      "source": "Pasardana",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmNtaEtuR3RjLVhISGYwS05OR25Kb2UwZkJmcUxodUMxZVItRWtMQkxPRUVucndBb043Qlh1dWFvV2dIRUs0TkJXRnptZUxqQ2FMRmRwV00tbkZSY1FTY21hQ0RraWp0bDE3blBkN2k1b3p1ZDJuUnFuTVc0RE9IQU9JdUpiMFRTTHkwSTIzSmVDcWpaNXQzWS1iNTdoUkRoSUVzR3dhV3NsQQ?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 03:40:00 GMT",
+      "title": "Asing Borong BBCA, BMRI, dan BRIS pada Sesi I (15/12), Lego BBNI dan BBRI",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXd3RDBQSmEyZXNjS0FNcjlwQ0I5ZUlfMFpXSm1zYkxqckdndzR6Yk05cEZtNVVGeVBXd1dfX05UMjVuaVR1T3RpVnBYNVpkLWdUYXhLMWVpbnl5TjVGNl9sNS03Xzh6Z21pVTQxWDdRMUd4RHNWWERyRF9Ibl9jRlJSTDA0c0N4QjFRNElKR3ZjdXFiRGRlQXpsRDJzUTQ1WG9pd9IBngFBVV95cUxPZjU3UzV5Y1NQM21GMGZqN21CSHVVU2VMZmF4MUpxUHQ4SUhqYUZjN2dGTml1R19mbUduZWU2N0hRSVhLUzR2bGg3UmZVTmFpZlJ3REplSWhpLWZ4eWV1YXJOTEprejFvZE5tb3hGRkZMSk1uUjgzQkdRSU9pT0RlQTM4YVk2dWxwcW1HUVFaTGJMdHM1WEc1VFdEZEdidw?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 06:36:23 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "menguat"
+        "borong"
       ]
     },
     {
-      "title": "Asing Lepas Saham BBRI Rp163 Miliar pada 8 Desember 2026, Jadi Net Sell Terbesar di Bursa",
+      "title": "Saham BBRI Turun 3,65% ke Rp2.900, Asing Net Sell Rp276,3 Miliar pada 11 Desember 2026",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPamZkMDhuVFBFQmNMSlJPREhNYVQxVEZtUURNTnJIVW9QbGRPS1FYRWtKazdZdjR5X3hGUVBLb2lSUGxPUEZwSXNOYUZLc3ZROUNUNWtDb1paaWxOWkVvWmNodmM2M1owU1UzTkpGbllHTDNHb2x1SzM1UjZPSk1FMEtFX2hDTlNNWlpDRg?oc=5",
-      "pub_date": "Wed, 09 Dec 2026 07:35:25 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRTVtdFZBOXk0ZklBWTBsd201UVk1YTMxTVptalVXZlBRazVDRF90Y1FKcjBiU3QzQjFIVG8zcjhubm1Fb1pLRU1lcXdVOF9ENHlmRkN6MjduOGNWS1YwRmE1TjhmMk0yazN5d0NyNng2Y2tJWVBqeURXNjZzbTJpYndOWXc?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 08:00:00 GMT",
       "sentiment_score": -1.0,
       "sentiment_label": "NEGATIF",
       "keywords": [
-        "lepas saham",
+        "turun",
         "sell"
       ]
     },
     {
-      "title": "Dividen Masuk Hitungan, Target Saham BBRI Segini",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjhVTm44bFJnQVZsTlMtdmN2Y0ZVd3FkUVpkNjhnMDhhbjFYUFhxeVFvbDVWZWxlMVZtQXFyS0h1Xy1mVXBrV3ZnN0pyWmk1RjVKaXFlNEhzY3RlR3dFZVBmTXlZSmNMX3ZpOUM3ZVgwOVpKX0VtT0tRSWxnbjBibWdIZjFrc0pZ?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "title": "Dana Asing Kabur Rp44,8 Miliar di Sesi I, Asing Lepas 10 Saham Ini",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdk0tMWltbFhDMWpQZHBsN2paVUF5OEw1NkoxMFZmcmFXeXg2c2J5SjlUbFNjS3FzNXRRX2RKLTJPN2lCdVpHemtqODBSOUNqUHJNSlNSMktIOEwyYTByVHA1Sk1HYXBsaTVqWjdjTFVzMTNld3lQWVRXWmdKZ1JMdUpyNHFpSGU4S1dTc2FJQlh1NEwzYW4xazVGRWJVRjJTaGI1OFpyRm42UnpuQzV1ZDk5WUZ2UXB0OVFxSC03UVhfazJD0gHKAUFVX3lxTE9odEdpQ0NMN1Q3d3NITUZQUy1UbUI1S2RyX0Zpd1lhOU11UnBXR3hGZXZvWXFBVkJpVzRQbXJLRGp6ZUpWOFRfN0tvdVhISHZrVXlCUVlTNDlnakIydTNEZzFiR0I5aHNBd21mUmNnZG03dS15Z0ZTX3pzcnlFTW8zcm8zMEgtWnlmVzVkYTZYd2VYUTQ2aFRWOTlvVGlfZ1ZaWUdoVTR2Y0IxRVVkb1UtR3V5M2JidTY5aTRvMENJZFo5UklXMUx5cHc?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 05:57:28 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Penyebab IHSG Turun 2%, Pepet Level 5.000",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3FwajFIbEVfb0ZoWlBCUmFpVjV0OUFXc21NUllyZURBaVA4VkRUeWJSN1JxbkZxdkk0Z3NQUENpVmVTMDljVHR0Qko5WXh0a2UtelZPU0RkQjVjNDZJS0xZbkpCOXRzMm53ajZzbWZJbHJxeThFU296a3ZNSGIydEZvaXJzeFdVeVBzZ0FHZDg0UHdtM3c?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 04:00:22 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "dividen"
+        "turun"
       ]
     },
     {
-      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDFlSWNpU0YxQng3Wm52djJua2RYTGQ0ZTJfd1JLYXRURlFmc2hiUmFvV3h1MjY2NDRmdnBOSU93MHBLRHVDd3BhZkxSRElueFRrZjZ1UFdqZGU1Y21zdlh2UzIybXdkdzV1SHhIUS1tYlVrRVJMeGphUnB4ZWMtZWxqakwxVXpYRVlOY000ekVIZDUtVWRXN0dLQy04SEXSAZcBQVVfeXFMT3NGbF9Zb3cyQ1Y5cHF3Q2ZkQkVsTTh6b0NyQUloZUswTmlMT2lPeWpldFFHVDdUZnd3UnptbUZET1pzem9zcUJDWmtDVnhuSExSbTZtdEdXalhkNXZSWUVEZWdnbWRjMS1MS1E3UHBnNGFwMWNoamFIODYtWkpNTjdsWmh1LUhCejA4YzZyVnZoTEwwcERINA?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "BRI Catat Kapitalisasi Pasar Rp436,955 Triliun",
-      "source": "Limapagi",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qdjR2NjZTRjM5dVZNN3dBcDlPZWEtbFliTFVJTC1rOFJOR0xtT01tS2FOOXVDRFNNdU1VSVRuNFA0T0t1WGpDWklHWU1oSkZhTDNmbkg4bm45dDBOX2U2U3BvY1JEdw?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 11:30:22 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Asing Lego Saham Bank Himbara pada Sesi I Jumat (11/12), BBCA dan BRIS Catat Net Buy",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MUFBMbm5pWUpJd0txaTRNRnduNVd1cHZsUndkMXZlajVDQ0hod1pnZUZ1R0xFWE80cU9IMTJOYVpfSGVWa3RjODNMQmd5ZldxOVdYQnBZMmtnNzdaZEpmbTlPQXR5UQ?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 06:47:54 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buy"
+      ]
     }
   ]
 }

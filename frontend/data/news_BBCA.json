@@ -1,35 +1,48 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.33,
-  "status_color": "green",
+  "overall_sentiment": "BEARISH / NEGATIF",
+  "sentiment_score": -0.17,
+  "status_color": "red",
   "distribution": {
-    "positif": 3,
-    "negatif": 0,
-    "netral": 3,
+    "positif": 2,
+    "negatif": 3,
+    "netral": 1,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Saham BBCA Rebound 2,55% ke Rp6.025, Jadi Net Buy Asing Terbesar Rp224 Miliar pada 10 Desember 2026",
+      "title": "Saham BBCA Turun 1,69% ke Rp5.800, Jadi Net Sell Asing Terbesar pada 14 Desember 2026",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10c04xTGVQaUw1anNuVmFadGxYUjFWRnVXeFZwTlhyU0wzbnFSb3hTUm9jdkl6LTYtbGg3SDBoNWVjaHhaUE9RRGVidHFTY0xoMzU0djZXWjZ6T3pSUDVJRW5aekV0cmFfc0dydi0xMHUxOW9JMXc?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 05:17:03 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3hlRU9oRWlTemtSdE9JdlJLWHF3MlRoZndwMngwcmlmeXNvcVk5SFdhWHVGZlVSdDZ1Q1FvWEtmZS1xQm9uLWx0cF8yNnRvUGFicUZneVdhNzlKYndlLVpGYnFLWjlxd1hIVVFxM1kyN2o3Q0UtOUZacXZNUTl5TTN1OUFkZndTS3c?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 03:18:31 GMT",
+      "sentiment_score": -1.0,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "rebound",
-        "buy"
+        "turun",
+        "sell"
       ]
     },
     {
-      "title": "Saham BBCA Kian Bertumpuk dalam Genggaman Asing",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnB5NUlTWGpsZUpudUQ2ODdsWVV2QlFTUzNKaEdXVndLQnNudFBoLTVfNkVvMnNyM2JYc1MtNm51UlltT0Ffc2Jua24wZG94RHVKM1VXcGEyOUFoLXh2Qkcwc2o1b0dmV0R2dnJ6UUVJRWtlTHdYUzl4enBSRUFOaXpYbkVYZ1Bk?oc=5",
-      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Jelang RDG BI, Saham Big Bank Berguguran, BBCA Turun Paling Dalam",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwblhaZms0dm5JTDFoeDJKR1d1cGpTX09xelEzQWpMSE1KNEFBcHdEcGE4MHNxc0lWbmc3UDQxaHVVUVZyYV9ESkNRcWNKOUhVb29WUUJtVmtyU1JnM1BVdzFHeFJUZw?oc=5",
+      "pub_date": "Mon, 14 Dec 2026 10:25:28 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "turun"
+      ]
+    },
+    {
+      "title": "Asing Borong BBCA, BMRI, dan BRIS pada Sesi I (15/12), Lego BBNI dan BBRI",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXd3RDBQSmEyZXNjS0FNcjlwQ0I5ZUlfMFpXSm1zYkxqckdndzR6Yk05cEZtNVVGeVBXd1dfX05UMjVuaVR1T3RpVnBYNVpkLWdUYXhLMWVpbnl5TjVGNl9sNS03Xzh6Z21pVTQxWDdRMUd4RHNWWERyRF9Ibl9jRlJSTDA0c0N4QjFRNElKR3ZjdXFiRGRlQXpsRDJzUTQ1WG9pd9IBngFBVV95cUxPZjU3UzV5Y1NQM21GMGZqN21CSHVVU2VMZmF4MUpxUHQ4SUhqYUZjN2dGTml1R19mbUduZWU2N0hRSVhLUzR2bGg3UmZVTmFpZlJ3REplSWhpLWZ4eWV1YXJOTEprejFvZE5tb3hGRkZMSk1uUjgzQkdRSU9pT0RlQTM4YVk2dWxwcW1HUVFaTGJMdHM1WEc1VFdEZEdidw?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 06:36:23 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
     },
     {
       "title": "Bank Central Asia (BBCA) Tebar Dividen Interim Rp4,31 Triliun",
@@ -43,36 +56,24 @@
       ]
     },
     {
-      "title": "BI Rate Naik, Kenapa Saham BBCA Menguat Saat Bank BUMN Melemah?",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVTUtUWlpSEladllGTlllUDUwOVotYlJnN243U2ZhRmJPdENxNGltTUtyNmdBWk14bVVoZGxSSjhGVEJPUjdyd1lTWjlwdFJsdzZ6ODAwUGRBaDEtTHh0LVMwR25MZ1l3OXp5NW4yd2lzYS1KWHhBUVJTb19SN0NCOGtVbHdMdmhYaUtGbW5pOGZ3N2NSWm1UaUxsMXJWM0p1UUQ5cW9vNnBUUGVVNlE?oc=5",
-      "pub_date": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "menguat",
-        "melemah"
-      ]
-    },
-    {
-      "title": "BCA Umumkan Pembagian Dividen Interim dengan Akumulasi Tahun 2026 Rp80 per Saham, Naik 45,5% YoY",
-      "source": "BCA.co.id",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc0lTRHhmMFdPSzhLOG5IX3J2LUJhNGZoc2w3eURmLTNZLUh1dlM4Wm1jcDhXeUgtRnBSTExLNDllY0lYUnQ0U3BHRl95VEtnSF9zVEpWMXgxeXlLbU5TTlBPOVdJZWJ5UUFvXy1uVjQySG55UFYzYWczX2dVdDdqalNFeUI4SzJtS0ZiZ2t4TFhzME9CVW00YTBXUTR1UzdKRjVOeFhzWFNGXzJnY2NNWERDN1AxTUw3Q25YT0NxdjlYbFRhYkY2dUNZaHJOazJYLUs3dlljVFN6eW8tYlZfbW0wZlcyYmNXWEN1a21xWnJuZEdVYVhpSDBoMmJzZw?oc=5",
-      "pub_date": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Saham Big Banks Bergerak Variatif Usai The Fed Kerek Suku Bunga",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWWHkxd01PajlSNWxWVkpTTy04QUtkR3pYSU5menBUNE15aUQ4dkxDbmExNG1NUHhSUGNPMjJvX29FeHJvVXpKd1QtWEk4NTRyYnlHZDhHQ3A4SkdoMUVabXp2OHVIZw?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 05:43:20 GMT",
+      "title": "Saham BBCA Kian Bertumpuk dalam Genggaman Asing",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnB5NUlTWGpsZUpudUQ2ODdsWVV2QlFTUzNKaEdXVndLQnNudFBoLTVfNkVvMnNyM2JYc1MtNm51UlltT0Ffc2Jua24wZG94RHVKM1VXcGEyOUFoLXh2Qkcwc2o1b0dmV0R2dnJ6UUVJRWtlTHdYUzl4enBSRUFOaXpYbkVYZ1Bk?oc=5",
+      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "Penyebab IHSG Turun 2,5%, Pepet Level 5.000",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2NuaFNpQV9HSWNJaWo1OUFFejFiOU54S0ZtcWV2aTZkZmhCNjRYSGRKbU9MTEFGUWs0R2Z1QzFMT2ZvTjIySmxrOGJiMEJBdFR6bWhrSm95dGMtQS0xTjY3aGUwbXlhcnhkNk9VZHhzaW9ycFI2RWg0T0NBZFcySm9fUzFVS2NERjNwaWowdzItcEdJNHNUTw?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 04:00:22 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "turun"
+      ]
     }
   ]
 }

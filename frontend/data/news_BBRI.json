@@ -1,23 +1,43 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BEARISH / NEGATIF",
-  "sentiment_score": -0.33,
+  "sentiment_score": -0.17,
   "status_color": "red",
   "distribution": {
-    "positif": 0,
-    "negatif": 3,
+    "positif": 1,
+    "negatif": 2,
     "netral": 3,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Giliran BBRI Diserang JP Morgan, padahal Dividennya Gurih",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnhYVWh3VjNiR3FhcHVSLXYxNkZjWkJoLU5TMHczVm1MaGM1YmllYmZEcTVZVjdXQWR0OVR3WnNMQ2ZrWUdhOUxoeFhCWUJyV3RQdE1xTDRZbDNlU1p0SHQ3cUdxVG11MEdHNVU5NEdUSHRBenN4WTJFbi1YWU5sNVUzaklEU1U0UC15bVVtZjB5U3c2eFE?oc=5",
-      "pub_date": "Sun, 13 Dec 2026 12:17:00 GMT",
+      "title": "Asing Kompak Lego Empat Saham Bank Besar pada Sesi I Rabu (16/12), BBRI Terbesar",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHAxdWg5cUs1RVFhLVVlc1BQbDN2Y2RWb3ppc3cwTmxLNks5WTlzR1lqMzBjZE5jaXpCQ05IRkV0bTdDajZqWmprM1FFZlZQZFhvaWg1emZqYllmbFA5SW5XdUZjUU4xTWM0SklzYXhacU9MWWVzbXZVdF9ienJqQnpqVW9EdURNbklMUmNnaHVNZGdRa2NudURla1VYbjdOZ0hnQjcwVXNFOXhJS0k0UEpB0gGqAUFVX3lxTE52MS0zWjQ4T01hR0N3TWdRdE9XZS15SVFZSmpWb0o3TU80X1JRcF9McDlZLVNyN2VZZXRIZ0ZFX0dNUmZ0ZzJybTJmaHFaRkJKbnNIcWFrdUg3dFRnbnVzY2VoMlhqNWREQmwzX2dmVFZVT1lpR3k2MnA1bkRURW1jQXlEbU9icHRqSXg4R2VvNjNJeVFGODJBZ0VKbFdoakhaMGRuQzZRU0VR?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 05:58:45 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "BI Rate Naik ke 6,25%, Saham Bank Berguguran",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQThaQl9PeHZ4NEZfb0RfcmpvR3g0WjBXZ1RmdFFJZjBybUpqMDZQUFJSR0N3MURUWjA2azE1U1VFbDZfWUp1M3gxVW9FOTNxRnNaQjJDbFBKWlhpc1I0OVotdUpnM3J3eWhzNy1fZjRGQzRENHVtR3RPTXk1MV9FbEo1TzNCTUdGa2JSXzdUcU1pR08xanU5SmtwTWsxM0pzeC0wcU9B0gGrAUFVX3lxTE9wLXFxQzltMGxiRXdLMDlLZ2dFcEJGQ3dVRWtmdlcwUVZiaURBS1pleV9sWllhVkl1TDVOZHA4MVh0T1lFRFFPNFRhV2NVZXNVNGtrZXd1OFFlbEhiV0pTVkNOaVM5UlRpdk5kRHZpaWttaVlkZWJYaFE4Ui0zYWpiMGhtc2s5V3Z5cjJLUnpldVBNWm9EVEZVdWpKMWhyMzBZODdOZHZLRHdJQQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 07:45:25 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Lego BBRI dan BBNI pada Sesi II Rabu (16/12), BBCA Catat Net Buy",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4dTgxbVFJR1V6WUZLUVM5WkdrNTFxQ3hlNVpQdEtsT0ZGamdpQ0t5VUtKZWxFVE1XZi1odHpENk1mb2ZzbTZpZFJsWDcxZFpuNmpYdEUxSTlTMFdPalpzQTRFUjJBQQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 11:17:23 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buy"
+      ]
     },
     {
       "title": "Saham BBRI Turun 3,65% ke Rp2.900, Asing Net Sell Rp276,3 Miliar pada 11 Desember 2026",
@@ -32,44 +52,24 @@
       ]
     },
     {
-      "title": "\u200bIDX30 Ungguli IHSG dan LQ45, Analis Rekomendasikan 4 Saham Blue Chip Ini",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNckltWUNYbC1KLW53Yzc1alg0clE3Z3JFVF9Fck9LT2VmQmxIVTNUS1NIY0tib3FPOFNvMHZrSmxZcU14V253cm50OFAyLWplMFowaVRFQldPWG5DWFhCTEdUVmhPSnZlR1lHRTNKY0hoeE9NaVVwX3dXdnRjMTRzN3RxMzQyWTdGTWJTeVlmeEs5cGlDdi1oX0RaWnVxMkItaHR0SVV5UDVpVzTSAaMBQVVfeXFMT2pNc2VUN1UyNGVULUtaS29WaVlyb3dnSG9ZSEtoN24wSWphR2w4YzFHeXJMTTdydlE5YUFnWDVrNVIzc1dXN1VTaHhsSjJac3Vfd0hYNU05V3VpX2pPSWU1dnBvR1BtRXV1ZkRaNmRsVUIzaDRJVjZJVkRDN1FyYV96ZmtETVYxaWFvT0hsTWlXUjlJZ1pFZXhIalN5WlkzbE0yWQ?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 23:07:03 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12XzhDMHJreUJSbmxObFJ4ZWRvdXFYeEQySzVRSGtyVFY3UWFWQkZrR1pOS3B3RHh5OWdVeXRrMy1iTkg2UVQ1ejVTckhlM05KcFlxQ19Ib1lTQWp1MDBrYWFaMDFyQQ?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Investor Asing Net Sell Rp100 M, Ini Daftar Saham yang Djual",
+      "title": "IHSG & Saham Bank Besar Tertekan usai BI Rate Naik Jadi 6,25%",
       "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0x0UGxpTk1NTE10aVc5Q3NTVlBmMUROTlpWVElhNGpvY0UxdnFoSy0wQ3ZKS0s0T2VZd1libF9GOXJMYW9yeDROeDE1b2FGd0dIWE9YTUF5UHdPY0JSRnJWZUZjc0gxQXRFVHJSMEFkamlWY2tDbkhtWkFPYTdid2g2Uk9BREM0LTl4NjNHU1N4S003VUV4QkxZbDZ2NUZOYUdGSTEyeE52RWMyNXNlOQ?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 00:15:17 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHh2YXI0VVJ4d0h1akRuUkhBeHZJUU5tR0xaYTZSZ2FlRkNEM1VycXExamhGVnJrNFh3dWlWOW5qeWR3MDEzOXZZQU9XQmVhNzNSRUtMMmVEaVFnTTl2U2RVdXN4T0JFdC1nZXd4S2E3RW5xcTNGbE1ZcDJCZ3VXaXgyWmMwNDFMUkpyUkZxUkpJaTJQNW50djVVS3Ayd2k1SHczOUotamlINW9wdzFr?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 08:32:42 GMT",
       "sentiment_score": -0.5,
       "sentiment_label": "NEGATIF",
       "keywords": [
-        "sell"
+        "tertekan"
       ]
     },
     {
-      "title": "IHSG Merosot ke 5.120,50, DEWA Top Loser, Dua Big Banks Menghijau",
-      "source": "Emitennews.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV09LNkZkUE43WE51ZHA4bWFfSHluR2piaENsVjFydmxSSTZzX3AtdlV6QWYwVFJhYjhsNFpKNHJacGVDRUZKVG1MT1hwVi0tVWhZV0JGbDA3ck1wdTNuc1dWVjJhOFVoQzJQWXkzYzdDZTFURFgyb09ocmxGUXhKNHNiQlJNRXRRdDVKTmxLNm9jOUtPUEY5Yw?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 09:32:00 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "merosot"
-      ]
+      "title": "Saham Kelas Kakap Ini Dihantam Arus Jual Asing",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV0lzbXZHRTNmY0pNalhoNXVrMFc3Y2dDel9qREhTWlZJS3pOejdWbWhfUEZaVGMzdllHcVlhdTNWQzFfWUJ2TlY1NUxyLVd6MlNuRzh2VW1qaXRmaDRvR2YxLXJrX2pYX3FMd3hwU0RZZlI5Z25rQ0NqVFV3NWpxSmgwQ1hlcHc?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 06:10:53 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     }
   ]
 }

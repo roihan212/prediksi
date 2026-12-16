@@ -1,12 +1,12 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "BEARISH / NEGATIF",
-  "sentiment_score": -0.17,
-  "status_color": "red",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.17,
+  "status_color": "green",
   "distribution": {
-    "positif": 2,
-    "negatif": 3,
-    "netral": 1,
+    "positif": 3,
+    "negatif": 1,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
@@ -22,6 +22,18 @@
       ]
     },
     {
+      "title": "Lonjakan Pencadangan Gerus Laba BBCA, Saham Terancam Turun?",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTBGUGUyaWdqSlJibUtOVWJEWXdMNzBKWkYtR2Fkd2RKeWhPMUVNUHpBc0dpLUVtUFQwSU1FT1d0OHVlUGxndERLWHZpWUZ5UTBObUZJSHNsVl8wdnJuVF85bENJeU42eUV2ZTRNWkxLTk40OUNwOUdGS3JLZVdGcEs1OTU2Z2lWSlRlWkZJUHBydldoSnc?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 08:32:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "laba",
+        "turun"
+      ]
+    },
+    {
       "title": "Bank Central Asia (BBCA) Kantongi Laba Bersih Rp54,74 Triliun hingga November 2026",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBSlpKU3FrRGFTc1A2a3ltTXh2S3VKZDlmTzNXdGV3ei00ZjJDbFAtWTh5aFA3SlRCSXRobGU4a3hnc21lNHRJU1dvTkNBWkNLdGRhNUZtMzR0cWliUHV3ai1LenhUcVl1QlhaOTFFekdpbFE3bHQzQlFRdGlQNzQ?oc=5",
@@ -33,46 +45,37 @@
       ]
     },
     {
-      "title": "BBCA Berupaya Hentikan Kenaikan Tiga Hari Sebelumnya Jelang Keputusan Suku Bunga BI",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUp2Mm1qTW5KTVlQallqcEZ3VTRkTU02X1ZpX09QbmZycndVSExmQ3ZJWlJkWW5hX1lTWTVBUk5pRGh4V2hldkt2a1VQYUxRbVVJc3FHcDFuUm1GLTFyb25QMGZndTR2TWdRLVd3N3R0Y0c1ZWhkTjdkMkVmQXE1OGsxS3kzOTEwME9nMk1mMFhZSUhxTHNmeVY4THdGcDBWVzNtUDZIWXlHd2lJWkNHX1FDaU9ieFJaZklOY2Fabk9GNkQtVVRnXw?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 03:10:28 GMT",
+      "title": "Asing Lego BBRI dan BBNI pada Sesi II Rabu (16/12), BBCA Catat Net Buy",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWNKeWxYbTZOY3hrLV9TY3Vsd29tckdTUVN2ZHNISWRTYUxNUnBxeWtJVUdxeXh3cFBsWUNQS21PX0t5N1pNSW9rNHhQVkRXaVl1ZkI2S1VhSmdZUUdEZlo3dHJlNkQ4dFA5WEZqUkNqUHZrSkZ4V2ZDX0R3MmVxSWZPOGhCd0VqTzFkMkhUYmJCbU1zVkRfOFhzM0phNDdydzVF0gGcAUFVX3lxTE9nWGM4MklqemhyZWV5bHA4MHotbWx0OE9zZFBYMHE1QVk2S2RiSjR5UlpOXzMzWGFxTzNrcWg1a3UtMTJSdVpVTTFsNDVadUV3X3VQR3JDQXljbnFMQzN0UHRpc1ZZb2pYZDFzTmVOZEVTWHJZSklhQzJXUXZGQmdfR1Vub1AyeFRWTzdvWmxCRTNyblNMTHFLNTg4LQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 11:17:23 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "kenaikan"
+        "buy"
       ]
     },
     {
-      "title": "Simak Rekomendasi Teknikal Saham TPIA, EXCL dan BBCA untuk Rabu (16/12)",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNamNYN0VBSDRpR1QteDc1QzVMekxES192U3lXbGd3M0RlYl9meEhuYzNyYkFnUTBycWVhNFJEbm1mcHpfbE4tUnhManJ4NmFGMy1obDA2eXNEM1ZnU0Jxb3RYVmZnNXF5ZzFzcVpDbGNoT1hKZnFrQUIzXzNpRFZpMEd6SjNydXBFZEFVaXpJejlKemQtQjNZTmF4SXRBdm9mcm1tOHhn0gGeAUFVX3lxTFBvVHZUbmlPQlVwWTU2RWNPakdQa2Q0STdqajYzRWtTc0I4WGZXSXB1NGx6RXdyUV9uM3NDbHBhRzcwdnRRSXhUM2xKQzBHNkxPRUgxbUpMX045aHlXRk5TOUFVU28xVmlvZ2d0emp4MHhydnJJSVFEWFhyUjNaLThJM1diYU9yOURETmZrdlFCYzB6NjJ5cEYtYUVTa0hR?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 23:10:47 GMT",
+      "title": "IHSG Anjlok 44 Poin ke 5.076, BBCA Menguat dan Jadi Saham Teraktif",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFh4Nm9CMUhtMUxsZ2g5QmNIMUJXbTJwMVhRWTlDVHhiYVlZalF4N3Z0U0FORGdvUmppcmZ5OTRYZnNVQktUSFJBVXRPYl9Db0RoOG9lUkpTSFZYeU9IQVhLSHR2V3NQZVNON2VqZVFCUlFoSHhmbXYxTTlwbElBRE5DaFNzUC1SRDk3TE1uUWQ2aTNRM1lEQmxQeVA?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 09:38:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Investor Asing Net Sell Rp100 M, Ini Daftar Saham yang Djual",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0x0UGxpTk1NTE10aVc5Q3NTVlBmMUROTlpWVElhNGpvY0UxdnFoSy0wQ3ZKS0s0T2VZd1libF9GOXJMYW9yeDROeDE1b2FGd0dIWE9YTUF5UHdPY0JSRnJWZUZjc0gxQXRFVHJSMEFkamlWY2tDbkhtWkFPYTdid2g2Uk9BREM0LTl4NjNHU1N4S003VUV4QkxZbDZ2NUZOYUdGSTEyeE52RWMyNXNlOQ?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 00:15:17 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
       "keywords": [
-        "sell"
+        "menguat",
+        "anjlok"
       ]
     },
     {
-      "title": "Saham BBCA Turun 1,69% ke Rp5.800, Jadi Net Sell Asing Terbesar pada 14 Desember 2026",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3hlRU9oRWlTemtSdE9JdlJLWHF3MlRoZndwMngwcmlmeXNvcVk5SFdhWHVGZlVSdDZ1Q1FvWEtmZS1xQm9uLWx0cF8yNnRvUGFicUZneVdhNzlKYndlLVpGYnFLWjlxd1hIVVFxM1kyN2o3Q0UtOUZacXZNUTl5TTN1OUFkZndTS3c?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 03:18:31 GMT",
-      "sentiment_score": -1.0,
-      "sentiment_label": "NEGATIF",
+      "title": "Bank Central Asia (BBCA) Tebar Dividen Interim Rp4,31 Triliun",
+      "source": "BCA Sekuritas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHN2WWdjc1pfX0lUZkN3VWlfOWg4RnVrVWdHb2FmLXkyR0xSaFcwRmd2TEplbHRpa3d0ek9LWmY2WEk0aFIwVTFPZGpPVE1IeVlhWWxSMkNoZmJ6Q1E4c1NVb2lvMnhHcjR6c1NrT0g3YW1DOXVFenJpd0ctbW9PX2ZYMnZCRWFUTDJTakI0VEtFaUpXUGNaTlkxZVl5N1dBY3liMDFNR2NnUDJuNXhrR0RsQQ?oc=5",
+      "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
       "keywords": [
-        "turun",
-        "sell"
+        "dividen"
       ]
     }
   ]

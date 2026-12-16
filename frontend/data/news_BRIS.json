@@ -11,6 +11,24 @@
   },
   "articles": [
     {
+      "title": "BRIS Didepak dari Indeks Saham Syariah",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTNvRG9LMTlzVkg3NXBiOGJXbFN5WHRYaC1QMXd0YUNHMG1WOFRaV3ByZHNleVhRUDZSb1pXNHNteEl4RFh2MzhrV1c4VU5XZ0hLUkpFaU0wNzFhOVVQOG4xUmVoMEZUakxCMVpMYV80VXlWZWQ2UzRGYUg3clMzNDVLZFRhd3o1OG5CVGZiamhld3JNVlRxWUJB?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BI Rate Naik ke 6,25%, Saham Bank Berguguran",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQThaQl9PeHZ4NEZfb0RfcmpvR3g0WjBXZ1RmdFFJZjBybUpqMDZQUFJSR0N3MURUWjA2azE1U1VFbDZfWUp1M3gxVW9FOTNxRnNaQjJDbFBKWlhpc1I0OVotdUpnM3J3eWhzNy1fZjRGQzRENHVtR3RPTXk1MV9FbEo1TzNCTUdGa2JSXzdUcU1pR08xanU5SmtwTWsxM0pzeC0wcU9B0gGrAUFVX3lxTE9wLXFxQzltMGxiRXdLMDlLZ2dFcEJGQ3dVRWtmdlcwUVZiaURBS1pleV9sWllhVkl1TDVOZHA4MVh0T1lFRFFPNFRhV2NVZXNVNGtrZXd1OFFlbEhiV0pTVkNOaVM5UlRpdk5kRHZpaWttaVlkZWJYaFE4Ui0zYWpiMGhtc2s5V3Z5cjJLUnpldVBNWm9EVEZVdWpKMWhyMzBZODdOZHZLRHdJQQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 07:45:25 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
       "title": "Laba BSI Tumbuh 10,1% per Oktober 2026, Saham BRIS Dinilai Masih Undervalued",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ob2ExVTdYbWdXZE1CLXRVUFR0WG1YR1BBMVIwalM4cUVHN3RfNWhxR0l1a1VVakZyR3hCeU4zMTFUTGFIWjh3R2FFYWp4RW9sc0lIMU14R0dJVmhad2xyNzdPTXRGQQ?oc=5",
@@ -21,24 +39,6 @@
         "laba",
         "tumbuh"
       ]
-    },
-    {
-      "title": "BRIS Didepak dari Indeks Saham Syariah",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTNvRG9LMTlzVkg3NXBiOGJXbFN5WHRYaC1QMXd0YUNHMG1WOFRaV3ByZHNleVhRUDZSb1pXNHNteEl4RFh2MzhrV1c4VU5XZ0hLUkpFaU0wNzFhOVVQOG4xUmVoMEZUakxCMVpMYV80VXlWZWQ2UzRGYUg3clMzNDVLZFRhd3o1OG5CVGZiamhld3JNVlRxWUJB?oc=5",
-      "pub_date": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Memahami Penghapusan BRIS dari Indeks Saham Syariah",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThELWJYTkJBbUlsbGJsSVhHdkFpTVhGQTBXZ3JMNVpuY215X2pPOHhMeGloUnhYZTVqM0o5cDhjZUcyVjJ4TUNVVVpGM0VNd3VGbC1EWGdUQ2V0anRtU2VyOUxVTWZZOUIzaHpVZEMxRk9zd2lTVmEtbk0tcEJuTFQ0MUluXzdJS09iSnoxcmNhUEpndVZLMFE2YjdOMURPV3BNWUpKNGtuckJJWDZtU0Jn?oc=5",
-      "pub_date": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     },
     {
       "title": "Laba BSI Tumbuh 10,1% per Oktober 2026, Saham BRIS Dinilai Masih Undervalued",
@@ -62,10 +62,10 @@
       "keywords": []
     },
     {
-      "title": "BEI Jelaskan Alasan BSI Tak Lagi Masuk Indeks Saham Syariah - kumparan.com",
-      "source": "Kumparan.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1ZPZjZNX21pSTR1eG56LWNudGsxS3VNZklDZmx0OUhkV1JZcWc3c0tvUk4zSkpvd083aVdQYXpueUd3TmVqMVRQTDRqY3E1eUdLeDVJS05iOE1pRDBvX1k5WVpDTTN5bGVnVEViX2ZULUNJREF5MW5DYThEVmN6YkcxVEpfQzNkb25hMjJYUllNMkFuejlpcjZDd3NrODFWSEdUdzhDLTFEM0HSAbMBQVVfeXFMTlhhTHZxUXdJUFJlOW9GSHprbUJxNzRGR29GSDJSLXI1WUo3Z1FoSXBYVWN5STFUdjFSaS0xQ1oxcjl5OW1WLUF6MzFyY2V3TUtQNjBJTTFBbWlTLXJocEdkcGEyZFdaYngteUVId2RsV1BDR2NiUWtsSVlxek9yeFVrSG1ZLTdoNks1YzV2WnBxcmp0LTRzYVlaOHQ0OUNtZXZZNGFfRmxtTTFiQ3o5VWJkOTA?oc=5",
-      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "title": "BEI Keluarkan BRIS dari Lima Indeks Saham Syariah",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkwwZkJKMXo2TTc3NkNwZU14d0locjV4NmJTd29YTUdway0zVUlfTUtuWmZYNG9EQzdOWFN1WmxHdUc5bjdhamNhY0dDemdyYmgteXdTSkpBLUNBWlZVeGo2Y2o2UzJ5c0c2VTY0Y3Z4ZTViMlE1a0twS3dpSTZFR2IwSQ?oc=5",
+      "pub_date": "Sat, 28 Nov 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

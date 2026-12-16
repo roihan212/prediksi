@@ -1,26 +1,15 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.33,
+  "sentiment_score": 0.3,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
-    "negatif": 0,
-    "netral": 2,
+    "positif": 5,
+    "negatif": 1,
+    "netral": 0,
     "total_news": 6
   },
   "articles": [
-    {
-      "title": "Komisaris Bank Mandiri Borong 15.000 Saham BMRI, Segini Nilai Transaksinya",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekdRbU4zMU15OVhfQ3NPTU1Ja1NyYnVaa19zRDZoUzlTUGREOEF2RkZjY3N4NHBTWEsyR0xBYkN5cTdBc2FTcmdPbjhHSkRyUllySHNBd2w0LVhOWmVsMXIzREdQTXlMVHhXWGZmbDRhaXRQQ0JySk9oNjl4Nzl6TFJ0MjBTbkQzSlJNMC01YmNOWWxvbDF2SnZqY1dVTEt5MWJuSzFDZDAxUzDSAaQBQVVfeXFMTkp6RXZYbzB6SWFqMExWZklBQVNEcUFSaWtfN3lmbXRXblZ1QlFxeE9QdDRsT0ZMWE9GRmlCYWNnLWtpSDRNWXlOYWxFX2E3dTVTTlBhXzROQ1p4SllOYWY1MTdDZFRSbnRCa2xMbGdqNzhmLWpIazJiODIxMU1yYmtoR2x6Z3k0MndYcy1vNXV6OHlablZiTHpCczBJRFVMUDBET2k?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 07:55:46 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
     {
       "title": "Wamen ESDM Yuliot Borong Saham Bank Mandiri (BMRI) di Harga Rp3.830",
       "source": "CNBC Indonesia",
@@ -33,10 +22,32 @@
       ]
     },
     {
+      "title": "Saham Hari Ini: BMRI, BRPT, BUKA & HEAL, IHSG Rawan Melemah",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNlY5dVZKMGd4QWk4Ny1meUlrZ085QzV5UF8wWXBOVG5nb0h6Y1JLV3RtUkRla3dsZWFCTFhkRUxzRGo4aEZBaFBiTU9CUTB1T3d1aUIxa1hkbXdfeHBhMlRyUWtBZXJsb2F3S0RJVFNFUXU1NDJrM0FKZFR3dV9UWFFLY1ZCNWZDa2RuQWFBbHF3TFo3eGI4OE1Nb3hQUkhSVk1z?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 02:42:46 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "melemah"
+      ]
+    },
+    {
       "title": "Harga Rp3.830, Wamen ESDM borong 15.000 saham BMRI",
       "source": "IDNFinancials",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3BWZndiRjEyRVNQbHpyay1iUnc5anA2dVkyQ0VXbmEtc05kYnRMWVFoUnhCcEZsQkJOcTh5S2c4aVhFaE9Ja1EzbXg3cE0zMjJwcmowUFROUGV5ZnpQSWNHaGJvQlBUODNCNEhDU2NTaFNiV2tndzh2UEI4ak9aSFNmTnNlaVJZQUVBRFZxT0VpcmZhNmxVNQ?oc=5",
       "pub_date": "Tue, 15 Dec 2026 08:30:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Komisaris Bank Mandiri Borong 15.000 Saham BMRI, Segini Nilai Transaksinya",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekdRbU4zMU15OVhfQ3NPTU1Ja1NyYnVaa19zRDZoUzlTUGREOEF2RkZjY3N4NHBTWEsyR0xBYkN5cTdBc2FTcmdPbjhHSkRyUllySHNBd2w0LVhOWmVsMXIzREdQTXlMVHhXWGZmbDRhaXRQQ0JySk9oNjl4Nzl6TFJ0MjBTbkQzSlJNMC01YmNOWWxvbDF2SnZqY1dVTEt5MWJuSzFDZDAxUzDSAaQBQVVfeXFMTkp6RXZYbzB6SWFqMExWZklBQVNEcUFSaWtfN3lmbXRXblZ1QlFxeE9QdDRsT0ZMWE9GRmlCYWNnLWtpSDRNWXlOYWxFX2E3dTVTTlBhXzROQ1p4SllOYWY1MTdDZFRSbnRCa2xMbGdqNzhmLWpIazJiODIxMU1yYmtoR2x6Z3k0MndYcy1vNXV6OHlablZiTHpCczBJRFVMUDBET2k?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 07:55:46 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -55,25 +66,17 @@
       ]
     },
     {
-      "title": "Saham BMRI Jadi Incaran Jual Asing Terbesar, Ditutup Turun ke Rp3.900 Saat IHSG Menguat",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PdV9MalFPcUxjWjZXSlZ4S2R6WUpVWmo4Y3l6YXNuVkpzZWhqRE5DQzNvd3FCN0I5SnFtdXBpaGVXRWVfd1Z0MW5iNWRYLV9YbnFxMkdpRW80d083b3NfMmw0S0xzVjdGMktkaDlDLWdWMjBhb3ctclA0aXg?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 07:02:20 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
+      "title": "Kinerja Solid tapi Harga Tertekan, Menakar Peluang Cuan dari Dividen dan Rebound BMRI",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TVUk0VnpBamR1eDNvSEFNUHVHRUFJZjZUZTNPWEZrdjNQRDVmbFpGd2l0eENCMWJ6WkwxaHZjNHB2aFJlc0ttbWxOdm93WG1WdE9XaGMtbjJMRDBRaGRHLVVmQ0taUQ?oc=5",
+      "pub_date": "Mon, 14 Dec 2026 01:00:43 GMT",
+      "sentiment_score": 0.33,
+      "sentiment_label": "POSITIF",
       "keywords": [
-        "menguat",
-        "turun"
+        "dividen",
+        "rebound",
+        "tertekan"
       ]
-    },
-    {
-      "title": "Yuliot Tambah 15.000 Saham Bank Mandiri di Harga Rp3.830",
-      "source": "Limapagi",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NRG5lMmF0Y00zMXZWSHdqN2ZCQmM0SEo5RXR3NUdyQnN1RlZVbG5hSWVNQ0pqTGRMcXk1dDlDSktHWFg1V25pVHdBdV8tU0tobU9tTUZ5dzI3QllITlJMOERzZnFPajQ?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 04:43:55 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     }
   ]
 }

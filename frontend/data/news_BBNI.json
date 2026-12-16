@@ -1,23 +1,54 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "BEARISH / NEGATIF",
-  "sentiment_score": -0.25,
-  "status_color": "red",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": -0.08,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 1,
-    "negatif": 3,
+    "positif": 2,
+    "negatif": 2,
     "netral": 2,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Investor Asing Kompak Koleksi BBCA dan BMRI, BBNI Jadi Sasaran Jual",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGYzbVFpcE1udS1Td0xQSEhHSm4wTUNMSzdkXzdzQkI3MUozWmg5OTRyZzBJUXNIeHl0VWVpSTFxVm95blRhck1wbnBtNHNqNzVBWlFKTDhXZExaM2dJWW9IR0ZzZlY3VkI1SnZ5ZVI2T0QtYTJ1RHBqeV9FeFAwbGpaQ2VmXy1ScUx6LVljZlllTHViYU1JVG5DZU9SYzV1SFowTtIBnAFBVV95cUxPRjcxa3ZIVEtJVndHR2NxUGJjS09MODNiRjdseEE2YUMzYkk4ZFBPNWdleWUzY0o3QlhlYnpuNlZkNFo2VFZJdEZkSk9FU0JSSUlzaXRXWnp6TXZDdjlQakk1TV9vZzRQRi1rWXRPVVpZYWNWQ3hjNXJJdkJRSEVHRnpHd2xDb0Zud1pQTDlGTlNUTk1weUpxNmV0R00?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 10:53:54 GMT",
+      "title": "BI Rate Naik ke 6,25%, Saham Bank Berguguran",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQThaQl9PeHZ4NEZfb0RfcmpvR3g0WjBXZ1RmdFFJZjBybUpqMDZQUFJSR0N3MURUWjA2azE1U1VFbDZfWUp1M3gxVW9FOTNxRnNaQjJDbFBKWlhpc1I0OVotdUpnM3J3eWhzNy1fZjRGQzRENHVtR3RPTXk1MV9FbEo1TzNCTUdGa2JSXzdUcU1pR08xanU5SmtwTWsxM0pzeC0wcU9B0gGrAUFVX3lxTE9wLXFxQzltMGxiRXdLMDlLZ2dFcEJGQ3dVRWtmdlcwUVZiaURBS1pleV9sWllhVkl1TDVOZHA4MVh0T1lFRFFPNFRhV2NVZXNVNGtrZXd1OFFlbEhiV0pTVkNOaVM5UlRpdk5kRHZpaWttaVlkZWJYaFE4Ui0zYWpiMGhtc2s5V3Z5cjJLUnpldVBNWm9EVEZVdWpKMWhyMzBZODdOZHZLRHdJQQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 07:45:25 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "Asing Kompak Lego Empat Saham Bank Besar pada Sesi I Rabu (16/12), BBRI Terbesar",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHAxdWg5cUs1RVFhLVVlc1BQbDN2Y2RWb3ppc3cwTmxLNks5WTlzR1lqMzBjZE5jaXpCQ05IRkV0bTdDajZqWmprM1FFZlZQZFhvaWg1emZqYllmbFA5SW5XdUZjUU4xTWM0SklzYXhacU9MWWVzbXZVdF9ienJqQnpqVW9EdURNbklMUmNnaHVNZGdRa2NudURla1VYbjdOZ0hnQjcwVXNFOXhJS0k0UEpB0gGqAUFVX3lxTE52MS0zWjQ4T01hR0N3TWdRdE9XZS15SVFZSmpWb0o3TU80X1JRcF9McDlZLVNyN2VZZXRIZ0ZFX0dNUmZ0ZzJybTJmaHFaRkJKbnNIcWFrdUg3dFRnbnVzY2VoMlhqNWREQmwzX2dmVFZVT1lpR3k2MnA1bkRURW1jQXlEbU9icHRqSXg4R2VvNjNJeVFGODJBZ0VKbFdoakhaMGRuQzZRU0VR?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 05:58:45 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Lego BBRI dan BBNI pada Sesi II Rabu (16/12), BBCA Catat Net Buy",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4dTgxbVFJR1V6WUZLUVM5WkdrNTFxQ3hlNVpQdEtsT0ZGamdpQ0t5VUtKZWxFVE1XZi1odHpENk1mb2ZzbTZpZFJsWDcxZFpuNmpYdEUxSTlTMFdPalpzQTRFUjJBQQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 11:17:23 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buy"
+      ]
+    },
+    {
+      "title": "IHSG & Saham Bank Besar Tertekan usai BI Rate Naik Jadi 6,25%",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHh2YXI0VVJ4d0h1akRuUkhBeHZJUU5tR0xaYTZSZ2FlRkNEM1VycXExamhGVnJrNFh3dWlWOW5qeWR3MDEzOXZZQU9XQmVhNzNSRUtMMmVEaVFnTTl2U2RVdXN4T0JFdC1nZXd4S2E3RW5xcTNGbE1ZcDJCZ3VXaXgyWmMwNDFMUkpyUkZxUkpJaTJQNW50djVVS3Ayd2k1SHczOUotamlINW9wdzFr?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 08:32:42 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "tertekan"
+      ]
     },
     {
       "title": "Asing Lepas Saham Rp 3,37 Triliun, BBNI Catat Net Sell Terbesar",
@@ -30,37 +61,6 @@
         "lepas saham",
         "sell"
       ]
-    },
-    {
-      "title": "Investor Asing Net Sell Rp100 M, Ini Daftar Saham yang Djual",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0x0UGxpTk1NTE10aVc5Q3NTVlBmMUROTlpWVElhNGpvY0UxdnFoSy0wQ3ZKS0s0T2VZd1libF9GOXJMYW9yeDROeDE1b2FGd0dIWE9YTUF5UHdPY0JSRnJWZUZjc0gxQXRFVHJSMEFkamlWY2tDbkhtWkFPYTdid2g2Uk9BREM0LTl4NjNHU1N4S003VUV4QkxZbDZ2NUZOYUdGSTEyeE52RWMyNXNlOQ?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 00:15:17 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "sell"
-      ]
-    },
-    {
-      "title": "IHSG Nyaris Turun 1%, Asing lepas 10 Saham Ini",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaS1VOXlBbHVoUnhCMFFsczZuT0UxNXFIRFNMODdkaUh4bXRmam1vMF9fNVAtOEdHQ2ZlODZPVUtvcTNMczdhSHljRmw5ZlNIZkFnT0FQUkhtU0xIcUF2Yy12RzZqNjlDaVRfdlJCY0RQSlg1ZFRxeFhaYzNvLTVGZFBwSXhPTzc1ZVhpc1NjVFB4ZVBwNHZpVGk2dlV3LXlzZG9CXzJDZUxCQdIBrwFBVV95cUxNRmtjVlkwcTViWl95SHVWTmVkZWJ5Q2RxaG0ybTdoQ09JRzZOTDlyTHZ3MUNoaEM4d2RmcHJxQVl5b09ETTBHc1N2Szc4Zzg5UThMT2oyMW9PYnY1UnVPRV9CbkRLNWRxczViVm9EdUVHbjZaZTVyRVVrSXV6NVlhbzk2d0QtVHJMUEVCN1BvZk9NWFJNcjZCT25rdGEtNHN2bXRKSFV4cW1YSkxZUE8w?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 00:30:02 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "turun"
-      ]
-    },
-    {
-      "title": "Daftar 10 Top Laggards IHSG Hari Ini, Saham Bank Jumbo Jadi Pemberat - Bisnis.com",
-      "source": "Bisnis.com - Market",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTJNWElJcGxFVFVUdlpkbGJ5bC1mRmtTRDNCanpnS2xBeTdERXl0b0J2Wi1NWWxKeHNXRjBqQ01jTkNNNVpBejA5Z3N1U2dPVVBNTU5kdnJUNEs2NmcwWngyX05Cb285a282cHNxemMzRm1aMGhyRG5ZdGxTcVVzNjVqVmJQSldCeVhFdXlaTUZ3Q3dONzQtdnppdTNxUjRab3J1NHU4eV96QjExbWp4bktOemVtcVUy?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 12:49:29 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     },
     {
       "title": "Dividen Bank Negara Indonesia (BBNI)",

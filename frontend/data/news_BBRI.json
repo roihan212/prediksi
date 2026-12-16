@@ -1,12 +1,12 @@
 {
   "ticker": "BBRI",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": -0.08,
-  "status_color": "yellow",
+  "overall_sentiment": "BEARISH / NEGATIF",
+  "sentiment_score": -0.33,
+  "status_color": "red",
   "distribution": {
-    "positif": 2,
-    "negatif": 2,
-    "netral": 2,
+    "positif": 0,
+    "negatif": 3,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
@@ -18,17 +18,6 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
-    },
-    {
-      "title": "Asing Borong BBCA, BMRI, dan BRIS pada Sesi I (15/12), Lego BBNI dan BBRI",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXd3RDBQSmEyZXNjS0FNcjlwQ0I5ZUlfMFpXSm1zYkxqckdndzR6Yk05cEZtNVVGeVBXd1dfX05UMjVuaVR1T3RpVnBYNVpkLWdUYXhLMWVpbnl5TjVGNl9sNS03Xzh6Z21pVTQxWDdRMUd4RHNWWERyRF9Ibl9jRlJSTDA0c0N4QjFRNElKR3ZjdXFiRGRlQXpsRDJzUTQ1WG9pd9IBngFBVV95cUxPZjU3UzV5Y1NQM21GMGZqN21CSHVVU2VMZmF4MUpxUHQ4SUhqYUZjN2dGTml1R19mbUduZWU2N0hRSVhLUzR2bGg3UmZVTmFpZlJ3REplSWhpLWZ4eWV1YXJOTEprejFvZE5tb3hGRkZMSk1uUjgzQkdRSU9pT0RlQTM4YVk2dWxwcW1HUVFaTGJMdHM1WEc1VFdEZEdidw?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 06:36:23 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
     },
     {
       "title": "Saham BBRI Turun 3,65% ke Rp2.900, Asing Net Sell Rp276,3 Miliar pada 11 Desember 2026",
@@ -43,34 +32,43 @@
       ]
     },
     {
-      "title": "Dana Asing Kabur Rp44,8 Miliar di Sesi I, Asing Lepas 10 Saham Ini",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdk0tMWltbFhDMWpQZHBsN2paVUF5OEw1NkoxMFZmcmFXeXg2c2J5SjlUbFNjS3FzNXRRX2RKLTJPN2lCdVpHemtqODBSOUNqUHJNSlNSMktIOEwyYTByVHA1Sk1HYXBsaTVqWjdjTFVzMTNld3lQWVRXWmdKZ1JMdUpyNHFpSGU4S1dTc2FJQlh1NEwzYW4xazVGRWJVRjJTaGI1OFpyRm42UnpuQzV1ZDk5WUZ2UXB0OVFxSC03UVhfazJD0gHKAUFVX3lxTE9odEdpQ0NMN1Q3d3NITUZQUy1UbUI1S2RyX0Zpd1lhOU11UnBXR3hGZXZvWXFBVkJpVzRQbXJLRGp6ZUpWOFRfN0tvdVhISHZrVXlCUVlTNDlnakIydTNEZzFiR0I5aHNBd21mUmNnZG03dS15Z0ZTX3pzcnlFTW8zcm8zMEgtWnlmVzVkYTZYd2VYUTQ2aFRWOTlvVGlfZ1ZaWUdoVTR2Y0IxRVVkb1UtR3V5M2JidTY5aTRvMENJZFo5UklXMUx5cHc?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 05:57:28 GMT",
+      "title": "\u200bIDX30 Ungguli IHSG dan LQ45, Analis Rekomendasikan 4 Saham Blue Chip Ini",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNckltWUNYbC1KLW53Yzc1alg0clE3Z3JFVF9Fck9LT2VmQmxIVTNUS1NIY0tib3FPOFNvMHZrSmxZcU14V253cm50OFAyLWplMFowaVRFQldPWG5DWFhCTEdUVmhPSnZlR1lHRTNKY0hoeE9NaVVwX3dXdnRjMTRzN3RxMzQyWTdGTWJTeVlmeEs5cGlDdi1oX0RaWnVxMkItaHR0SVV5UDVpVzTSAaMBQVVfeXFMT2pNc2VUN1UyNGVULUtaS29WaVlyb3dnSG9ZSEtoN24wSWphR2w4YzFHeXJMTTdydlE5YUFnWDVrNVIzc1dXN1VTaHhsSjJac3Vfd0hYNU05V3VpX2pPSWU1dnBvR1BtRXV1ZkRaNmRsVUIzaDRJVjZJVkRDN1FyYV96ZmtETVYxaWFvT0hsTWlXUjlJZ1pFZXhIalN5WlkzbE0yWQ?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 23:07:03 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Penyebab IHSG Turun 2%, Pepet Level 5.000",
+      "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12XzhDMHJreUJSbmxObFJ4ZWRvdXFYeEQySzVRSGtyVFY3UWFWQkZrR1pOS3B3RHh5OWdVeXRrMy1iTkg2UVQ1ejVTckhlM05KcFlxQ19Ib1lTQWp1MDBrYWFaMDFyQQ?oc=5",
+      "pub_date": "Fri, 11 Dec 2026 10:54:41 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Investor Asing Net Sell Rp100 M, Ini Daftar Saham yang Djual",
       "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3FwajFIbEVfb0ZoWlBCUmFpVjV0OUFXc21NUllyZURBaVA4VkRUeWJSN1JxbkZxdkk0Z3NQUENpVmVTMDljVHR0Qko5WXh0a2UtelZPU0RkQjVjNDZJS0xZbkpCOXRzMm53ajZzbWZJbHJxeThFU296a3ZNSGIydEZvaXJzeFdVeVBzZ0FHZDg0UHdtM3c?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 04:00:22 GMT",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0x0UGxpTk1NTE10aVc5Q3NTVlBmMUROTlpWVElhNGpvY0UxdnFoSy0wQ3ZKS0s0T2VZd1libF9GOXJMYW9yeDROeDE1b2FGd0dIWE9YTUF5UHdPY0JSRnJWZUZjc0gxQXRFVHJSMEFkamlWY2tDbkhtWkFPYTdid2g2Uk9BREM0LTl4NjNHU1N4S003VUV4QkxZbDZ2NUZOYUdGSTEyeE52RWMyNXNlOQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 00:15:17 GMT",
       "sentiment_score": -0.5,
       "sentiment_label": "NEGATIF",
       "keywords": [
-        "turun"
+        "sell"
       ]
     },
     {
-      "title": "Asing Lego Saham Bank Himbara pada Sesi I Jumat (11/12), BBCA dan BRIS Catat Net Buy",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MUFBMbm5pWUpJd0txaTRNRnduNVd1cHZsUndkMXZlajVDQ0hod1pnZUZ1R0xFWE80cU9IMTJOYVpfSGVWa3RjODNMQmd5ZldxOVdYQnBZMmtnNzdaZEpmbTlPQXR5UQ?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 06:47:54 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "title": "IHSG Merosot ke 5.120,50, DEWA Top Loser, Dua Big Banks Menghijau",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV09LNkZkUE43WE51ZHA4bWFfSHluR2piaENsVjFydmxSSTZzX3AtdlV6QWYwVFJhYjhsNFpKNHJacGVDRUZKVG1MT1hwVi0tVWhZV0JGbDA3ck1wdTNuc1dWVjJhOFVoQzJQWXkzYzdDZTFURFgyb09ocmxGUXhKNHNiQlJNRXRRdDVKTmxLNm9jOUtPUEY5Yw?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 09:32:00 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "buy"
+        "merosot"
       ]
     }
   ]

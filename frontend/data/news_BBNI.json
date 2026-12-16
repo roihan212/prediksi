@@ -1,13 +1,77 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
-  "status_color": "yellow",
+  "overall_sentiment": "BEARISH / NEGATIF",
+  "sentiment_score": -0.25,
+  "status_color": "red",
   "distribution": {
-    "positif": 0,
-    "negatif": 0,
-    "netral": 0,
-    "total_news": 0
+    "positif": 1,
+    "negatif": 3,
+    "netral": 2,
+    "total_news": 6
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "Investor Asing Kompak Koleksi BBCA dan BMRI, BBNI Jadi Sasaran Jual",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGYzbVFpcE1udS1Td0xQSEhHSm4wTUNMSzdkXzdzQkI3MUozWmg5OTRyZzBJUXNIeHl0VWVpSTFxVm95blRhck1wbnBtNHNqNzVBWlFKTDhXZExaM2dJWW9IR0ZzZlY3VkI1SnZ5ZVI2T0QtYTJ1RHBqeV9FeFAwbGpaQ2VmXy1ScUx6LVljZlllTHViYU1JVG5DZU9SYzV1SFowTtIBnAFBVV95cUxPRjcxa3ZIVEtJVndHR2NxUGJjS09MODNiRjdseEE2YUMzYkk4ZFBPNWdleWUzY0o3QlhlYnpuNlZkNFo2VFZJdEZkSk9FU0JSSUlzaXRXWnp6TXZDdjlQakk1TV9vZzRQRi1rWXRPVVpZYWNWQ3hjNXJJdkJRSEVHRnpHd2xDb0Zud1pQTDlGTlNUTk1weUpxNmV0R00?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 10:53:54 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Lepas Saham Rp 3,37 Triliun, BBNI Catat Net Sell Terbesar",
+      "source": "Kompas.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0toSXhHdEp3a3hLa0lFWGpzX0kzV1NvMnRIOXR4T295VnZlMWozMUVnTk5OMjFzNXo2M0RrUEdmeE94Q0F2WER2NGZaa190NC1vN0xESG55YXBQSExXMXpHVG5aUEhwZV9EYVVCWTZWdmlYb1hCTTdlc2Y3UHhSVFlkR3JYTXZ4OENxbjB5c09aejA1SjAxSE41THVOQTJiSjFGX1dXWi1tbXowSUcwMUJIOA?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 22:41:00 GMT",
+      "sentiment_score": -1.0,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "lepas saham",
+        "sell"
+      ]
+    },
+    {
+      "title": "Investor Asing Net Sell Rp100 M, Ini Daftar Saham yang Djual",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0x0UGxpTk1NTE10aVc5Q3NTVlBmMUROTlpWVElhNGpvY0UxdnFoSy0wQ3ZKS0s0T2VZd1libF9GOXJMYW9yeDROeDE1b2FGd0dIWE9YTUF5UHdPY0JSRnJWZUZjc0gxQXRFVHJSMEFkamlWY2tDbkhtWkFPYTdid2g2Uk9BREM0LTl4NjNHU1N4S003VUV4QkxZbDZ2NUZOYUdGSTEyeE52RWMyNXNlOQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 00:15:17 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "sell"
+      ]
+    },
+    {
+      "title": "IHSG Nyaris Turun 1%, Asing lepas 10 Saham Ini",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaS1VOXlBbHVoUnhCMFFsczZuT0UxNXFIRFNMODdkaUh4bXRmam1vMF9fNVAtOEdHQ2ZlODZPVUtvcTNMczdhSHljRmw5ZlNIZkFnT0FQUkhtU0xIcUF2Yy12RzZqNjlDaVRfdlJCY0RQSlg1ZFRxeFhaYzNvLTVGZFBwSXhPTzc1ZVhpc1NjVFB4ZVBwNHZpVGk2dlV3LXlzZG9CXzJDZUxCQdIBrwFBVV95cUxNRmtjVlkwcTViWl95SHVWTmVkZWJ5Q2RxaG0ybTdoQ09JRzZOTDlyTHZ3MUNoaEM4d2RmcHJxQVl5b09ETTBHc1N2Szc4Zzg5UThMT2oyMW9PYnY1UnVPRV9CbkRLNWRxczViVm9EdUVHbjZaZTVyRVVrSXV6NVlhbzk2d0QtVHJMUEVCN1BvZk9NWFJNcjZCT25rdGEtNHN2bXRKSFV4cW1YSkxZUE8w?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 00:30:02 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "turun"
+      ]
+    },
+    {
+      "title": "Daftar 10 Top Laggards IHSG Hari Ini, Saham Bank Jumbo Jadi Pemberat - Bisnis.com",
+      "source": "Bisnis.com - Market",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTJNWElJcGxFVFVUdlpkbGJ5bC1mRmtTRDNCanpnS2xBeTdERXl0b0J2Wi1NWWxKeHNXRjBqQ01jTkNNNVpBejA5Z3N1U2dPVVBNTU5kdnJUNEs2NmcwWngyX05Cb285a282cHNxemMzRm1aMGhyRG5ZdGxTcVVzNjVqVmJQSldCeVhFdXlaTUZ3Q3dONzQtdnppdTNxUjRab3J1NHU4eV96QjExbWp4bktOemVtcVUy?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 12:49:29 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Dividen Bank Negara Indonesia (BBNI)",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OenNWSks2eVp0aW1QdGlhdFdWZVl1VGp0ZC1vTmV2QXAza1dkdFVLOWRCWU5HTkJoeHB6aHphOUhUWG1pSWVhUjlIY285dTVUNC04RTB6VmZ2amo5S0pLWWNBVDljVWtnckRwNmh4M1g2a1BDcFVn?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 04:09:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    }
+  ]
 }

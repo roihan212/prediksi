@@ -1,24 +1,45 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": -0.08,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 3,
-    "negatif": 1,
+    "positif": 2,
+    "negatif": 2,
     "netral": 2,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Saham BBCA Dibeli Bersih Asing Rp63,43 Miliar Saat IHSG Turun Tiga Hari Beruntun",
+      "title": "Ditinggal Domestik tapi Diborong Asing Rp 2,17 Triliun, Saatnya Akumulasi Saham BBCA?",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYi1nLU5YMHVPTHBkd29hZVZaTHpfT3dsMk44MlJ3d25GQXZPTG5iU25MMVNURWp2U3E3SFNTbGFNejRRNFRZeWlxM2hYb3B0T1NkQVg0eHBHZ3g4clUzY2VQMGZtVXZhdkdIRXZSUllOTVJ6Ui13U2sta3J3Q2hHWVlFZnpEYTJZWGpnR2U4RmFDUUEtVmpmbzA0S2s2VGdkYXdqM2NnZDZLaXV2NnZwVl9PajhWY2c?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 00:11:14 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Saham BBCA Turun 1,69% ke Rp5.800, Jadi Net Sell Asing Terbesar pada 14 Desember 2026",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjZMS1VFTVpzUmZ1eWtOTVBfd0VmZ3Y1eUZidkE2ZEtVSExLTEdlZlRNZ205Y05rMVgzMWxvYjJqZmtqMlBCV3FHQUo2NG5oaHlpNjJwNGtwa1dYUXh6bVo3dGxnMlRXaDNIdUcwdEZTelUwTVlSUElvQkdRbThIak5KaWNZUQ?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 02:49:03 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3hlRU9oRWlTemtSdE9JdlJLWHF3MlRoZndwMngwcmlmeXNvcVk5SFdhWHVGZlVSdDZ1Q1FvWEtmZS1xQm9uLWx0cF8yNnRvUGFicUZneVdhNzlKYndlLVpGYnFLWjlxd1hIVVFxM1kyN2o3Q0UtOUZacXZNUTl5TTN1OUFkZndTS3c?oc=5",
+      "pub_date": "Tue, 15 Dec 2026 03:18:31 GMT",
+      "sentiment_score": -1.0,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "turun",
+        "sell"
+      ]
+    },
+    {
+      "title": "Saham-saham Pemberat IHSG, hingga Ditutup Melemah",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYndneTNzSEJ1NDFnR2xOUFA0bmlJY1ZKd1ZjNUZqczZ6QWhILU1DQUhhU0VNNk1kMTNGbzQ1UExUbWo0N3RjR25ldjB3VkNUZXp1Q0RRdjVFTjFTMl8zX0ZRdmk3YVRSQWpzeEZkdTh0RDdNbC02NW1YWndVdExQS1Y0N2M1UUtvVm9pNTFKaE9Id2pSMk1POFppMmRKNnIyTGc?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 11:15:00 GMT",
       "sentiment_score": -0.5,
       "sentiment_label": "NEGATIF",
       "keywords": [
-        "turun"
+        "melemah"
       ]
     },
     {
@@ -34,37 +55,14 @@
       ]
     },
     {
-      "title": "Bank Central Asia (BBCA) Kantongi Laba Bersih Rp54,74 Triliun hingga November 2026",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBSlpKU3FrRGFTc1A2a3ltTXh2S3VKZDlmTzNXdGV3ei00ZjJDbFAtWTh5aFA3SlRCSXRobGU4a3hnc21lNHRJU1dvTkNBWkNLdGRhNUZtMzR0cWliUHV3ai1LenhUcVl1QlhaOTFFekdpbFE3bHQzQlFRdGlQNzQ?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 10:01:20 GMT",
+      "title": "BCA Perpanjang Pelaksanaan Pembelian Kembali (Buyback) Saham Lanjutan",
+      "source": "BCA.co.id",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaVpRbTVmUlVjdkNWRVRBdnhtRnV2aHZIMXVILUgwZDBsNm9CaUtuUzdYTXdJMTg4WFFMYkMzZ0tMb3lSbzI2OVhsSk1MQ0U1S05VMEs5NHFCOWFlWTBkSDBsV1RGYTNvOFRObE92RzNOUlp5OXhvSUZJcnB2ZnExcUJBa0NqM2xaVlNLdE80UFpYSGd0OFhZcE5DOUxEaXRMRl9FWmdON2g0ZnZfZ3had3BPSE5HNTc4X2FNemtnWkdBeUVudTRXOTFOcExyUUROZk9fSHJNS3BHMm5SbG55R1ptLXNmay13bV9V?oc=5",
+      "pub_date": "Wed, 21 Oct 2026 07:00:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "laba"
-      ]
-    },
-    {
-      "title": "Asing Lego BBRI dan BBNI pada Sesi II Rabu (16/12), BBCA Catat Net Buy",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWNKeWxYbTZOY3hrLV9TY3Vsd29tckdTUVN2ZHNISWRTYUxNUnBxeWtJVUdxeXh3cFBsWUNQS21PX0t5N1pNSW9rNHhQVkRXaVl1ZkI2S1VhSmdZUUdEZlo3dHJlNkQ4dFA5WEZqUkNqUHZrSkZ4V2ZDX0R3MmVxSWZPOGhCd0VqTzFkMkhUYmJCbU1zVkRfOFhzM0phNDdydzVF0gGcAUFVX3lxTE9nWGM4MklqemhyZWV5bHA4MHotbWx0OE9zZFBYMHE1QVk2S2RiSjR5UlpOXzMzWGFxTzNrcWg1a3UtMTJSdVpVTTFsNDVadUV3X3VQR3JDQXljbnFMQzN0UHRpc1ZZb2pYZDFzTmVOZEVTWHJZSklhQzJXUXZGQmdfR1Vub1AyeFRWTzdvWmxCRTNyblNMTHFLNTg4LQ?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 11:17:23 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "buy"
-      ]
-    },
-    {
-      "title": "IHSG Anjlok 44 Poin ke 5.076, BBCA Menguat dan Jadi Saham Teraktif",
-      "source": "Emitennews.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFh4Nm9CMUhtMUxsZ2g5QmNIMUJXbTJwMVhRWTlDVHhiYVlZalF4N3Z0U0FORGdvUmppcmZ5OTRYZnNVQktUSFJBVXRPYl9Db0RoOG9lUkpTSFZYeU9IQVhLSHR2V3NQZVNON2VqZVFCUlFoSHhmbXYxTTlwbElBRE5DaFNzUC1SRDk3TE1uUWQ2aTNRM1lEQmxQeVA?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 09:38:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "menguat",
-        "anjlok"
+        "buyback"
       ]
     },
     {

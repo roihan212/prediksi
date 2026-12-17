@@ -1,15 +1,48 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.3,
+  "sentiment_score": 0.17,
   "status_color": "green",
   "distribution": {
-    "positif": 5,
-    "negatif": 1,
-    "netral": 0,
+    "positif": 2,
+    "negatif": 0,
+    "netral": 4,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Bos Bank Mandiri (BMRI) Serok 302.200 Saham, Rogoh Dana Rp1,18 Miliar",
+      "source": "Bisnis.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVk8zaFViSHN5ZVFuZHJrMFQ0NEt4Ml9VMHFMN3AxaWVOMERKZ29OdFZqT0NveHVFcUpxUFV3TE1ld1lONmVyVloxNFVyaktBZmk0VWk3eDFlaXluUkJBZjloLUE4Z05EbXV4LXdmVHJGZVozdGRiYV9EazdGN1ZGbjVWcDJIbHMwRlo1cUs0MDhZMWxhejJaOHRKWFRFcDhxZ25yRG10Zzd0UTRqYVV5MWUyZ3VMOVVMOVE?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 12:30:45 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Direksi dan Komisaris Borong Saham BMRI, Asing Justru Catat Net Sell",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWcVR5QWY5OUZGbXdKRURpbzdfSGdEVnVYR2tZVUt5X0RzQWZ1M0VFM0c4eXJ0TkJFdXVvOV9kQkZSOEFqcUJ4OVFvcEZnYVNEazVKRW5FenVlWVgyZkdIVXMxeEtWUQ?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 04:53:42 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "borong",
+        "sell"
+      ]
+    },
+    {
+      "title": "Direksi dan Komisaris Borong Saham BMRI, Asing Justru Catat Net Sell",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0U5Y2d5V3hVeGJFa2ZDZzlwTWQ0Tk1ZcDZybi1JcE9KMi1pakhGdWVjTG1ZcDl5cG1FSTNONmFDUFJxbmgtbGZKUDJ1Um1zcUp1V3lSQVlrSlcwVllPZUU4dFZPLTVVWGVjY1pRN19PajZYT1JGdnNrZ0t2ZFN2UHBJY2s5N0NYWXpvaFY1UzRPcWZZcWRKdmVYUWVmaWRjUHctMNIBngFBVV95cUxPWGlOYnJxc0tXUWp2bWNZZnZHMkdad2IyOXpXY3Z1bVgzdlpxeWRsXzRQZUF3bmV3Tm9KMkZzVzlaN1lwck9qblR6WWpaWDNsM0dqOGlIOS1EZVpPbHhVUEV2OUp0WmZUbzljOUFnM2RjRDVkMTluRmRPcEVSSk5JQWtJUmxMbHVhMzhBdmk0UTJOSkx4emFlSFZ2MGxZQQ?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 04:53:42 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "borong",
+        "sell"
+      ]
+    },
     {
       "title": "Wamen ESDM Yuliot Borong Saham Bank Mandiri (BMRI) di Harga Rp3.830",
       "source": "CNBC Indonesia",
@@ -22,37 +55,13 @@
       ]
     },
     {
-      "title": "Saham Hari Ini: BMRI, BRPT, BUKA & HEAL, IHSG Rawan Melemah",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNlY5dVZKMGd4QWk4Ny1meUlrZ085QzV5UF8wWXBOVG5nb0h6Y1JLV3RtUkRla3dsZWFCTFhkRUxzRGo4aEZBaFBiTU9CUTB1T3d1aUIxa1hkbXdfeHBhMlRyUWtBZXJsb2F3S0RJVFNFUXU1NDJrM0FKZFR3dV9UWFFLY1ZCNWZDa2RuQWFBbHF3TFo3eGI4OE1Nb3hQUkhSVk1z?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 02:42:46 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "melemah"
-      ]
-    },
-    {
-      "title": "Harga Rp3.830, Wamen ESDM borong 15.000 saham BMRI",
+      "title": "Asing buang saham bank di sesi I usai BI Rate naik 25 bps",
       "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3BWZndiRjEyRVNQbHpyay1iUnc5anA2dVkyQ0VXbmEtc05kYnRMWVFoUnhCcEZsQkJOcTh5S2c4aVhFaE9Ja1EzbXg3cE0zMjJwcmowUFROUGV5ZnpQSWNHaGJvQlBUODNCNEhDU2NTaFNiV2tndzh2UEI4ak9aSFNmTnNlaVJZQUVBRFZxT0VpcmZhNmxVNQ?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 08:30:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
-    {
-      "title": "Komisaris Bank Mandiri Borong 15.000 Saham BMRI, Segini Nilai Transaksinya",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekdRbU4zMU15OVhfQ3NPTU1Ja1NyYnVaa19zRDZoUzlTUGREOEF2RkZjY3N4NHBTWEsyR0xBYkN5cTdBc2FTcmdPbjhHSkRyUllySHNBd2w0LVhOWmVsMXIzREdQTXlMVHhXWGZmbDRhaXRQQ0JySk9oNjl4Nzl6TFJ0MjBTbkQzSlJNMC01YmNOWWxvbDF2SnZqY1dVTEt5MWJuSzFDZDAxUzDSAaQBQVVfeXFMTkp6RXZYbzB6SWFqMExWZklBQVNEcUFSaWtfN3lmbXRXblZ1QlFxeE9QdDRsT0ZMWE9GRmlCYWNnLWtpSDRNWXlOYWxFX2E3dTVTTlBhXzROQ1p4SllOYWY1MTdDZFRSbnRCa2xMbGdqNzhmLWpIazJiODIxMU1yYmtoR2x6Z3k0MndYcy1vNXV6OHlablZiTHpCczBJRFVMUDBET2k?oc=5",
-      "pub_date": "Tue, 15 Dec 2026 07:55:46 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEJTbGVJM2dkbjZKNmN4Q0trbXRmRFlhbnRVYlBwVDVRM2V1Q0s2UEZNUkZMMVZhZ3pGbDV4VS1CV00tbmJjb0xTYi15bkVLbzhtaUtBM1RnVVpnVHBhTUhqNjF2c20wMlpKTEp6QTdGUDBaWGdBdXFCSGlnRXhoU3NJYm5ZdG8yRWhGVUxDMDJCYW1RXzJKMVVGSDhOM2dKNGhr?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 06:10:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
       "title": "Komisaris Bank Mandiri Yuliot Borong 15 Ribu Saham BMRI di Harga Rp3.830 per Saham",
@@ -63,19 +72,6 @@
       "sentiment_label": "POSITIF",
       "keywords": [
         "borong"
-      ]
-    },
-    {
-      "title": "Kinerja Solid tapi Harga Tertekan, Menakar Peluang Cuan dari Dividen dan Rebound BMRI",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TVUk0VnpBamR1eDNvSEFNUHVHRUFJZjZUZTNPWEZrdjNQRDVmbFpGd2l0eENCMWJ6WkwxaHZjNHB2aFJlc0ttbWxOdm93WG1WdE9XaGMtbjJMRDBRaGRHLVVmQ0taUQ?oc=5",
-      "pub_date": "Mon, 14 Dec 2026 01:00:43 GMT",
-      "sentiment_score": 0.33,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen",
-        "rebound",
-        "tertekan"
       ]
     }
   ]

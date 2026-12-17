@@ -1,61 +1,58 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BEARISH / NEGATIF",
-  "sentiment_score": -0.17,
+  "sentiment_score": -0.25,
   "status_color": "red",
   "distribution": {
-    "positif": 1,
-    "negatif": 2,
+    "positif": 0,
+    "negatif": 3,
     "netral": 3,
     "total_news": 6
   },
   "articles": [
     {
+      "title": "Saham BBRI Dilepas Asing Rp120 Miliar, Jadi Net Sell Terbesar di Bursa pada 16 Desember 2026",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZjBSbHdTQ0tXNndQd1RkeVVfRUJYODMybllPMEk3Vk1zcXRJTVUtWHVWUDNnNWk2eDgzZzJSRm9NT0JJYVotTV9FWkpxbkV5R29pUUcxeHozQkFVRUNSRVAwblpkOFlUSEtpN0V2NjhIVzVwa0Y0ZkpsUEdEMXdWZkZ3?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 03:08:25 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "sell"
+      ]
+    },
+    {
+      "title": "Asing buang saham bank di sesi I usai BI Rate naik 25 bps",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEJTbGVJM2dkbjZKNmN4Q0trbXRmRFlhbnRVYlBwVDVRM2V1Q0s2UEZNUkZMMVZhZ3pGbDV4VS1CV00tbmJjb0xTYi15bkVLbzhtaUtBM1RnVVpnVHBhTUhqNjF2c20wMlpKTEp6QTdGUDBaWGdBdXFCSGlnRXhoU3NJYm5ZdG8yRWhGVUxDMDJCYW1RXzJKMVVGSDhOM2dKNGhr?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 06:10:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Uji Performa BBRI dan BBCA",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11TFJfUGlWekNsbUhWbkJ5d1pOczk3VGhnZUJyWDBpcmc4YkZOZUNpelZFc3ByTVJ1LTlETlhwUTBUVnpLc1dQWDN4Y3g1TGJsQTRCcEl0TmlkMUhlNHJDZU1xeDVvZkVQVzFMaw?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 07:01:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
       "title": "Asing Kompak Lego Empat Saham Bank Besar pada Sesi I Rabu (16/12), BBRI Terbesar",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHAxdWg5cUs1RVFhLVVlc1BQbDN2Y2RWb3ppc3cwTmxLNks5WTlzR1lqMzBjZE5jaXpCQ05IRkV0bTdDajZqWmprM1FFZlZQZFhvaWg1emZqYllmbFA5SW5XdUZjUU4xTWM0SklzYXhacU9MWWVzbXZVdF9ienJqQnpqVW9EdURNbklMUmNnaHVNZGdRa2NudURla1VYbjdOZ0hnQjcwVXNFOXhJS0k0UEpB0gGqAUFVX3lxTE52MS0zWjQ4T01hR0N3TWdRdE9XZS15SVFZSmpWb0o3TU80X1JRcF9McDlZLVNyN2VZZXRIZ0ZFX0dNUmZ0ZzJybTJmaHFaRkJKbnNIcWFrdUg3dFRnbnVzY2VoMlhqNWREQmwzX2dmVFZVT1lpR3k2MnA1bkRURW1jQXlEbU9icHRqSXg4R2VvNjNJeVFGODJBZ0VKbFdoakhaMGRuQzZRU0VR?oc=5",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WMzFXQW12WDEzc0JfQlZFbXVNdXVRVU4zSWt3b0pDb19xdnVSaDVjQTJwYUhBSDlWRThheHJEU2pYRXJqWVoxWVF1elF1anUyMUZRRXNkVk01N3ZIWTNWS19WM1A4QQ?oc=5",
       "pub_date": "Wed, 16 Dec 2026 05:58:45 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "BI Rate Naik ke 6,25%, Saham Bank Berguguran",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQThaQl9PeHZ4NEZfb0RfcmpvR3g0WjBXZ1RmdFFJZjBybUpqMDZQUFJSR0N3MURUWjA2azE1U1VFbDZfWUp1M3gxVW9FOTNxRnNaQjJDbFBKWlhpc1I0OVotdUpnM3J3eWhzNy1fZjRGQzRENHVtR3RPTXk1MV9FbEo1TzNCTUdGa2JSXzdUcU1pR08xanU5SmtwTWsxM0pzeC0wcU9B0gGrAUFVX3lxTE9wLXFxQzltMGxiRXdLMDlLZ2dFcEJGQ3dVRWtmdlcwUVZiaURBS1pleV9sWllhVkl1TDVOZHA4MVh0T1lFRFFPNFRhV2NVZXNVNGtrZXd1OFFlbEhiV0pTVkNOaVM5UlRpdk5kRHZpaWttaVlkZWJYaFE4Ui0zYWpiMGhtc2s5V3Z5cjJLUnpldVBNWm9EVEZVdWpKMWhyMzBZODdOZHZLRHdJQQ?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 07:45:25 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Asing Lego BBRI dan BBNI pada Sesi II Rabu (16/12), BBCA Catat Net Buy",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4dTgxbVFJR1V6WUZLUVM5WkdrNTFxQ3hlNVpQdEtsT0ZGamdpQ0t5VUtKZWxFVE1XZi1odHpENk1mb2ZzbTZpZFJsWDcxZFpuNmpYdEUxSTlTMFdPalpzQTRFUjJBQQ?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 11:17:23 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "buy"
-      ]
-    },
-    {
-      "title": "Saham BBRI Turun 3,65% ke Rp2.900, Asing Net Sell Rp276,3 Miliar pada 11 Desember 2026",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRTVtdFZBOXk0ZklBWTBsd201UVk1YTMxTVptalVXZlBRazVDRF90Y1FKcjBiU3QzQjFIVG8zcjhubm1Fb1pLRU1lcXdVOF9ENHlmRkN6MjduOGNWS1YwRmE1TjhmMk0yazN5d0NyNng2Y2tJWVBqeURXNjZzbTJpYndOWXc?oc=5",
-      "pub_date": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "sentiment_score": -1.0,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "turun",
-        "sell"
-      ]
-    },
-    {
-      "title": "IHSG & Saham Bank Besar Tertekan usai BI Rate Naik Jadi 6,25%",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHh2YXI0VVJ4d0h1akRuUkhBeHZJUU5tR0xaYTZSZ2FlRkNEM1VycXExamhGVnJrNFh3dWlWOW5qeWR3MDEzOXZZQU9XQmVhNzNSRUtMMmVEaVFnTTl2U2RVdXN4T0JFdC1nZXd4S2E3RW5xcTNGbE1ZcDJCZ3VXaXgyWmMwNDFMUkpyUkZxUkpJaTJQNW50djVVS3Ayd2k1SHczOUotamlINW9wdzFr?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 08:32:42 GMT",
+      "title": "Saham Big Banks Tertekan Usai BI Rate Naik",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEZMNHYwQndERS10eTB1bWZxZGdQelZMdHFzNHRuclhuTkhlazZxZW9fYTQtS21nYWdRaURfS0ZmbmxHd0xTZkhrQUljMnZrNWhkWGlDVjJBVjV1cXZQbks1NjZaNVh1Rm1lcjJIWlNTYmhBN0Z1YktJZXJvTXNZZUhNMNIBfEFVX3lxTFB6dGN3b0t5RnFib3QyRS1VM3FPeVp3dk1nYjlNeDhaZUc1WFZHMHcweWtLVlRmbkk0amhzdTVzeXdKeTNONUlsWUlhMk1xSGNHeDFld0o3a3ZzWjB0YTlLSUx1YkFDMk9TUDJLVkoybjM0QTBKTmpSb04tQ04?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 09:51:55 GMT",
       "sentiment_score": -0.5,
       "sentiment_label": "NEGATIF",
       "keywords": [
@@ -63,13 +60,15 @@
       ]
     },
     {
-      "title": "Saham Kelas Kakap Ini Dihantam Arus Jual Asing",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV0lzbXZHRTNmY0pNalhoNXVrMFc3Y2dDel9qREhTWlZJS3pOejdWbWhfUEZaVGMzdllHcVlhdTNWQzFfWUJ2TlY1NUxyLVd6MlNuRzh2VW1qaXRmaDRvR2YxLXJrX2pYX3FMd3hwU0RZZlI5Z25rQ0NqVFV3NWpxSmgwQ1hlcHc?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 06:10:53 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Investor Asing Net Sell di Pasar Saham Kala BI Rate Naik ke 6,25% - Market",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV3M4SVdYME1fNjdXVlFMaUttTGpGdzhxcHZZUTM3Y0V5TGlBaV9EbHRrNmt1d2xUbFBXNEprVTJpTEJ2UzNiSndBR1h5ak5HaXpOUjFRdklPTVQ3cVJ2VTdUdmtCVkpuRlFnVWRWVVlCV0NDYzJPdUJKRTEzSVBoN2FmZTY0UHduc0hwMDZuRTFxNC1MWUhZcU05OGtFUC1pSlNrcEZnUEtQN2JOa1FaTURkZWtnSlk?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 22:30:00 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "sell"
+      ]
     }
   ]
 }

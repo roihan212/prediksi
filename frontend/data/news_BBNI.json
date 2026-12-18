@@ -1,23 +1,54 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "BEARISH / NEGATIF",
-  "sentiment_score": -0.25,
-  "status_color": "red",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": -0.04,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 0,
-    "negatif": 3,
-    "netral": 3,
+    "positif": 2,
+    "negatif": 2,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Asing buang saham bank di sesi I usai BI Rate naik 25 bps",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEJTbGVJM2dkbjZKNmN4Q0trbXRmRFlhbnRVYlBwVDVRM2V1Q0s2UEZNUkZMMVZhZ3pGbDV4VS1CV00tbmJjb0xTYi15bkVLbzhtaUtBM1RnVVpnVHBhTUhqNjF2c20wMlpKTEp6QTdGUDBaWGdBdXFCSGlnRXhoU3NJYm5ZdG8yRWhGVUxDMDJCYW1RXzJKMVVGSDhOM2dKNGhr?oc=5",
-      "pub_date": "Thu, 17 Dec 2026 06:10:00 GMT",
+      "title": "Saham Big Banks Kompak Menguat pada Jumat (18/12), Simak Rekomendasi Analis",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3k3TnBQc0hoRkhfdTNaVHhOZVUzMmdzN1N5Sy1zLTYxOUwyMXBSeXBaOW1rV0dtbTZSWlM1MU9Zc3RzYUZUWUJwbFZpaFltUy0tZ3EzdXpKU2JHdkFRRmtTb3MydElvZnYxSGVfa3BqbWc3bk9mT0RuYktRb19GdGlnWDFONDVTa2dqaGU2UFpSNFE2TENFWE9DMnktVVpVNTctek5kcFRQUdIBowFBVV95cUxQbTBJdWxiZW1QdmdsS1dJN245bkxENXI5em4ycmc2amx1dmpHbUVGZTRmbGdpamRHX0R6Q0wwSTgtYndlcUJTQlhtWnJxRVpmN1ByOVNHdUlFUWNTRjd1eVVFaHE5TXk4aFV3cmdISjFxc2tldk54UUEtaUlubHRMZ08ybUpwU2lCU3dMaTF4RUpUTTUyMjFPQTVBODA5cmNiNXFj?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 11:43:52 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
+      ]
+    },
+    {
+      "title": "Asing Kompak Lego Empat Saham Bank Besar pada Sesi I Rabu (16/12), BBRI Terbesar",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WMzFXQW12WDEzc0JfQlZFbXVNdXVRVU4zSWt3b0pDb19xdnVSaDVjQTJwYUhBSDlWRThheHJEU2pYRXJqWVoxWVF1elF1anUyMUZRRXNkVk01N3ZIWTNWS19WM1A4QQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 05:58:45 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "Dana Asing Masih Keluar Rp134,7 M di Sesi I, Asing Lepas 10 Saham Ini",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0VoSkphczdrTm5DVnJrdGhqZ09ZaXZrY0psekd6cDA2b2FBYnJRRXpza3VQZTZHREhFeUZqWlQzWHctS2FLa2hJN25WeW1tYWhoN3lRckRjb19vOGdVU0NMckVBb3d3TUdHd3pNV3RGQlI3UGJTNnVXZUlVQ29xTVlyZS1hVXo4Zm53TF94d3Vtc3dEajAySExqVGhEZXZRNU1DZ2ZWd3psWC1VZ21vRXJrdl90Um5KTjExV0JJNnd5RHA0RGZ4U9IBzgFBVV95cUxON01zNVpwVEJRTmxIajhnT2otSUU4NmJERVR4V1V0UnRLMHJJNHRHcTJQTEpSNTE5bVRVU0tDYW5ITmQtb2x1R3Z0UzA1dFB4VTJxVGt6d21EYm9oMGVSVE5WY083anJLWUVia2hCQjRwZHY3RFk0VlZ0eE9paF9RRjgza2VyT0Y1U0V3YjNoSGhUbnVSaVpXRnpSSHAtbFJkR3BHU1VjdEllS2QxOG9GLW9JWmhuTTZrUm5scGtJOFJFUjJqZlQwWGI4MU52UQ?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 05:47:08 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Investor Asing Masih di Posisi Jual, Lepas Saham-saham Bank Besar",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1czQVFNejl1OGJuSTZrajRFUWhvdDB6aGl5VF9NSGI5WWtUV1ZrZTBoUVk3dFVDS0VJWmJpaUl4TE0xejVzMC14WWZVU1BEd2VCZDFUOXktOGNveWtfTlU2SWVqNDExQ3p1a1BnZnFTTTVPZXI5WmtleFJhZ2JUUjVnRGtsVHVOVzZsR3FjNVZrTndxR0h6LVFDbWtuTk5hTlRZWGpFVk9iR1d6MG9zanF6NUlnMTA?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 03:15:00 GMT",
+      "sentiment_score": -0.75,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "lepas saham"
+      ]
     },
     {
       "title": "Saham BBRI Dilepas Asing Rp120 Miliar, Jadi Net Sell Terbesar di Bursa pada 16 Desember 2026",
@@ -31,44 +62,15 @@
       ]
     },
     {
-      "title": "Saham Big Banks Tertekan Usai BI Rate Naik",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qVUxMUnNnbVUxTl9QQkFhSzVsOXkxbzFLYnFobnpPeWxZV2FrbmJ4WUprUHI3SFktTmE4UDFUMUREbkhVczVDZE1Lekt4ZXdpNUxMYUh1QTFNMDJ6Z0NxUEdZTXhVdw?oc=5",
-      "pub_date": "Thu, 17 Dec 2026 09:51:55 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
+      "title": "IHSG Melesat 2% ke 5.162 di Sesi I, Saham Bank Besar Jadi Penggerak",
+      "source": "Digivestasi",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenVvR3hhZ216Q1Atc2l5WER4WVktYTZGYk1ROWNJYVlyeVc2QU5OQ24xNDJ3MWxFcU1GVUZ4Z1N6R0RZYXoxTURGQ25SRXplMTY0NTFHam5jQmxNNk53cHF4bVhRckU1YlpYYjFPMl9uSHpJam9tdWE4c3o3TkpCa2M3Q3JycXZKRlhvYnJxeG5EeXU1VnlDb2ptWUlTS2FiM1p0NVB4cGtjcWVPN3U0d05Qc2tlb3RqYzJr?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 04:03:14 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
       "keywords": [
-        "tertekan"
+        "melesat"
       ]
-    },
-    {
-      "title": "Saham Big Banks Tertekan Usai BI Rate Naik",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEZMNHYwQndERS10eTB1bWZxZGdQelZMdHFzNHRuclhuTkhlazZxZW9fYTQtS21nYWdRaURfS0ZmbmxHd0xTZkhrQUljMnZrNWhkWGlDVjJBVjV1cXZQbks1NjZaNVh1Rm1lcjJIWlNTYmhBN0Z1YktJZXJvTXNZZUhNMNIBfEFVX3lxTFB6dGN3b0t5RnFib3QyRS1VM3FPeVp3dk1nYjlNeDhaZUc1WFZHMHcweWtLVlRmbkk0amhzdTVzeXdKeTNONUlsWUlhMk1xSGNHeDFld0o3a3ZzWjB0YTlLSUx1YkFDMk9TUDJLVkoybjM0QTBKTmpSb04tQ04?oc=5",
-      "pub_date": "Thu, 17 Dec 2026 09:51:55 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "tertekan"
-      ]
-    },
-    {
-      "title": "Dana Asing Keluar Rp225,3 Miliar, Asing Lepas 10 Saham Ini",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLUdpMUJRSS1ZNllHUEpqeXVKLUM2ZTJ0eFhURWtsbzVRVUZkdGlDQnc4aGhfam85MnpNWmI4S0VnMzRhVHFFUmZUa1lVN3l6czF4eUxfNUIteEEzNkNUc2hMUHZ3ZU1NbzZ6d0JpNHUwT0hqQmxJM2Fhd0xKemRadDY2YmFRdmdyMXJpajJwNWVUNkppV19oQTZWbW95V3lkYzR5ZnZyZnRRN2RPYXhuSEg4a1g1SmQwWEHSAb8BQVVfeXFMTzlPNUdLb3preUlXalB1NEtKU3dsNXJ1T0o2enBibUNmZkMwa1RpWWgzWi1oX3ZIWXBzeWlNdzdLRTIyZGhnTjFmZlFBQnllbDNUcjdJMXh4eTh2NnZHbHVUVFo5Y1RTb1pNeFJxUnI0SXhwMm9JMUhCeUs2OFZzRXUybWtXMzZzVGZPeW55VW1TdnZSU19JeHIycnhSSVZxcjlsY3U4T3BWcUtHVE4ybTI0VElFU3RhUlg4SGo5UDg?oc=5",
-      "pub_date": "Thu, 17 Dec 2026 06:32:20 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Pasar Masih Sepi, Asing Jual Terus, Saham Ini Terseret",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUN6UWpEbS11bDY4UkhlRmlfU0Jza1ljdDh1TFprYy1EaUxKa2UtWWxiUGpRNUs2U2xuRkxhcGFSdFFlaGptajRiMUlRVXhKckpvakhTVWRVbGFwSkhwdHNpdnMwQlN1NWxWWkMxNXA2N0V5eFJ4eTZrMHdpeUt0OTNvOUlvRFBIYW9xT21iaw?oc=5",
-      "pub_date": "Thu, 17 Dec 2026 13:38:01 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     }
   ]
 }

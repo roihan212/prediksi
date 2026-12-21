@@ -1,15 +1,35 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.5,
+  "sentiment_score": 0.42,
   "status_color": "green",
   "distribution": {
-    "positif": 6,
+    "positif": 5,
     "negatif": 0,
-    "netral": 0,
+    "netral": 1,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdOand1UmZobXdpVkQ1OGU3Y3FVMklIcjVXN2JmbUJmcFo5bzBGT3Jqc1F3VG5HN1JuNi1yR0tZazNidHdJc0F0d2EzZHp5QmpyaTdvbldyUEdwX1Jua3BmLXJPT0UzYmxBMzVQR3JJVjhMbG5Mb1U1S1dfRml4Z1dDMVVpVGxNWnFmbkVXaFBYYTZBZUJNbjZIdk1LN3FqVHV3MWt3alpOdnlx?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 05:28:01 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Arus Dana Terbelah antara BBRI dan BMRI",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00Zmh3U3JXWTNCdEh1bEtQUWJzdldqU3hDbllvSk9ITVc2STlGdWFLbXYwcUJDODFwRXMzS0U2Q0FKTldHQ0hnUV9US1hic3dTZWYtUEIwT085bmktSFpFTlpzcW5uZWU1bUprZy1ZSnFwY2hTQ1hEMWg5b3UzUQ?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 12:52:58 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
     {
       "title": "Dividen Interim BBRI 2026 Rp140 per Saham, Total Rp21,09 Triliun: Cek Jadwal Cum Date",
       "source": "Ajaib",
@@ -33,10 +53,10 @@
       ]
     },
     {
-      "title": "Dividen Interim Bank Rakyat Indonesia (BBRI) Rp 140/Saham, Ini Jadwalnya",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWE5WjVuRXUzUWVxMlgwSnN3aWtCNE5SQ2JlVFFoSkFJVjFaWGR0SElMam55a3p0M3poMVlhRF9SZUlCSVVEb3ptMHVCQXREZFMxX1N1SHBEb0xQcWRpMHhLcmNLT0NfSko5Y3ZmcmtCNks3cUUwUFZOU256Q1NXMTRHbnZGOTQySnhQUFN3VXhMNnhCVWJGTGVQYzVvM1ZDUXZUWg?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 03:55:00 GMT",
+      "title": "BRI Tebar Dividen Rp 140/Saham, Cek Jadwalnya",
+      "source": "detikFinance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWZNd2x1ZXZUNEhzaFFWdjZnVGoteUUxcUNJb01pNE95Vi1CVjR5Z1hhVTJ0ZWFGajFBbGZEZmExWnV4RFd1RzlPNUlZSVZVUWVka242RXQ1U1ktS2NpaDU1S2xkNHhhTTVnUVBDcjM0Z3ZVMDNtN1F0NXl5UFRPOGRWVm5EQ2Nxc1EycmhDMGNfYWZXd0s3MDlRb0LSAaIBQVVfeXFMTVlsYTk0ZkI5YTUyMmNKSXozY0pyS1dvWjhvRURrZzJVM0F2Si0yYjdUc0xKM3hfa2hNSmFlQjBOQzZTQ3FETW1OQnVVRVJ4dU5ZcFlZb1ozdGRMQzVjLUVxNXRDUUdiSkRScFlNZ1VET3AzQUpJSV9XcjNHZzNlUXBvWEVHSFlic3NqQlBCOFpqTm5CMDNxMnlraGZBdmJGeGN3?oc=5",
+      "pub_date": "Sat, 19 Dec 2026 05:57:06 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -44,32 +64,10 @@
       ]
     },
     {
-      "title": "BRI Bagikan Dividen Interim Rp 140 per Saham, Pembayaran Mulai 15 Januari 2027",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEp3OWNYTzlUZW1CUVZQVGlSU244M2s4MlZmTjN5RkpoQnNmTUhWOWkzQTE3Q0JValZEYUJQOW1HMC1TR3pNb0JkcTR4Z2JfRElydVJEUDFDUG9fb1V2YXNmS25jZngwOHhMX1FUbDdjS1FCZmNBdnh2MEZYSEZmdGdtbGlEY2dGRERSaUpxQ1BZc0NJMFFrdUxUaHEzOW5QTGFYVGVGcS1FMm42cXNNOTdR0gGrAUFVX3lxTFA4UlFhNnhFY29BME5Wcmpxd2FqcmhnVVdfM0ZLQkRBOWFhSGVzTHc1blJuNTVsQm1pZ2dES3pVV2d0eTBuLWI4TE1Dc3JkTW1PUmNNQ2ZmWXZqYkxIeDljTnJ2aExRRC1yaUE2bUtVTEpEVnZBNzlua0ZLcV83eXFqY3dieGI3b1V4dHJCUk9LS3JTRkhscVhkMmRETU1yck5ETi00TXpEYkdNaw?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 03:34:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "BRI (BBRI) Tebar Dividen Interim Rp 140 per Saham, Catat Jadwalnya",
-      "source": "Kompas.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU2NPU0syQTFKMzl4T1Q1d0FvcFZDNF9tN3FDNVBoQkQzZTlEVy1sZjZnSzhKenQzTWFqRklwS05TX1RXX2Y3RXR2R0ExZkV1cWFsb0p1RlRGSG1fU0NBTFIxUEYwazBkc2NHRUprWmQxcHlxT3ZYWmtJcDNjTFo1M0l3cUlMdi12NTNGV0o1TTBVR0JISXI0RWgwZVVZeDRlS3BlM2hHSjdueGxpSE80UE1XZ0NBcUtlaUoyY1hWaEY?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 13:20:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "BRI (BBRI) Bagikan Dividen Rp140 per Saham, Cek Jadwalnya!",
-      "source": "Bisnis.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWwtRzZSOHdDUk4xSmZGNkhEcllVMHNuWFhrMENKWVp6a1JOdGZkd1ZONEhXYnlDbmYzVjFZMmctOW9DRk5NUTJIbzdpRFR4THJ5UDZxb2lFUi1KZHhxQWVpWVgzWWlWVXUtM25xbzdJS0dNT01FMzNCUkV5Yy1rTXRGQmNCSXM4MVZwOTk0OHVwa2JOeDEwYWV0b0FmVi05ZFJYX0tFS0NUSG5j?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 03:48:52 GMT",
+      "title": "BRI Guyur Dividen Interim Rp21,09 Triliun, Investor Bakal Kantongi Rp140 per Saham",
+      "source": "pasardana.id",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM3lNWHZOUHpIeXJ1NWlCbGNIMWJaVHlvbU42R3FqMGoxZTVCNHJzeXdFbEVucDFwUjhrUmtrLWctX2FqR3BwbGVoci1QYXlwZ2Zpc2NfbFZ2S2wzb2p5b0xDaFMxM3RGZE5UamhBeC1TZU5nSS1GSlZVR1h4RW4tN0F2Y3Z4ZC1ORVRlSlRwdWNtUldhaXFGUDU3ZzltenU2djF6LVhyRkdKa0FuakNHR3d6RFB6c3RJMXc?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 08:56:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [

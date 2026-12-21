@@ -1,54 +1,44 @@
 {
   "ticker": "BBNI",
   "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": -0.04,
+  "sentiment_score": 0.0,
   "status_color": "yellow",
   "distribution": {
-    "positif": 2,
-    "negatif": 2,
-    "netral": 2,
+    "positif": 1,
+    "negatif": 1,
+    "netral": 4,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Saham Big Banks Kompak Menguat pada Jumat (18/12), Simak Rekomendasi Analis",
+      "title": "Asing Net Buy BBCA, BMRI, dan BRIS pada Sesi I Senin (21/12), Net Sell BBRI dan BBNI",
       "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3k3TnBQc0hoRkhfdTNaVHhOZVUzMmdzN1N5Sy1zLTYxOUwyMXBSeXBaOW1rV0dtbTZSWlM1MU9Zc3RzYUZUWUJwbFZpaFltUy0tZ3EzdXpKU2JHdkFRRmtTb3MydElvZnYxSGVfa3BqbWc3bk9mT0RuYktRb19GdGlnWDFONDVTa2dqaGU2UFpSNFE2TENFWE9DMnktVVpVNTctek5kcFRQUdIBowFBVV95cUxQbTBJdWxiZW1QdmdsS1dJN245bkxENXI5em4ycmc2amx1dmpHbUVGZTRmbGdpamRHX0R6Q0wwSTgtYndlcUJTQlhtWnJxRVpmN1ByOVNHdUlFUWNTRjd1eVVFaHE5TXk4aFV3cmdISjFxc2tldk54UUEtaUlubHRMZ08ybUpwU2lCU3dMaTF4RUpUTTUyMjFPQTVBODA5cmNiNXFj?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 11:43:52 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODRUcE8zNHZXOTM4ZnNRNVlFZEpRekVXS3Z0WktsVUJIQ1hJU20ySUhXczAwY0drSUZlZjJyQUNwQWVFbk5OOW9lRFRVdVk2bGFYZ05Za09ERmg0NHloSW9qcUdXUS15eEhSS0dWVVhfNmRzdGluMjc1eFBIOW1LRlpiRUtpdmZTU3c4QjEtclg0QzdlTzF5c0tNVmZiTXpJTVhHdDRPOWJKTzcteUtFWjh2VGLSAawBQVVfeXFMTlJjektBQW1NdkhDeDBSeDNKZ24tdFd1U19LckhCSnZDdG9RVVpiUjFYeG01LVNORExuOHFCZ2IzYXJWUHFJZzM5bzZzSlVWWVV1SkpZNGt6Z0F3NGMtNkdEeUVqZUo5R2RueHhDbVVPN2hqSFpaZkN5aHRFUHVGOTZ0b3pKM19FWjNWS2ZlUTkxVkZlWlI4S25qdzI3bUpuZVliUFFyeS00dFhoVw?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 06:14:21 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
       "keywords": [
-        "menguat"
+        "buy",
+        "sell"
       ]
     },
     {
-      "title": "Asing Kompak Lego Empat Saham Bank Besar pada Sesi I Rabu (16/12), BBRI Terbesar",
+      "title": "Asing Kompak Lego Empat Saham Bank Besar di Sesi I Kamis (17/12), BBRI Paling Banyak",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WMzFXQW12WDEzc0JfQlZFbXVNdXVRVU4zSWt3b0pDb19xdnVSaDVjQTJwYUhBSDlWRThheHJEU2pYRXJqWVoxWVF1elF1anUyMUZRRXNkVk01N3ZIWTNWS19WM1A4QQ?oc=5",
-      "pub_date": "Wed, 16 Dec 2026 05:58:45 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KdTBiME1qUi1qOTA2TTlJQ1JBT1pxai1tSk5FZmV3eEV5a25UbEM3aXp5Y3VFUDZ4YjNYcy1sVDUwWVZtYWRWbDBaQ2FZb3R0RkhjREJIUEhPTFFJaUpUdmU4Y2pNdw?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 06:07:23 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Dana Asing Masih Keluar Rp134,7 M di Sesi I, Asing Lepas 10 Saham Ini",
+      "title": "Dana Asing Keluar Rp246,5 M di Sesi I, Asing Lepas 10 Saham Ini",
       "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0VoSkphczdrTm5DVnJrdGhqZ09ZaXZrY0psekd6cDA2b2FBYnJRRXpza3VQZTZHREhFeUZqWlQzWHctS2FLa2hJN25WeW1tYWhoN3lRckRjb19vOGdVU0NMckVBb3d3TUdHd3pNV3RGQlI3UGJTNnVXZUlVQ29xTVlyZS1hVXo4Zm53TF94d3Vtc3dEajAySExqVGhEZXZRNU1DZ2ZWd3psWC1VZ21vRXJrdl90Um5KTjExV0JJNnd5RHA0RGZ4U9IBzgFBVV95cUxON01zNVpwVEJRTmxIajhnT2otSUU4NmJERVR4V1V0UnRLMHJJNHRHcTJQTEpSNTE5bVRVU0tDYW5ITmQtb2x1R3Z0UzA1dFB4VTJxVGt6d21EYm9oMGVSVE5WY083anJLWUVia2hCQjRwZHY3RFk0VlZ0eE9paF9RRjgza2VyT0Y1U0V3YjNoSGhUbnVSaVpXRnpSSHAtbFJkR3BHU1VjdEllS2QxOG9GLW9JWmhuTTZrUm5scGtJOFJFUjJqZlQwWGI4MU52UQ?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 05:47:08 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUdlUGlERDFkVGRnUDFadDR5VmU0ODBJSWxxVDJDUWtxa3hscG1fXzM1bHRtNGFaUkVyWkNQQ1RXeTVnQ1M3LXo0T2hoZ25lR2xyZ2FCR2dvYURITWp4QV9jZHBpbmtZR0pkSE94eGtpeWJ1aUlXczUzRkswdHJfbzMydmlnbGlkUHU4eUN4c3kya1V4aUFSSUlINEVoYXF5N1oxUkd0dUZjSUNRRjh0X1pPZkRxM0s5OGg4OE4yakbSAcYBQVVfeXFMTXJBUTI5eXpmWktIU1JQUVUyckthVXI3QkZwaExlVlcyZUlUTHpFTlZ6M3B6N2VTaXVyeTBDbWZOR01BUnRpNHhYYnZ1SjJXczlCTFVLNHhJVjJMVUhvaDUtdDZsNERGT01rVHo1dHZKYzBhZXloV2dpcTR6R3dMODdlNDUya2RtSmVncHBMV3lqcWxpc0VyMEI3enhiSlZWU05fM01hX2VqMU9TSDVuaTBOQTdtWFFmSkZWNFN4NEh0dEJkeUxR?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 05:52:09 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
-    },
-    {
-      "title": "Investor Asing Masih di Posisi Jual, Lepas Saham-saham Bank Besar",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1czQVFNejl1OGJuSTZrajRFUWhvdDB6aGl5VF9NSGI5WWtUV1ZrZTBoUVk3dFVDS0VJWmJpaUl4TE0xejVzMC14WWZVU1BEd2VCZDFUOXktOGNveWtfTlU2SWVqNDExQ3p1a1BnZnFTTTVPZXI5WmtleFJhZ2JUUjVnRGtsVHVOVzZsR3FjNVZrTndxR0h6LVFDbWtuTk5hTlRZWGpFVk9iR1d6MG9zanF6NUlnMTA?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 03:15:00 GMT",
-      "sentiment_score": -0.75,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "lepas saham"
-      ]
     },
     {
       "title": "Saham BBRI Dilepas Asing Rp120 Miliar, Jadi Net Sell Terbesar di Bursa pada 16 Desember 2026",
@@ -62,15 +52,24 @@
       ]
     },
     {
-      "title": "IHSG Melesat 2% ke 5.162 di Sesi I, Saham Bank Besar Jadi Penggerak",
-      "source": "Digivestasi",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenVvR3hhZ216Q1Atc2l5WER4WVktYTZGYk1ROWNJYVlyeVc2QU5OQ24xNDJ3MWxFcU1GVUZ4Z1N6R0RZYXoxTURGQ25SRXplMTY0NTFHam5jQmxNNk53cHF4bVhRckU1YlpYYjFPMl9uSHpJam9tdWE4c3o3TkpCa2M3Q3JycXZKRlhvYnJxeG5EeXU1VnlDb2ptWUlTS2FiM1p0NVB4cGtjcWVPN3U0d05Qc2tlb3RqYzJr?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 04:03:14 GMT",
+      "title": "Dividen Bank Negara Indonesia (BBNI)",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OenNWSks2eVp0aW1QdGlhdFdWZVl1VGp0ZC1vTmV2QXAza1dkdFVLOWRCWU5HTkJoeHB6aHphOUhUWG1pSWVhUjlIY285dTVUNC04RTB6VmZ2amo5S0pLWWNBVDljVWtnckRwNmh4M1g2a1BDcFVn?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "melesat"
+        "dividen"
       ]
+    },
+    {
+      "title": "Adu Prospek Saham Bank Jumbo 2027, Mana Paling Menarik Dikoleksi?",
+      "source": "Bisnis.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3hFM0IzeVpJV0Jvb2R5dWlFdUJlS3hfaGh5RnFSLWlBV3VPMmFycGl2TGJHWE1HMDZQREpkTkZJX0RtWk5JTWhIaDUwYVo4LW5zWURkUzdqNmxtNl9ieTFSdE8yd1dDVldnTUxPQmUyVDluN0V3OTh3XzB2VU1zN1hlbTFqTHJLVkRuU3RDRzRBQmx6M1FPTV9TUzNZNVljNnlUQmd1QUFKVVUxOThrRWpCOE5Oam5O?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 16:43:21 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     }
   ]
 }

@@ -1,57 +1,25 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.25,
+  "status_color": "green",
   "distribution": {
-    "positif": 1,
-    "negatif": 1,
-    "netral": 4,
+    "positif": 3,
+    "negatif": 0,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Saham BBCA Turun 1,75% ke Rp5.600, Asing Berbalik Jual Usai BI-Rate Naik ke 6,25%",
+      "title": "Saham BBCA Melesat 6,70% ke Rp5.975, Jadi Penggerak Utama Pantulan IHSG",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1NwWEtleVplaVZ5ajE2djZDV2JoMWxEQ0xFcHd0cnV3NndRMTQtSk1PYmJ4bUJ2UUNEcHVrY3A3MHM4dDI4d2s4T3VIeDV5b2hBYTNiWXNnZWhRWGtOaEFBTlMwM283cmpqTVZhWVh4SVRPSnQtQUdING9ZMmRlaDZCTTYteFZE?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 02:22:36 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "turun"
-      ]
-    },
-    {
-      "title": "Saham Big Banks Kompak Menguat pada Jumat (18/12), Simak Rekomendasi Analis",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ra21DMXlwMkNLdmxyaE9vR1I0YVJpY2hYcnBEVHZ4cWVsckc1U0NGNlRObGVJWXVBaGxEcWJJZk5ZZTJCeDI2SVBvQnRkNTBabnFieTFIYUhWODFjVnZNWlFfckd3dw?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 11:43:52 GMT",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZmRnN3k1bUFaX1NwNi1YSktUNnlZRVVxVDF5YlRRTkt4eDEwMUYwWEVMRjVWRkcwRlN2STN6YzFOV3RmdVNLVFdyZVhxYTBoSGhQYXcyLWlqU1RmcUJOOVpDVUdCWW9FOFVENnRkY0M0SG5VUmlENm12UQ?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 03:03:45 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "menguat"
+        "melesat"
       ]
-    },
-    {
-      "title": "IHSG Melonjak 2,58% ke 5.191 setelah Lima Sesi Melemah, Saham Bank Besar Bangkit",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFBsZDdrdmRQT0FfVk9jN2lqSXg5UnFYSmp0S2NleDlZWW5PbjEzTDBsLWJaaHpIUkFNNTNLZEs3R2ROOGFYczFmMGJHbFlQdGR5ZFNIcF9GNm9Zc3p2TkYxa2JxREZndHVKdnV3VThwVHJpYkY1RzFKVVVBY2dBYlNlSkVPR3NaZFJYbndTbnU2bnZrYVk2MllhS1hLRmZKX2lHbDBMTElhV3hHTmlQejhobVRKWGpXWDR1NEpvb3E?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 10:33:48 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "melonjak",
-        "melemah"
-      ]
-    },
-    {
-      "title": "Duet Maut BBCA dan BBRI",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uM3Bmb1Nrd3JqTkRLS3ktaWJVbUsweVdzWXA0NFJobEtsTTFNczZKejkyMXg2bGZ3WmJna2FnUl9fZmRqQV93b1Vyc2VBRUpaTkVEZHNKMkNLc2c2LW4tdDczdkFvLWQw?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 12:50:01 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     },
     {
       "title": "Ditinggal Domestik tapi Diborong Asing Rp 2,17 Triliun, Saatnya Akumulasi Saham BBCA?",
@@ -63,13 +31,44 @@
       "keywords": []
     },
     {
-      "title": "Saham-saham Pendorong Lesatan IHSG Hari Ini",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMk5qdWJ3M1VsSm5UdGRWOTRqYUdpNWZxWGFEcDlNWlctSVNqaGZ6THJDNnRDbDNsVmVfY2Q2enBxNHV3TnVpRzRaYkhQdFcySWNjTFJoZ09hVS0ydDlEQjF4TldMZGVDZml6MHl5YmJ2Z2tIOWVOTlk4MzlvMXpkVXo4TVBYanBvTmNRWmExUDFvV19iOHpQVldfaw?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 11:10:05 GMT",
+      "title": "Ditinggal Domestik tapi Diborong Asing Rp 2,17 Triliun, Saatnya Akumulasi Saham BBCA?",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GM2JUYjJZeFpZS1lhTU9meW5mOS1hODVqWWdpck9mTDN5Nk1uckJTdkZEd3JnZEViVWtuaU9XdmdzcDV0R3E2cVg3aE5uczNmd0RCdmU2YnItLUhWYWJoRFVNa1ZsUQ?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 00:11:14 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "BCA Perpanjang Pelaksanaan Pembelian Kembali (Buyback) Saham Lanjutan",
+      "source": "BCA.co.id",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaVpRbTVmUlVjdkNWRVRBdnhtRnV2aHZIMXVILUgwZDBsNm9CaUtuUzdYTXdJMTg4WFFMYkMzZ0tMb3lSbzI2OVhsSk1MQ0U1S05VMEs5NHFCOWFlWTBkSDBsV1RGYTNvOFRObE92RzNOUlp5OXhvSUZJcnB2ZnExcUJBa0NqM2xaVlNLdE80UFpYSGd0OFhZcE5DOUxEaXRMRl9FWmdON2g0ZnZfZ3had3BPSE5HNTc4X2FNemtnWkdBeUVudTRXOTFOcExyUUROZk9fSHJNS3BHMm5SbG55R1ptLXNmay13bV9V?oc=5",
+      "pub_date": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buyback"
+      ]
+    },
+    {
+      "title": "Saham BBCA dalam Pusaran Aksi Besar",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqb2tiaXBhMmRseXlQaEVmc0hxbW15SW96eG1SdGJlcEhLMVdmdGMtNzVHakgxV2tORVpiSmwybWJHLXE4anhLa0ZXX0hheEx3QXJ5WklUc0w1LU5VWXFqSWplX2p3U0dRR3JRSDhpaE1wd2JObjA4SQ?oc=5",
+      "pub_date": "Sun, 20 Dec 2026 05:16:56 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Bank Central Asia (BBCA) Tebar Dividen Interim Rp4,31 Triliun",
+      "source": "BCA Sekuritas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHN2WWdjc1pfX0lUZkN3VWlfOWg4RnVrVWdHb2FmLXkyR0xSaFcwRmd2TEplbHRpa3d0ek9LWmY2WEk0aFIwVTFPZGpPVE1IeVlhWWxSMkNoZmJ6Q1E4c1NVb2lvMnhHcjR6c1NrT0g3YW1DOXVFenJpd0ctbW9PX2ZYMnZCRWFUTDJTakI0VEtFaUpXUGNaTlkxZVl5N1dBY3liMDFNR2NnUDJuNXhrR0RsQQ?oc=5",
+      "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
     }
   ]
 }

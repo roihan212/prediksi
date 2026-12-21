@@ -1,13 +1,73 @@
 {
   "ticker": "BRIS",
   "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
+  "sentiment_score": 0.08,
   "status_color": "yellow",
   "distribution": {
-    "positif": 0,
+    "positif": 1,
     "negatif": 0,
-    "netral": 0,
-    "total_news": 0
+    "netral": 5,
+    "total_news": 6
   },
-  "articles": []
+  "articles": [
+    {
+      "title": "BRIS Didepak dari Indeks Saham Syariah",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTNvRG9LMTlzVkg3NXBiOGJXbFN5WHRYaC1QMXd0YUNHMG1WOFRaV3ByZHNleVhRUDZSb1pXNHNteEl4RFh2MzhrV1c4VU5XZ0hLUkpFaU0wNzFhOVVQOG4xUmVoMEZUakxCMVpMYV80VXlWZWQ2UzRGYUg3clMzNDVLZFRhd3o1OG5CVGZiamhld3JNVlRxWUJB?oc=5",
+      "pub_date": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Memahami Penghapusan BRIS dari Indeks Saham Syariah",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThELWJYTkJBbUlsbGJsSVhHdkFpTVhGQTBXZ3JMNVpuY215X2pPOHhMeGloUnhYZTVqM0o5cDhjZUcyVjJ4TUNVVVpGM0VNd3VGbC1EWGdUQ2V0anRtU2VyOUxVTWZZOUIzaHpVZEMxRk9zd2lTVmEtbk0tcEJuTFQ0MUluXzdJS09iSnoxcmNhUEpndVZLMFE2YjdOMURPV3BNWUpKNGtuckJJWDZtU0Jn?oc=5",
+      "pub_date": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Net Buy BBCA, BMRI, dan BRIS pada Sesi I Senin (21/12), Net Sell BBRI dan BBNI",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODRUcE8zNHZXOTM4ZnNRNVlFZEpRekVXS3Z0WktsVUJIQ1hJU20ySUhXczAwY0drSUZlZjJyQUNwQWVFbk5OOW9lRFRVdVk2bGFYZ05Za09ERmg0NHloSW9qcUdXUS15eEhSS0dWVVhfNmRzdGluMjc1eFBIOW1LRlpiRUtpdmZTU3c4QjEtclg0QzdlTzF5c0tNVmZiTXpJTVhHdDRPOWJKTzcteUtFWjh2VGLSAawBQVVfeXFMTlJjektBQW1NdkhDeDBSeDNKZ24tdFd1U19LckhCSnZDdG9RVVpiUjFYeG01LVNORExuOHFCZ2IzYXJWUHFJZzM5bzZzSlVWWVV1SkpZNGt6Z0F3NGMtNkdEeUVqZUo5R2RueHhDbVVPN2hqSFpaZkN5aHRFUHVGOTZ0b3pKM19FWjNWS2ZlUTkxVkZlWlI4S25qdzI3bUpuZVliUFFyeS00dFhoVw?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 06:14:21 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "buy",
+        "sell"
+      ]
+    },
+    {
+      "title": "FTSE Russell Hapus 14 Saham HSC, Ini Rinciannya",
+      "source": "Infobanknews",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VLWZKdmlwWDZPYTBtNVd3d3F6Qm5xNklvWUNSTS1NMDI1MWJ0d2pJbjY2VHVwS3dha0Zwd2JIZ1FKX2ZpNndaNWs3cGg0ak5JZGhobGRWNEFPa2c1em5lWU1oenlUbVFVMUtJWmd4Ty1QY0ZDSjBuM2Rvdw?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 10:09:33 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BEI Keluarkan BRIS dari Lima Indeks Saham Syariah",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3NMWmxPd1JtTnZhVTRaaTI4bzVILUZfejllSGR1eHFiN2t5NTNHbW4tR2Fsc1k0aU5mTVBscVdyZFVVQXd1RzdqMFJ4Tjdidm5RQWtpQXB2aDNsSVJfQ1NtREVOOXdrVjFSd3FyTE5zbkpHOUNlVURVSFF3cFZxZkhqU3ctSmpq?oc=5",
+      "pub_date": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BRIS Menguat 2,79 Persen Meski Didepak FTSE Russell, Bagaimana Teknikalnya?",
+      "source": "KabarBursa.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEwyazE1eHMyYWR4WnlTRnhVRnhRUDBZUmw4blZUODYyNU5LUGJFOWJDRjBBZTdMYUowazFIMjhXTzRPQWpsaXFsM1pjMW1ya2dsNDloanhYeDhTcTdRU0ctaUhPTDN4UE93TFRnbVYwc0NTbmNIcTdtRVdBX2w0SkxyODAwV1N6Q3FRMHhFTkdxblZVTUpqVVhoRW1QZjBIXzFNMGhWemNVYmxrNHJ5OGcwbTlPdw?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 04:19:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
+      ]
+    }
+  ]
 }

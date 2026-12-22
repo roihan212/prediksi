@@ -1,40 +1,31 @@
 {
   "ticker": "BBRI",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.42,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.08,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 5,
-    "negatif": 0,
+    "positif": 3,
+    "negatif": 2,
     "netral": 1,
     "total_news": 6
   },
   "articles": [
     {
+      "title": "Saham BBRI Dilepas Asing Rp175,45 Miliar, Net Sell Terbesar pada 21 Desember 2026",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTWxydW4xSEdqN2dLM0EybV9xLXNzVndta2FGUG4wMjRLY2t3bVdRenltekV6bHQ2NUUwZnF2eEppZWVUY21MUTIwXzZPVk5kdnJtSFRRdmxCc1g4NUpjc05TUFpKLWIxdGt2OGJsYk9vUjdWbWpaSFpPNjZmWDBiUUtn?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 02:38:46 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "sell"
+      ]
+    },
+    {
       "title": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
       "source": "Bareksa.com",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdOand1UmZobXdpVkQ1OGU3Y3FVMklIcjVXN2JmbUJmcFo5bzBGT3Jqc1F3VG5HN1JuNi1yR0tZazNidHdJc0F0d2EzZHp5QmpyaTdvbldyUEdwX1Jua3BmLXJPT0UzYmxBMzVQR3JJVjhMbG5Mb1U1S1dfRml4Z1dDMVVpVGxNWnFmbkVXaFBYYTZBZUJNbjZIdk1LN3FqVHV3MWt3alpOdnlx?oc=5",
       "pub_date": "Mon, 21 Dec 2026 05:28:01 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Arus Dana Terbelah antara BBRI dan BMRI",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00Zmh3U3JXWTNCdEh1bEtQUWJzdldqU3hDbllvSk9ITVc2STlGdWFLbXYwcUJDODFwRXMzS0U2Q0FKTldHQ0hnUV9US1hic3dTZWYtUEIwT085bmktSFpFTlpzcW5uZWU1bUprZy1ZSnFwY2hTQ1hEMWg5b3UzUQ?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 12:52:58 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Dividen Interim BBRI 2026 Rp140 per Saham, Total Rp21,09 Triliun: Cek Jadwal Cum Date",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ2xsalgwX2w3Mkw1S3RDTmNqclNxYzNDTWFvRGZ1c18tQWhxWHJuSXZpMVltRnM4STEtOFRDZlRyNjZLYXhKMURjS3JqUTM0YjVqYldSTGZZMzl1ems1M1hvbm5SVGhZSjYxNWJ4TzVhQm83dDRHaUVVc0xhVWV5RA?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 09:23:45 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -53,10 +44,21 @@
       ]
     },
     {
-      "title": "BRI Tebar Dividen Rp 140/Saham, Cek Jadwalnya",
-      "source": "detikFinance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWZNd2x1ZXZUNEhzaFFWdjZnVGoteUUxcUNJb01pNE95Vi1CVjR5Z1hhVTJ0ZWFGajFBbGZEZmExWnV4RFd1RzlPNUlZSVZVUWVka242RXQ1U1ktS2NpaDU1S2xkNHhhTTVnUVBDcjM0Z3ZVMDNtN1F0NXl5UFRPOGRWVm5EQ2Nxc1EycmhDMGNfYWZXd0s3MDlRb0LSAaIBQVVfeXFMTVlsYTk0ZkI5YTUyMmNKSXozY0pyS1dvWjhvRURrZzJVM0F2Si0yYjdUc0xKM3hfa2hNSmFlQjBOQzZTQ3FETW1OQnVVRVJ4dU5ZcFlZb1ozdGRMQzVjLUVxNXRDUUdiSkRScFlNZ1VET3AzQUpJSV9XcjNHZzNlUXBvWEVHSFlic3NqQlBCOFpqTm5CMDNxMnlraGZBdmJGeGN3?oc=5",
-      "pub_date": "Sat, 19 Dec 2026 05:57:06 GMT",
+      "title": "Rupiah melemah ke Rp18.446, IHSG terseret saham bank hingga tambang",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcFFNY1RhVDhFTnNadFF1b25BMFFWZHV3clREZXR6UHdPYXNsaWE4WjFkWE5iRDFRaDNwRjRhMHBYdXV1b0F4RDlWV082aVdZUzlmeXctalpKZVNyY3BFZnI1Znh4UHI5a0NRTDAtenVuQXJFN2paX29jeEdxckhJYTlpRVZmTng4QV9zTDljRlM3c0EzOEd1eFZJQXFueFBrbURLYlp3ZFYwa1RnYW1r?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 10:12:23 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "melemah"
+      ]
+    },
+    {
+      "title": "BBRI & BMRI Bagikan Dividen Interim Total Rp 33,1 Triliun, Cum Date 30 Desember 2026",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcE9PNjZZeGhjWUxEeFFGeEZSUE9RR1FabjJSMXVQUXM4bWQyRWlFWHBjSEN0ODZxcnc1VGc3LXlpQmJudXQ4QTBOTkNEQW9yZlV2cWplNHg4Z0g3RWhzbzVDYmxGMVlmajdaUG5KQXg1UjdZYW9aclNmcjhhN1NScjRqVVMtbENBMTZrUjRacTVTV0FyTzZ3OHZkQ25YUnpTNlQ4TDBJOXVhMWZJTzVhdlFtTVU?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 23:19:31 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -64,14 +66,15 @@
       ]
     },
     {
-      "title": "BRI Guyur Dividen Interim Rp21,09 Triliun, Investor Bakal Kantongi Rp140 per Saham",
-      "source": "pasardana.id",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM3lNWHZOUHpIeXJ1NWlCbGNIMWJaVHlvbU42R3FqMGoxZTVCNHJzeXdFbEVucDFwUjhrUmtrLWctX2FqR3BwbGVoci1QYXlwZ2Zpc2NfbFZ2S2wzb2p5b0xDaFMxM3RGZE5UamhBeC1TZU5nSS1GSlZVR1h4RW4tN0F2Y3Z4ZC1ORVRlSlRwdWNtUldhaXFGUDU3ZzltenU2djF6LVhyRkdKa0FuakNHR3d6RFB6c3RJMXc?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 08:56:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "title": "Asing Net Buy BBCA dan ARTO Sesi I (22/12), Net Sell BBRI, BBNI, BRIS, dan BMRI",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aWWRPdXB2VEgxeF84bktCNi1ZSjNUMWlqNzZyUHBYendJeWE1bmxORGhwYWtUN2ZJZkx0eXQ2dkI0cVZiSWg4aFJTdW1OLUFRdkw3aDFTVU9rcXJXX2RGc2ZlSWx2Zw?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 06:22:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
       "keywords": [
-        "dividen"
+        "buy",
+        "sell"
       ]
     }
   ]

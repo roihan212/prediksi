@@ -1,12 +1,12 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.33,
+  "sentiment_score": 0.5,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
+    "positif": 5,
     "negatif": 0,
-    "netral": 2,
+    "netral": 1,
     "total_news": 6
   },
   "articles": [
@@ -22,10 +22,42 @@
       ]
     },
     {
-      "title": "Bank Mandiri Bagikan Dividen Interim Rp12 Triliun Tahun Buku 2026",
-      "source": "Kabar SDGs",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME9TdDlYNU1IWndjTHM0SjRzdkZOYkxWc21yMEJscmdrTVdtUEJGWklvbTc1VVJtc3poeUs0OEpNSnIxLU1VQ1VYV3VkTWdvRmxlMk5OWS10Wm9sOXF0SGNlTTFvSTE3SDRuSWpMRnZ3SWpVMEthN2Z2OG5VMnMzaWF5UUdqc2ZseXhVdWZPajd1Ukt0cnc2YWIyR2J3TW5aRVhmY1pkcV9EcWpkQ2lmUmhaTEZaVENN?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 06:21:19 GMT",
+      "title": "Laba Bank Mandiri (BMRI) Tumbuh 15,83% hingga November 2026, Ini Prospek Tahun Depan",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHJ5NXNpNVRiZExkUWVaSUNKbWZfaDVMMXF5Q0lpZTNSVjdrQ19HbWgzdGpYcGxBR3lvQ2xCMmhHcFhSYXB3aXRRVDJVZC1Fc0pyM3F6VmlacVBrTTYwVTRxbG1YUjBrQkpFZDBBdkJRTE56a1d2eVNPbmRZTUVIY24zMlhsakhoZzZrNFlpUlZVaHZvT0ltazZsejdya09CMFNfNjE3NlU5WWtLMm5NZDhWVS1zQdIBrgFBVV95cUxNOUM3bGdOaTkzUU14SE5xVTd1a3ZmN0NmY0NqZDJoSm1XYXFpTUZHb2k3Nk9CbXgyZjN0REc5ZUZ5LXRIQjJzcDExLUQ0TlpGWlpyVldXalVLMHJWeFgzbExtN3VodWZUUUx0V0Mxa3hkMjhNeEwzczJ0aDFSR3lnbm9MLTVMUzczaFg2MG0yVTlBUnZSYTJyeE1fOGEtT3NST29xUUxjbWViN2JOTXc?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 08:22:24 GMT",
+      "sentiment_score": 1.0,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "laba",
+        "tumbuh"
+      ]
+    },
+    {
+      "title": "Bos Bank Mandiri Tambah Kepemilikan 302.200 Saham BMRI",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1seTFGZVJHQkdLd0NBUWhXdVJSWjh5ZndmRDg1ZTMxakRCRkw3cWVVRVhHaHBTVlI3Ujl1cENNbkdvS1R0U1FpV3l2MnY5R21XRVZoOVhoZWtZTWEyUXByUU4zbE5EZw?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 03:01:40 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Laba Bank Mandiri (BMRI) Bisa Tembus Rp 60 T, Muncul Hitungan Sahamnya",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZPVVRfQi1PMkpjQlFBTDNfNzlmMk1iN2xuYnlyZEpvWFd1d0ZETk1MQWJHZHZzbmdNeW1Yd290b1g2MkhsaXhvd0MwRXJLQVhKeW4wOXQ2bE9nTV9Tb1Z6N1RBMHU2dkRjbjh1eUZqZTdISG9WWGd4WTRqMnVTT3lkZ1F4Z25fRnRNcHFERnJObmVpSGoxM2gtOWFUcHBLYXBJ?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 08:01:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "laba"
+      ]
+    },
+    {
+      "title": "Bank Mandiri Bagi Dividen Interim Kedua Tahun Buku 2026 Sekitar Rp12 Triliun",
+      "source": "pasardana.id",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVc3RV9lZC1ONlY4Ynl2RDA4VFZUTUxFU0k4Y0NUVklmdngtUm0xM3MtYlRQXzc5V2xlN3lNU09OWHh5c0VtRmV4LVp2V2JlbFZxbXI1cHJoTHNYYkhSU0RNVVllTDNpTW9lRGpnSGNxS1hFTUtnVG1rTG5lc0tnRi1id0twZU04YUVTa1dnMkNwbUFVaG9QWHc1b25xMjBYdXdIaUpPU0NFTnRwa2FHbnQwaw?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 06:02:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -42,35 +74,6 @@
       "keywords": [
         "dividen"
       ]
-    },
-    {
-      "title": "Bank Mandiri Bagi Dividen Interim Kedua Tahun Buku 2026 Sekitar Rp12 Triliun",
-      "source": "pasardana.id",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUZoQWZEVDNzanpkZ0E4NVo2WTBBZWpkS2VaTlFxNXJBUm5ERF9icWJhUjRxX3Jic2I4Wlg4bXYwMXEtRjV0VFJvcVQtaFhpUkJQYUZhV2VMaXRyU0Q5WXhqYXZtMzZPdXdhZUVxTDhvaUNsZ2pvdXNIYjFZT0FSLWVXR3dDU01jSXAyaF82cFJ4OW11MGhEUV9JMktZN2JqYmhJQ2tSQnNUdU9uYXl2UXpBUQ?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 06:02:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Bos Bank Mandiri Tambah Kepemilikan 302.200 Saham BMRI",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1seTFGZVJHQkdLd0NBUWhXdVJSWjh5ZndmRDg1ZTMxakRCRkw3cWVVRVhHaHBTVlI3Ujl1cENNbkdvS1R0U1FpV3l2MnY5R21XRVZoOVhoZWtZTWEyUXByUU4zbE5EZw?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 03:01:40 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Bank Mandiri Raih Rating ESG AAA dari MSCI, Ini Dampaknya ke Pendanaan dan Saham BMRI",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUk4zWEZOMGNZTm4yeXZTaTY5bmt2dDMxWGV2aHdYWElPR1pWRUZtQVpoS1Z5S1JldWlsWVE1ekphX3JnbVo4MEdqNnJ5WUVrUHRjYS1rX3RhaWJwbWZJZVlnbGtCdjNPQkR1Y2t0bXVQSjJ2Qzl5Z2t1cWFUSU9ISnpDdHNNYW52b2oxTldKS2JHVlVURE8wYy1WaklGOHIxaVNJNDZyOW8telRseTdtbTI3NkZZcTE3eUE?oc=5",
-      "pub_date": "Sun, 20 Dec 2026 04:00:16 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     }
   ]
 }

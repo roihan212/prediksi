@@ -1,11 +1,11 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.25,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.08,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 3,
-    "negatif": 0,
+    "positif": 2,
+    "negatif": 1,
     "netral": 3,
     "total_news": 6
   },
@@ -22,18 +22,30 @@
       ]
     },
     {
-      "title": "Ditinggal Domestik tapi Diborong Asing Rp 2,17 Triliun, Saatnya Akumulasi Saham BBCA?",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYi1nLU5YMHVPTHBkd29hZVZaTHpfT3dsMk44MlJ3d25GQXZPTG5iU25MMVNURWp2U3E3SFNTbGFNejRRNFRZeWlxM2hYb3B0T1NkQVg0eHBHZ3g4clUzY2VQMGZtVXZhdkdIRXZSUllOTVJ6Ui13U2sta3J3Q2hHWVlFZnpEYTJZWGpnR2U4RmFDUUEtVmpmbzA0S2s2VGdkYXdqM2NnZDZLaXV2NnZwVl9PajhWY2c?oc=5",
-      "pub_date": "Thu, 17 Dec 2026 00:11:14 GMT",
+      "title": "Asing Net Buy BBCA dan ARTO Sesi I (22/12), Net Sell BBRI, BBNI, BRIS, dan BMRI",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aWWRPdXB2VEgxeF84bktCNi1ZSjNUMWlqNzZyUHBYendJeWE1bmxORGhwYWtUN2ZJZkx0eXQ2dkI0cVZiSWg4aFJTdW1OLUFRdkw3aDFTVU9rcXJXX2RGc2ZlSWx2Zw?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 06:22:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "buy",
+        "sell"
+      ]
+    },
+    {
+      "title": "Modal Asing Masuk Lagi ke Saham BBCA",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mb2xVNG5MUVFERGlyMDFfdEtvalotSFZQc3NuNThyRVp4cHlmWFJmc2dIQVhtNlo0eWlyTVBHY2lzaDJ0M096X21FbWl1U3dZQkJ1QXdVbC1qVzFZYzBvbFZuQnRPenllUWtJa3EwUXJ1aGd0RTNTcW5B?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 06:01:24 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
       "title": "Ditinggal Domestik tapi Diborong Asing Rp 2,17 Triliun, Saatnya Akumulasi Saham BBCA?",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GM2JUYjJZeFpZS1lhTU9meW5mOS1hODVqWWdpck9mTDN5Nk1uckJTdkZEd3JnZEViVWtuaU9XdmdzcDV0R3E2cVg3aE5uczNmd0RCdmU2YnItLUhWYWJoRFVNa1ZsUQ?oc=5",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYi1nLU5YMHVPTHBkd29hZVZaTHpfT3dsMk44MlJ3d25GQXZPTG5iU25MMVNURWp2U3E3SFNTbGFNejRRNFRZeWlxM2hYb3B0T1NkQVg0eHBHZ3g4clUzY2VQMGZtVXZhdkdIRXZSUllOTVJ6Ui13U2sta3J3Q2hHWVlFZnpEYTJZWGpnR2U4RmFDUUEtVmpmbzA0S2s2VGdkYXdqM2NnZDZLaXV2NnZwVl9PajhWY2c?oc=5",
       "pub_date": "Thu, 17 Dec 2026 00:11:14 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
@@ -51,23 +63,14 @@
       ]
     },
     {
-      "title": "Saham BBCA dalam Pusaran Aksi Besar",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqb2tiaXBhMmRseXlQaEVmc0hxbW15SW96eG1SdGJlcEhLMVdmdGMtNzVHakgxV2tORVpiSmwybWJHLXE4anhLa0ZXX0hheEx3QXJ5WklUc0w1LU5VWXFqSWplX2p3U0dRR3JRSDhpaE1wd2JObjA4SQ?oc=5",
-      "pub_date": "Sun, 20 Dec 2026 05:16:56 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Bank Central Asia (BBCA) Tebar Dividen Interim Rp4,31 Triliun",
-      "source": "BCA Sekuritas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHN2WWdjc1pfX0lUZkN3VWlfOWg4RnVrVWdHb2FmLXkyR0xSaFcwRmd2TEplbHRpa3d0ek9LWmY2WEk0aFIwVTFPZGpPVE1IeVlhWWxSMkNoZmJ6Q1E4c1NVb2lvMnhHcjR6c1NrT0g3YW1DOXVFenJpd0ctbW9PX2ZYMnZCRWFUTDJTakI0VEtFaUpXUGNaTlkxZVl5N1dBY3liMDFNR2NnUDJuNXhrR0RsQQ?oc=5",
-      "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "title": "IHSG Tergelincir 0,52% Siang Ini, Saham Bank Jadi Beban",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNlZOZHV4Ynl6cUhEXzJ5QTVvNlN0OW5BQ2dxemI5cG1wam1hbVNjbERUWV9TZzQ3WVgwbVBiQXFkcVVacEs2QUVHcUZkekJEZUVwYlZXdExtY2FNWGFJazQ2NWtSOVM4WS1mcGhPOVlzak0wUGEzYldwVU1paXFSOS1mVHdoQXQyd05rUnk5el8zdHhhd1VnOWNCT1kwWGxZYVJxZjF5U3A?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 05:24:24 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "dividen"
+        "beban"
       ]
     }
   ]

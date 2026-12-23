@@ -1,36 +1,44 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.5,
+  "sentiment_score": 0.33,
   "status_color": "green",
   "distribution": {
-    "positif": 5,
+    "positif": 4,
     "negatif": 0,
-    "netral": 1,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Dirut Bank Mandiri (BMRI) Borong 302.200 Saham Senilai Rp1,18 Miliar",
+      "title": "Dividen Saham Bank Mandiri (BMRI) 2026: Jadwal Cum Date, Besaran & Dividend Yield",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUkyYjhJOWRNTERDMy1WcHFLSEhITlB0c2VqNF9MMFlKVlhjX3N0OHBLVXFlX1g3c1AydlpKdFZjX0tWS0o4VjVZTW5MMUdaQ09iOWxqaGFzUVViLTFyZWo5UUs5LUtnVGl6eWJJLWdQY2h5UUItMVBpX28tZ3lBWk9hZ2tmZTV3U0ViR1BCYy1KamdkcHR3VVNkX3VWUHpTY3c?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 02:42:39 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2RYTVFPOVpGeUQ0Q3VNYWFpbW9BOXM1X3NhbmlaYzFwa1dHMFp0aUVGN2pBQkpQZnBGbU5EMTBmREg0Njd2VTNkTzJSU083Q3NBUmpoeWFxVE84dVpKa1dwN1MwQ3NnaTV6QTU0RmpWQmJCeVVtWVVoelp5VXNlUWJzX29YdWZFcHNoY1lNMm0?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 07:56:09 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "borong"
+        "dividen"
       ]
     },
     {
-      "title": "Laba Bank Mandiri (BMRI) Tumbuh 15,83% hingga November 2026, Ini Prospek Tahun Depan",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHJ5NXNpNVRiZExkUWVaSUNKbWZfaDVMMXF5Q0lpZTNSVjdrQ19HbWgzdGpYcGxBR3lvQ2xCMmhHcFhSYXB3aXRRVDJVZC1Fc0pyM3F6VmlacVBrTTYwVTRxbG1YUjBrQkpFZDBBdkJRTE56a1d2eVNPbmRZTUVIY24zMlhsakhoZzZrNFlpUlZVaHZvT0ltazZsejdya09CMFNfNjE3NlU5WWtLMm5NZDhWVS1zQdIBrgFBVV95cUxNOUM3bGdOaTkzUU14SE5xVTd1a3ZmN0NmY0NqZDJoSm1XYXFpTUZHb2k3Nk9CbXgyZjN0REc5ZUZ5LXRIQjJzcDExLUQ0TlpGWlpyVldXalVLMHJWeFgzbExtN3VodWZUUUx0V0Mxa3hkMjhNeEwzczJ0aDFSR3lnbm9MLTVMUzczaFg2MG0yVTlBUnZSYTJyeE1fOGEtT3NST29xUUxjbWViN2JOTXc?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 08:22:24 GMT",
-      "sentiment_score": 1.0,
+      "title": "Bank Mandiri Raih Rating ESG AAA dari MSCI, Ini Dampaknya ke Pendanaan dan Saham BMRI",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUk4zWEZOMGNZTm4yeXZTaTY5bmt2dDMxWGV2aHdYWElPR1pWRUZtQVpoS1Z5S1JldWlsWVE1ekphX3JnbVo4MEdqNnJ5WUVrUHRjYS1rX3RhaWJwbWZJZVlnbGtCdjNPQkR1Y2t0bXVQSjJ2Qzl5Z2t1cWFUSU9ISnpDdHNNYW52b2oxTldKS2JHVlVURE8wYy1WaklGOHIxaVNJNDZyOW8telRseTdtbTI3NkZZcTE3eUE?oc=5",
+      "pub_date": "Sun, 20 Dec 2026 04:00:16 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Bank Mandiri Tebar Dividen Interim Kedua Rp12 Triliun, Totalnya Tembus Rp18,2 Triliun",
+      "source": "The Asian Post",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdDBuY2RGdUt2SFhLVHUzVkpPRW9pX0Q1Y3hCOGZ6eldMSndZMFJUOGdKbks5OGwyblJNaGI3RGVXbW0tdExRMEtYMDd0QmZqb0cwTUpWSnJacnp1UjltdkctMURpWHl3OGNCcVptYl96clNYUGF6dy1sWmhaWXROcnR3VENCQzFmNkkyZDV5UDI0eDBTUGU0WUpJeVhkV2FVbm54YW55N2E?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 07:18:23 GMT",
+      "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "laba",
-        "tumbuh"
+        "dividen"
       ]
     },
     {
@@ -41,17 +49,6 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
-    },
-    {
-      "title": "Laba Bank Mandiri (BMRI) Bisa Tembus Rp 60 T, Muncul Hitungan Sahamnya",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnZPVVRfQi1PMkpjQlFBTDNfNzlmMk1iN2xuYnlyZEpvWFd1d0ZETk1MQWJHZHZzbmdNeW1Yd290b1g2MkhsaXhvd0MwRXJLQVhKeW4wOXQ2bE9nTV9Tb1Z6N1RBMHU2dkRjbjh1eUZqZTdISG9WWGd4WTRqMnVTT3lkZ1F4Z25fRnRNcHFERnJObmVpSGoxM2gtOWFUcHBLYXBJ?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 08:01:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "laba"
-      ]
     },
     {
       "title": "Bank Mandiri Bagi Dividen Interim Kedua Tahun Buku 2026 Sekitar Rp12 Triliun",

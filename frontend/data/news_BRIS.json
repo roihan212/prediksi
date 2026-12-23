@@ -1,12 +1,12 @@
 {
   "ticker": "BRIS",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.17,
+  "status_color": "green",
   "distribution": {
-    "positif": 0,
+    "positif": 1,
     "negatif": 0,
-    "netral": 6,
+    "netral": 5,
     "total_news": 6
   },
   "articles": [
@@ -20,27 +20,6 @@
       "keywords": []
     },
     {
-      "title": "Memahami Penghapusan BRIS dari Indeks Saham Syariah",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThELWJYTkJBbUlsbGJsSVhHdkFpTVhGQTBXZ3JMNVpuY215X2pPOHhMeGloUnhYZTVqM0o5cDhjZUcyVjJ4TUNVVVpGM0VNd3VGbC1EWGdUQ2V0anRtU2VyOUxVTWZZOUIzaHpVZEMxRk9zd2lTVmEtbk0tcEJuTFQ0MUluXzdJS09iSnoxcmNhUEpndVZLMFE2YjdOMURPV3BNWUpKNGtuckJJWDZtU0Jn?oc=5",
-      "pub_date": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Asing Net Buy BBCA dan ARTO Sesi I (22/12), Net Sell BBRI, BBNI, BRIS, dan BMRI",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONHJ3N2NVMGpGR1dJeDZ4XzJkT1JVd0lKQUpTb0l4blRDSURCVEh6MDh4LXZNMUlGbktOOUx0VUxmN0NyeHJHZk5LMndNZkNFZ0VITG96bHFtZktMSHExRk5jdEpkdEpPQ3VBaUxNcU1ZWnBjcktxX1ZDa2hwOEV6a05jeFBBcG0yeHdqZXNRRFJTUmxlNlFLZS1FNXlsdU5LUHdOa0RnZDFqVGPSAaQBQVVfeXFMTzVneGFhSjVPRHlUc1U4ejhXbWVxQ2FqS0N2NGdmQUNUTzI1NnloRFBBOXYyaVpTS3pFeklkak96SFBWb3VFRHRYQnFQRFVzaHEtQW1uVmV1YWx4NXE3czRTQ2JXUVN6dUwxRl9WZlh6bU1iaWhWaEtRVG1rUzVoczJObVNxdG0xY3ZIXzlmTGZpTWM0UHVncVpCekdXWm5RWThZVlo?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 06:22:49 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "buy",
-        "sell"
-      ]
-    },
-    {
       "title": "BEI Keluarkan BRIS dari Lima Indeks Saham Syariah",
       "source": "Emitennews.com",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkwwZkJKMXo2TTc3NkNwZU14d0locjV4NmJTd29YTUdway0zVUlfTUtuWmZYNG9EQzdOWFN1WmxHdUc5bjdhamNhY0dDemdyYmgteXdTSkpBLUNBWlZVeGo2Y2o2UzJ5c0c2VTY0Y3Z4ZTViMlE1a0twS3dpSTZFR2IwSQ?oc=5",
@@ -50,19 +29,40 @@
       "keywords": []
     },
     {
-      "title": "BSI (BRIS) Rancang Rights Issue, Bidik Free Float 20,8%",
-      "source": "Bisnis.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVJ1ZFRuWkt2LXRiLTh5bU51aVBZMGNveUt5Q1BaSDdVdm4wcF9OMnlQQU40ZlZlUncxMEtVTGpqVllDSUpGZGpic3hDSU5xeW91NkM2alZ2OG5DRVVEcDVuZ2FPV0RzeE9vTFBHdFFpbzVhcjBVekNMVnFRTFMwbTVLOGo3aGVyV2R0UHNBeHM3aU5ZMjU1cGszS0lUb0Z5RGhZN0xqaw?oc=5",
+      "title": "BEI Ungkap Alasan Saham BSI (BRIS) Tak Masuk Indeks Saham Syariah",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1kzQ0JPV2J0RFJ2anJXYkIySURjTmFOdjgtWVJ2X0pOR3NkTnpaYXBIa1lxNERXRTFmS3dEOUNQR1I5UzRCanV5SHd4RVg3LV84dk1FV0NNbE4tUkgxcWJXaEVlMTgyS2tnbVJvQXFNQXZzS0R5QmMyZkFheTBnbW9yRlJBLTJVWEpxdEtKWkRJMk1YdUFpRDYzNU0xQ0doVkFmSVZOWDJRX0k2d3M4dUFwNzg5ZTJNVkZ2dGdpOWJRQl96Q3fSAcsBQVVfeXFMUG4zNTZaZHVqM1RGSUF5Qnk1QVBaZ3N6RXlsOFJIUEFSeUw3b3JaZDZRN1YwOUxzRm1taEZvdDh2LVZoTDk5RUp4RTFCcDZWQ3lGZE9Tb1FKcXhPSjRLTjV0bmd6ajJkX19LYTZKeVgxTnRPWlJWS1E0MHNPNjRHbmZYQUVjUXNvMWctZGFUZkZWN280SlZGWHUwUVFpVy1HMnVQRUxXeDI1N0tXeUdMdThybWx6YWdvZmxiMktsT3R1RDRZNlFheGs4OUE?oc=5",
       "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Ramai Rumor BSI, Bank Tak Syariah Indonesia, Benarkah Sudah Tak Sesuai Prinsip Syariah? - Kabar Baitullah",
-      "source": "Kabar Baitullah",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFlqZ3YxZHhabThWQW5KODhVY3RNVTh4eXF2Z2t1WC1WaEthWC1OMDZlLWx5VUw3cWszMzdaUEx6YTNpV3BmVkRzc25MeEk0TGRDRlBhOGExbGZJOGY4TVZIUXRndW5ucUxKLUlmd2NTXzZCZ3ROazdNaUNQYUFzWUtPemRVcW0tQVFVX2RuaGt4S1E2eGplWVpCVHVVQVMtcDdkMnJ1aTVCYXZFc0JSQVE5TWRwS29PZ0dVZTdnT0tqUHdaTWE2SFVaZUNROTZNSkRYcnZGUDBQVjhU0gHiAUFVX3lxTFBJanlsVTUwaXRNZTIxendjY2NlQ3NXU0ZiTlAzQ2FIOVZMWUNNUW1EWnlJRUhTa3ZBTENqajE0NFBjN2U3cWFCdVcxMVJRYTFTYVNoQXd3cmhLeFhVX1hFWm4xSzF5RUh5ZkQ3bUpCSnh1YmZvYnJjNmZhR0prc3UzTndpUUFURG4zMjVfM3ZvU3dTNEVnWENiNEx1MXRnLWJVNnF4QlpsUWV5c1pnNjFsb21FMjVvWWtRMFIxbU5CeWVBTVRtdXBteGw4aUxWcmgwZWZpbm41bkEzNS1CVnd3elE?oc=5",
-      "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "title": "Diburu Investor Asing Jelang Rights Issue, Begini Proyeksi Saham Bank BSI (BRIS)",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVlYeUV1X1JObVktVDVqeXF1TWZYLTFRMW5PUXYtc2xiUnVVdUNaSk5JQ0t0YzVCYTlEWTdZNGNGNzJBMFNYZnJQTXhvUE5jUUJybHZKNDlFMHpmbnJsMGo5OUpFLWJaVmtOcEdsREo5bVgyeFJfTFlEbTBJMmc1SVJ2eG8wcl85WWU1dlhRRlJwNlYtMkRRa21OMUl1YTF3ZXhXSWlpNkxhRFFoeWN0ag?oc=5",
+      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Laba BRIS Naik 10%, Rekomendasi Buy Target Harga Rp2.450",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmtFNFJUSzMtOEl2WE9NVFpHSVFabmpueHNRLVQtajlvS2RWendSS1ctaFV0TFBoaXdORkVVdmk1eEhqRXlHcGJOMzJVLVNoTTFYWGJ5Q1h1czh5a1hxMzFHcFVJQlk3elJsTGZBcWhJR1NNTDZyS25vNHhBc0VKNlFPdVZxWVlUQlJaRjNzbXduYVA2NWplRnJGSFZZVWRzeTVz?oc=5",
+      "pub_date": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 1.0,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "laba",
+        "buy"
+      ]
+    },
+    {
+      "title": "BSI (BRIS) Rancang Rights Issue, Bidik Free Float 20,8%",
+      "source": "Bisnis.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVJ1ZFRuWkt2LXRiLTh5bU51aVBZMGNveUt5Q1BaSDdVdm4wcF9OMnlQQU40ZlZlUncxMEtVTGpqVllDSUpGZGpic3hDSU5xeW91NkM2alZ2OG5DRVVEcDVuZ2FPV0RzeE9vTFBHdFFpbzVhcjBVekNMVnFRTFMwbTVLOGo3aGVyV2R0UHNBeHM3aU5ZMjU1cGszS0lUb0Z5RGhZN0xqaw?oc=5",
+      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

@@ -1,72 +1,69 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.17,
+  "status_color": "green",
   "distribution": {
-    "positif": 1,
-    "negatif": 1,
+    "positif": 2,
+    "negatif": 0,
     "netral": 4,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "IHSG Tergelincir 0,52% Siang Ini, Saham Bank Jadi Beban",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNlZOZHV4Ynl6cUhEXzJ5QTVvNlN0OW5BQ2dxemI5cG1wam1hbVNjbERUWV9TZzQ3WVgwbVBiQXFkcVVacEs2QUVHcUZkekJEZUVwYlZXdExtY2FNWGFJazQ2NWtSOVM4WS1mcGhPOVlzak0wUGEzYldwVU1paXFSOS1mVHdoQXQyd05rUnk5el8zdHhhd1VnOWNCT1kwWGxZYVJxZjF5U3A?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 05:24:24 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "beban"
-      ]
-    },
-    {
-      "title": "Asing Net Buy BBCA dan ARTO Sesi I (22/12), Net Sell BBRI, BBNI, BRIS, dan BMRI",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONHJ3N2NVMGpGR1dJeDZ4XzJkT1JVd0lKQUpTb0l4blRDSURCVEh6MDh4LXZNMUlGbktOOUx0VUxmN0NyeHJHZk5LMndNZkNFZ0VITG96bHFtZktMSHExRk5jdEpkdEpPQ3VBaUxNcU1ZWnBjcktxX1ZDa2hwOEV6a05jeFBBcG0yeHdqZXNRRFJTUmxlNlFLZS1FNXlsdU5LUHdOa0RnZDFqVGPSAaQBQVVfeXFMTzVneGFhSjVPRHlUc1U4ejhXbWVxQ2FqS0N2NGdmQUNUTzI1NnloRFBBOXYyaVpTS3pFeklkak96SFBWb3VFRHRYQnFQRFVzaHEtQW1uVmV1YWx4NXE3czRTQ2JXUVN6dUwxRl9WZlh6bU1iaWhWaEtRVG1rUzVoczJObVNxdG0xY3ZIXzlmTGZpTWM0UHVncVpCekdXWm5RWThZVlo?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 06:22:49 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "buy",
-        "sell"
-      ]
-    },
-    {
-      "title": "Asing Kompak Lego Empat Saham Bank Besar di Sesi I Kamis (17/12), BBRI Paling Banyak",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KdTBiME1qUi1qOTA2TTlJQ1JBT1pxai1tSk5FZmV3eEV5a25UbEM3aXp5Y3VFUDZ4YjNYcy1sVDUwWVZtYWRWbDBaQ2FZb3R0RkhjREJIUEhPTFFJaUpUdmU4Y2pNdw?oc=5",
-      "pub_date": "Thu, 17 Dec 2026 06:07:23 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Dana Asing Keluar Rp238 M di Awal Pekan, Asing Lepas 10 Saham Ini",
+      "title": "Video: BNI Caplok 67% Saham BRI Danareksa Sekuritas",
       "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWRFaURwUXh0QktDWi1MVnh0bG5yTlJ4OThhWjh1QWw3VXc4WDF5Q25XMEJfVEpyR2V3TDdpWmJkTTlCRks0Z1Z0NVVURnRDZ202MW1STXlHVDBnRWJoZEYzU1dEM2F1UThVWWZHWF9OczczcF9HRDdSQ3lqQ0d4SjJ4eDd1SjlzYlpITHdYbGZqdnpBWWtEQ0NFLWdkWUlFcUxRbFB5N1RFM2VfUUp4VEtVNGV2eVZzbUJ1Qk1OVmVmcmhO0gHKAUFVX3lxTE5RV1pGUXVVVWIzcGNuMGZYNzB2bnZNdWJlX29pRlo5bjRndzhwLXNJS09jSzAtVERQa2k3a1pDZWdOLUo5VlVJSUE1MnFRTGR6MmxtMUZtX09DR0tNVkxYdmxOZmFRZnVZM3lwSlotSHVzbDk4WllNa2FhSUN6Z25GZE5lbHhKMHU4cDhZWjF2dTRDNWd6TW1ZUGZYX0JydjU1aWVZTUdXZnZuemp0ZDNCMmVSUmpaOUl5eUcyYjQtNzg2RUwtVV9QNlE?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 00:10:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0RpR3h5di1MVVB6RG9UTWszcENNVUhqbXhERElaWTVEbF8tMlF2TXU0RExLUVVBUEdKZUFTVnFReXRmeVFlc2xRQjdmcEwwRHRaMVd1Ti1LWjlLcF9rcF9ndVZtUVZQYWZYOVhVZWpSN0xkZUhxY182QnhJcFZQclBScXBNR0haZldzYmJTLThSRGhWLTJLVG4zdmU2QzNkM1BJOGN6NVpvR0Nn?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 10:10:40 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Dividen Bank Negara Indonesia (BBNI)",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OenNWSks2eVp0aW1QdGlhdFdWZVl1VGp0ZC1vTmV2QXAza1dkdFVLOWRCWU5HTkJoeHB6aHphOUhUWG1pSWVhUjlIY285dTVUNC04RTB6VmZ2amo5S0pLWWNBVDljVWtnckRwNmh4M1g2a1BDcFVn?oc=5",
-      "pub_date": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "title": "Saham Big Banks Masih Dibayangi Aksi Jual Asing Jelang Natal",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdfVUl6R3lha2daS3B6VEtRYW5zVHpGMFJkcnZ0V08xZkI1bVZ0SFpRZHBIRUdHZkRyOW16RUpSUTBzQWVhWEdpVmlEX0oxVnpDWVZEbnMyeG02Q0lPM1RyYTBRaEpZa2lXbmhXRlBFWjVWMWx4eVY5N3ZwaU9Fak9VN2tXbHlZVHBLR3RESGFGdHl0bzgzSjZ0Y9IBlAFBVV95cUxOZW5qVXF6aXJ4UkotM1I5M3haUnU1Sm9QZ1RJemVYZFg5RmpCQ2d2MDNHVjlUb0dWSUxkcEl0ZDU3aDdZOG1SMzc5Z1E4c0hwMTgtWllJLWRxZUVpMFhiU0VOVFh0T1Zaa05HcVhTMDB1LXVfSmJwOC1jS19QQzRaTzR4Ym9vQTZ5Uk96VkdkbF9LUXdk?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 07:28:43 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BBNI ambil alih 67% saham BRIDS, siapkan dana Rp770,5 miliar",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFFkUDY3aEpuT1EwNDk3bElseXNyMUlNRnNIZE81LW9ROGlMUVpscWV1aVJFS0p1Rm93T2JtUmdseUUydk5rSjZLSEJRVWthbzhHUzZxcWY2dWZZLWZhTXNyZlNJbnBMUmt2X2dRYnh4VmU5NU1memFYUGNHNTZiZlI2TTVDZDhXVER6TGJVVnNaNUU0QzZSWktZTDdTQWNGMEplaQ?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 05:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BNI Akuisisi 67% Saham BRIDS dari BRI Senilai Rp770,5 Miliar - Bisnis.com",
+      "source": "Bisnis.com - Market",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEFOSWI5a3RIVkxiY1hHWW5ienJEWEQ2VEdHbWtxc3BLbHhkMGUyS3IyNWs4QkRRQ09sTkJZTkJmZW5abElMcEVOdzJPMGFNZDQ2UzRQN0dQTlFFRHJPbE5Dakg5MVNKOHZlZkJia282N241UGJ1ZzFkaGx0UThCdmVoZ0I2SzlhNVd0bkswMlBIV2ZQWHlkSTlDVXNQWmdvWWYwQm5majZ6RzE5MU1Z?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 23:43:14 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "dividen"
+        "akuisisi"
       ]
     },
     {
-      "title": "Asing buang saham bank di sesi I usai BI Rate naik 25 bps",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTEJTbGVJM2dkbjZKNmN4Q0trbXRmRFlhbnRVYlBwVDVRM2V1Q0s2UEZNUkZMMVZhZ3pGbDV4VS1CV00tbmJjb0xTYi15bkVLbzhtaUtBM1RnVVpnVHBhTUhqNjF2c20wMlpKTEp6QTdGUDBaWGdBdXFCSGlnRXhoU3NJYm5ZdG8yRWhGVUxDMDJCYW1RXzJKMVVGSDhOM2dKNGhr?oc=5",
-      "pub_date": "Thu, 17 Dec 2026 06:10:00 GMT",
+      "title": "BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Ini Alasannya",
+      "source": "Liputan6.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbF9uZmNONnVjTTV0eVRjUzVHWTZhWm4wOXlXb1dhNTdZcjgzOThUWk5XTjlpTDItZWszUm9WTWx1V0h0TWx3TFA5dGpxcklHOFB5ZTA3X195YXpoQ0FvZkR6Q0dxeUZEcXBVRXl5d2N5M2ViV2FYMnNsNUw5XzJVakFVZHhJaFhFRGZNTnZ2QU1UaVphdTlwUU1fR3AtbUsxU2VNNDQtMNIBnAFBVV95cUxPbWpReUFNaHBWMy1GRjA0WWoxMFJVWlRRYVA0U2diU2NnWXlFdFVmV2VtTmNxclZKWFFoQV9veHFTb0RRdi04YVpGYVdubVZXR2tVUGZRLWhzTzdxd2oyclJoV3ZPc0FCV0hDNF9XVVFFZklGbDlxczk2MFUwb0VnaW5ENVV2OTE4VV9lY05GUHlHVkUyQTBBRy1PR28?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 11:30:37 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "akuisisi"
+      ]
+    },
+    {
+      "title": "BNI Beli 67% Saham BRI Danareksa Sekuritas Senilai Rp770,5 Miliar",
+      "source": "Digivestasi",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1PbnhIQUpsWi1vby02Ylp6ejVhV2x6V25XY2x2UFNta3ZSTHBwckFONG80Qjc4R3J1ekRpSTlnRVhwN3VyUFgzLUI2cy1VWkdZS2thdlk0aE0zbjBuUWd4LTNzaWJkQVZtb1dQYjVWb1J3M2JFcDBmOVhjeEZXelF0RUtBRFJhWVctcTlFN3NWcVJtOENYS2dfS1JiQnJtOE5VSjdoMVhKVGJfR0pfYkxXcVFmdE1GbFE?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 07:03:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

@@ -1,31 +1,20 @@
 {
   "ticker": "BBRI",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.08,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.33,
+  "status_color": "green",
   "distribution": {
-    "positif": 3,
-    "negatif": 2,
-    "netral": 1,
+    "positif": 4,
+    "negatif": 0,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Saham BBRI Dilepas Asing Rp175,45 Miliar, Net Sell Terbesar pada 21 Desember 2026",
+      "title": "Dividen BBRI 2026: Jadwal Cum Date, Besaran & Dividend Yield",
       "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTWxydW4xSEdqN2dLM0EybV9xLXNzVndta2FGUG4wMjRLY2t3bVdRenltekV6bHQ2NUUwZnF2eEppZWVUY21MUTIwXzZPVk5kdnJtSFRRdmxCc1g4NUpjc05TUFpKLWIxdGt2OGJsYk9vUjdWbWpaSFpPNjZmWDBiUUtn?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 02:38:46 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "sell"
-      ]
-    },
-    {
-      "title": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdOand1UmZobXdpVkQ1OGU3Y3FVMklIcjVXN2JmbUJmcFo5bzBGT3Jqc1F3VG5HN1JuNi1yR0tZazNidHdJc0F0d2EzZHp5QmpyaTdvbldyUEdwX1Jua3BmLXJPT0UzYmxBMzVQR3JJVjhMbG5Mb1U1S1dfRml4Z1dDMVVpVGxNWnFmbkVXaFBYYTZBZUJNbjZIdk1LN3FqVHV3MWt3alpOdnlx?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 05:28:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmRCOE83WTFoRkExRnRLcUVxTHFoLVg1VFJEV2ItbU1tOGVjNDZ1cVJrY2xkSm1zQlAzMllZa0taUmNjaVRPSm01ZXRJTWlwbXFkZnZkb0psNHFObnRUYmlWb3JTOHptSXFXRzdBOW5TT1F0YmJMTG5KdFN4RHlPVFhDMVdrV1RZRmZGSmh5Q0o?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 07:56:10 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -33,48 +22,54 @@
       ]
     },
     {
-      "title": "BRI (BBRI) Bagi Dividen Interim Rp140 Per Saham, Cek Jadwalnya",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3F2NlE1SVBRbzlrYml2MGVOOE5Qc3BxXzZOQUF2ejJLTTBSbDM3YW5DRng1RzlINDZrUmZRRklOZVVxS1FyZDVhWi1Yc015TVZtTUU5a3R4cXlYOGplemZwaFV0dXpjSlBZUmN2WkFEVmlWUXZHeWZzTUU1UFdncTl0MldwYm02WG9HWjYyV0xFT1JuYU1KT3hremNhWEZROF9CbVhGMXFDVUEydkpCcGhGRGF2UGlUdFNacUpWLVTSAcYBQVVfeXFMTVBDLXVjRHlJcjNHMzRVSHhLMXE0Z0JXN2ZvWW9vS2tNRUllYjVyYS1ob0t5V1hmaGdnXzVSM0xHVjBfUjFrMnJSZXNVQUpyNkZnQnY1MnBoM1Zyc1hMMmZYeEpzUjZ6MWV2SXBjZkFjUktaUy1hNTF2TEVLeHB0aWhLdEd4bnNLbzJVUUJJM003NUpJU3NSd2N2SlRpWlRQV25BTFd6aERYOThkWDNMOTVJYTdWdmtwcFg4NnJWOEd0bUVWUDh3?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 05:10:54 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Rupiah melemah ke Rp18.446, IHSG terseret saham bank hingga tambang",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcFFNY1RhVDhFTnNadFF1b25BMFFWZHV3clREZXR6UHdPYXNsaWE4WjFkWE5iRDFRaDNwRjRhMHBYdXV1b0F4RDlWV082aVdZUzlmeXctalpKZVNyY3BFZnI1Znh4UHI5a0NRTDAtenVuQXJFN2paX29jeEdxckhJYTlpRVZmTng4QV9zTDljRlM3c0EzOEd1eFZJQXFueFBrbURLYlp3ZFYwa1RnYW1r?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 10:12:23 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "melemah"
-      ]
-    },
-    {
-      "title": "BBRI & BMRI Bagikan Dividen Interim Total Rp 33,1 Triliun, Cum Date 30 Desember 2026",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcE9PNjZZeGhjWUxEeFFGeEZSUE9RR1FabjJSMXVQUXM4bWQyRWlFWHBjSEN0ODZxcnc1VGc3LXlpQmJudXQ4QTBOTkNEQW9yZlV2cWplNHg4Z0g3RWhzbzVDYmxGMVlmajdaUG5KQXg1UjdZYW9aclNmcjhhN1NScjRqVVMtbENBMTZrUjRacTVTV0FyTzZ3OHZkQ25YUnpTNlQ4TDBJOXVhMWZJTzVhdlFtTVU?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 23:19:31 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Asing Net Buy BBCA dan ARTO Sesi I (22/12), Net Sell BBRI, BBNI, BRIS, dan BMRI",
+      "title": "BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Total Nilai Rp 770,5 Miliar",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aWWRPdXB2VEgxeF84bktCNi1ZSjNUMWlqNzZyUHBYendJeWE1bmxORGhwYWtUN2ZJZkx0eXQ2dkI0cVZiSWg4aFJTdW1OLUFRdkw3aDFTVU9rcXJXX2RGc2ZlSWx2Zw?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 06:22:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1X2RWRjVuLV9BS3RObW5FcEp2bEtsbEhnZHV1OWFPdHVvd3FqbnRMaWtkZzVYdDBGdHVId2p6dDVBWm9fLUJpaGZmd2FuNVJHVW1tdGJyc0RhWlpzVjlVRmJNMnpuUQ?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 04:11:37 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "akuisisi"
+      ]
+    },
+    {
+      "title": "Naik 0,67%, Saham BBRI Topang IHSG Ditutup di Zona Hijau",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2dNNG5JR3pTSFcwcUZZRDRzaDZCSDdSeHRrbm1vWkl4MEZKNXJQLUtlbjE2MjRfTEZBQjJHc3ktRDFfR0huS3ZjODZUazBBWWFZMTVOQktVTWtyc0tFNkdSRm9uNEY4RENxd00xSVZVMkV4eTRYT25naFVoRy1TRGx2MFNEWnVEVkdlWVphbUZJZEFwdmlFc09xV0JlS000TkJCWHc2Mkl1dw?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 11:55:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "hijau"
+      ]
+    },
+    {
+      "title": "Nasib Baik BBRI setelah Ganti Tahun",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rN0ctYkNkbmZDOUZLRTRVZ2Z0Vm5NLXZnM1pCRWJiY2dwR1Q0bUpvckp2cWM0TUc3RVg4UE5TVG1RdjNxRlFxek1wWjhXQmxEZnZ1MmVFQWhsV2xqQ2R3UjNQUlRLOW5YbUZXVlhucEhZMnVydFFvQQ?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 07:36:18 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Streamlining BUMN, BNI Caplok 67% Saham Sekuritas Milik BRI Rp770 M",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXg2WFJGQ1VrUXZYNFJRYkNYR0pFZk9vSE5IM3VoVE5TYTVKeGZ5Z2JqTzNHY3R6Q1RMRld2emZyWTJuVDhYcXIzTFV6cjN2ZzI3a0RScDlyR1BzblNZUkd2QV9iTU9ROV9JQTJfOUVLX2JUd1pBd2QzcjVvYTNmQXJMWU1ldE13eEZRSDA5dTQxM0tZODRVYmRHZDlEVG40Wl9UY01MOGstM1c0NU1iSkJjRlZJdHliUFVibEVNTHVHcmtpMFHSAcsBQVVfeXFMUEpaNVpuOTRVUTNGVGFTNjZxOWcyNTlkRGlVcUVCX3FzeGNqNDF6MUdxRGJwWnZlTkc4aTlHcDJXVXV3aXZpQ05HM2ZFamtMSmQxWDRkTVo3V1VodDJBN2dXQVFjUGh2STNrRzVScjRxenZtRlBFbF9TMklBa0lKUEl4U0VUWTJjTm1vSDJTN29JYVhpSGM0SGJTd295dDRUYldGTURnVW1ENUNBU0o5ZkVraUZ5c1FaeGZQWTk2WUgtdWVRZ3ZKVlVkZFk?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 01:05:38 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Total Nilai Rp 770,5 Miliar",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZC1qTTY1OHpmbFRldHRnajJzQndXSll6YnVhU1hZYzJQcXljSWotdGNkbkhEU3c2d0NacGNkRkY1al9jcEc4ZkdLRXR0bTItM3VQWG9Cb3c0SWExWGpxTjNfcWtmNy00S1BuQi0zc1NsdGhnVExkSWpUai1PZk41WmVGTHVjT3o2eW4zWjdqSzhDVzZ0R2xabW45VzVHSFpSU01LUEVzSHM1R1XSAaQBQVVfeXFMTW1lUnhEQXFRRGtRTE9BbTlxTnp5TTIzdXloc0xJa3BoR21mbzBPTkc3YWJmYnlmTVRHRkhURS1pQWxLNzRNSDE1THpzTWJlay1xS1QyLTF0djQ4Q0JZNmVHYVdjRER4WjBMRDdxWXY1RGVYdXBXdEF6NmxBb3VYcVdnZmlPaXRsZjA2dGhiWnowY29jcHh2a1lCeENtSHMyR0FZN1E?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 04:11:37 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
       "keywords": [
-        "buy",
-        "sell"
+        "akuisisi"
       ]
     }
   ]

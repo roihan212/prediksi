@@ -11,10 +11,10 @@
   },
   "articles": [
     {
-      "title": "Video: BNI Caplok 67% Saham BRI Danareksa Sekuritas",
+      "title": "Streamlining BUMN, BNI Caplok 67% Saham Sekuritas Milik BRI Rp770 M",
       "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0RpR3h5di1MVVB6RG9UTWszcENNVUhqbXhERElaWTVEbF8tMlF2TXU0RExLUVVBUEdKZUFTVnFReXRmeVFlc2xRQjdmcEwwRHRaMVd1Ti1LWjlLcF9rcF9ndVZtUVZQYWZYOVhVZWpSN0xkZUhxY182QnhJcFZQclBScXBNR0haZldzYmJTLThSRGhWLTJLVG4zdmU2QzNkM1BJOGN6NVpvR0Nn?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 10:10:40 GMT",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXg2WFJGQ1VrUXZYNFJRYkNYR0pFZk9vSE5IM3VoVE5TYTVKeGZ5Z2JqTzNHY3R6Q1RMRld2emZyWTJuVDhYcXIzTFV6cjN2ZzI3a0RScDlyR1BzblNZUkd2QV9iTU9ROV9JQTJfOUVLX2JUd1pBd2QzcjVvYTNmQXJMWU1ldE13eEZRSDA5dTQxM0tZODRVYmRHZDlEVG40Wl9UY01MOGstM1c0NU1iSkJjRlZJdHliUFVibEVNTHVHcmtpMFHSAcsBQVVfeXFMUEpaNVpuOTRVUTNGVGFTNjZxOWcyNTlkRGlVcUVCX3FzeGNqNDF6MUdxRGJwWnZlTkc4aTlHcDJXVXV3aXZpQ05HM2ZFamtMSmQxWDRkTVo3V1VodDJBN2dXQVFjUGh2STNrRzVScjRxenZtRlBFbF9TMklBa0lKUEl4U0VUWTJjTm1vSDJTN29JYVhpSGM0SGJTd295dDRUYldGTURnVW1ENUNBU0o5ZkVraUZ5c1FaeGZQWTk2WUgtdWVRZ3ZKVlVkZFk?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 01:05:38 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -27,6 +27,26 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "BBRI Jual 67 Persen Saham BRIDS ke BBNI, Nilainya Capai Rp770,5 Miliar",
+      "source": "KabarBursa.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcE1iXzhQU1U4TlhBWVlaZUN5WExfTmZiR3N3ZEhTSi1MQ2h4TGc0QnJ5X29FRC1ja2J3RnVKTXdJZ2l2SFhOTFpQM0hkbTNUNDZJbnhZWHRVWHFaY1A0U2Y1cUs1aFRYenZhSjc2R2haN0s3RFJ1bVo4NVpYbkkyTko0cHVzbnBaYXJsWDV1OUVDNV8wQzhoWFo3VVByRXhJQzEzVm82NWgyWEVlSjZldQ?oc=5",
+      "pub_date": "Thu, 24 Dec 2026 09:06:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BNI Borong Saham BRI Danareksa Sekuritas, Intip Alasannya",
+      "source": "The Econopost",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXVTcjlPY1ZvWEsxTHA5ckhsaFVBVkRjQkhWTE53MGZDczFoc1lDbGYtSkxMakVONks0ZGxCazJaNjQyM0hUdUIzcVkzc2NaQWNkT1hCdFAyQlB6UktDRDZXV2t4MkQybVNKbi12NV9TOXZ4UDZSdGNpa0dTUmE5LThfcC0tbXVHNmJnemhQaw?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 23:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
     },
     {
       "title": "BBNI ambil alih 67% saham BRIDS, siapkan dana Rp770,5 miliar",
@@ -47,26 +67,6 @@
       "keywords": [
         "akuisisi"
       ]
-    },
-    {
-      "title": "BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Ini Alasannya",
-      "source": "Liputan6.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbF9uZmNONnVjTTV0eVRjUzVHWTZhWm4wOXlXb1dhNTdZcjgzOThUWk5XTjlpTDItZWszUm9WTWx1V0h0TWx3TFA5dGpxcklHOFB5ZTA3X195YXpoQ0FvZkR6Q0dxeUZEcXBVRXl5d2N5M2ViV2FYMnNsNUw5XzJVakFVZHhJaFhFRGZNTnZ2QU1UaVphdTlwUU1fR3AtbUsxU2VNNDQtMNIBnAFBVV95cUxPbWpReUFNaHBWMy1GRjA0WWoxMFJVWlRRYVA0U2diU2NnWXlFdFVmV2VtTmNxclZKWFFoQV9veHFTb0RRdi04YVpGYVdubVZXR2tVUGZRLWhzTzdxd2oyclJoV3ZPc0FCV0hDNF9XVVFFZklGbDlxczk2MFUwb0VnaW5ENVV2OTE4VV9lY05GUHlHVkUyQTBBRy1PR28?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 11:30:37 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "akuisisi"
-      ]
-    },
-    {
-      "title": "BNI Beli 67% Saham BRI Danareksa Sekuritas Senilai Rp770,5 Miliar",
-      "source": "Digivestasi",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1PbnhIQUpsWi1vby02Ylp6ejVhV2x6V25XY2x2UFNta3ZSTHBwckFONG80Qjc4R3J1ekRpSTlnRVhwN3VyUFgzLUI2cy1VWkdZS2thdlk0aE0zbjBuUWd4LTNzaWJkQVZtb1dQYjVWb1J3M2JFcDBmOVhjeEZXelF0RUtBRFJhWVctcTlFN3NWcVJtOENYS2dfS1JiQnJtOE5VSjdoMVhKVGJfR0pfYkxXcVFmdE1GbFE?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 07:03:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     }
   ]
 }

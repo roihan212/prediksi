@@ -1,12 +1,12 @@
 {
   "ticker": "BRIS",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.0,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 1,
+    "positif": 0,
     "negatif": 0,
-    "netral": 5,
+    "netral": 6,
     "total_news": 6
   },
   "articles": [
@@ -15,24 +15,6 @@
       "source": "Ajaib",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTNvRG9LMTlzVkg3NXBiOGJXbFN5WHRYaC1QMXd0YUNHMG1WOFRaV3ByZHNleVhRUDZSb1pXNHNteEl4RFh2MzhrV1c4VU5XZ0hLUkpFaU0wNzFhOVVQOG4xUmVoMEZUakxCMVpMYV80VXlWZWQ2UzRGYUg3clMzNDVLZFRhd3o1OG5CVGZiamhld3JNVlRxWUJB?oc=5",
       "pub_date": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "BEI Keluarkan BRIS dari Lima Indeks Saham Syariah",
-      "source": "Emitennews.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkwwZkJKMXo2TTc3NkNwZU14d0locjV4NmJTd29YTUdway0zVUlfTUtuWmZYNG9EQzdOWFN1WmxHdUc5bjdhamNhY0dDemdyYmgteXdTSkpBLUNBWlZVeGo2Y2o2UzJ5c0c2VTY0Y3Z4ZTViMlE1a0twS3dpSTZFR2IwSQ?oc=5",
-      "pub_date": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "BEI Ungkap Alasan Saham BSI (BRIS) Tak Masuk Indeks Saham Syariah",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1kzQ0JPV2J0RFJ2anJXYkIySURjTmFOdjgtWVJ2X0pOR3NkTnpaYXBIa1lxNERXRTFmS3dEOUNQR1I5UzRCanV5SHd4RVg3LV84dk1FV0NNbE4tUkgxcWJXaEVlMTgyS2tnbVJvQXFNQXZzS0R5QmMyZkFheTBnbW9yRlJBLTJVWEpxdEtKWkRJMk1YdUFpRDYzNU0xQ0doVkFmSVZOWDJRX0k2d3M4dUFwNzg5ZTJNVkZ2dGdpOWJRQl96Q3fSAcsBQVVfeXFMUG4zNTZaZHVqM1RGSUF5Qnk1QVBaZ3N6RXlsOFJIUEFSeUw3b3JaZDZRN1YwOUxzRm1taEZvdDh2LVZoTDk5RUp4RTFCcDZWQ3lGZE9Tb1FKcXhPSjRLTjV0bmd6ajJkX19LYTZKeVgxTnRPWlJWS1E0MHNPNjRHbmZYQUVjUXNvMWctZGFUZkZWN280SlZGWHUwUVFpVy1HMnVQRUxXeDI1N0tXeUdMdThybWx6YWdvZmxiMktsT3R1RDRZNlFheGs4OUE?oc=5",
-      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -47,22 +29,37 @@
       "keywords": []
     },
     {
-      "title": "Laba BRIS Naik 10%, Rekomendasi Buy Target Harga Rp2.450",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmtFNFJUSzMtOEl2WE9NVFpHSVFabmpueHNRLVQtajlvS2RWendSS1ctaFV0TFBoaXdORkVVdmk1eEhqRXlHcGJOMzJVLVNoTTFYWGJ5Q1h1czh5a1hxMzFHcFVJQlk3elJsTGZBcWhJR1NNTDZyS25vNHhBc0VKNlFPdVZxWVlUQlJaRjNzbXduYVA2NWplRnJGSFZZVWRzeTVz?oc=5",
-      "pub_date": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "laba",
-        "buy"
-      ]
+      "title": "BEI Keluarkan BRIS dari Lima Indeks Saham Syariah",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkwwZkJKMXo2TTc3NkNwZU14d0locjV4NmJTd29YTUdway0zVUlfTUtuWmZYNG9EQzdOWFN1WmxHdUc5bjdhamNhY0dDemdyYmgteXdTSkpBLUNBWlZVeGo2Y2o2UzJ5c0c2VTY0Y3Z4ZTViMlE1a0twS3dpSTZFR2IwSQ?oc=5",
+      "pub_date": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
-      "title": "BSI (BRIS) Rancang Rights Issue, Bidik Free Float 20,8%",
-      "source": "Bisnis.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVJ1ZFRuWkt2LXRiLTh5bU51aVBZMGNveUt5Q1BaSDdVdm4wcF9OMnlQQU40ZlZlUncxMEtVTGpqVllDSUpGZGpic3hDSU5xeW91NkM2alZ2OG5DRVVEcDVuZ2FPV0RzeE9vTFBHdFFpbzVhcjBVekNMVnFRTFMwbTVLOGo3aGVyV2R0UHNBeHM3aU5ZMjU1cGszS0lUb0Z5RGhZN0xqaw?oc=5",
-      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "title": "Memahami Penghapusan BRIS dari Indeks Saham Syariah",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThELWJYTkJBbUlsbGJsSVhHdkFpTVhGQTBXZ3JMNVpuY215X2pPOHhMeGloUnhYZTVqM0o5cDhjZUcyVjJ4TUNVVVpGM0VNd3VGbC1EWGdUQ2V0anRtU2VyOUxVTWZZOUIzaHpVZEMxRk9zd2lTVmEtbk0tcEJuTFQ0MUluXzdJS09iSnoxcmNhUEpndVZLMFE2YjdOMURPV3BNWUpKNGtuckJJWDZtU0Jn?oc=5",
+      "pub_date": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Proyeksi BRIS \u2014 Target Harga untuk 2027",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQ0xtU1JSV2xtRWc1MWhPLWMwVndlV05JZVBZLWF1RG1RS09oVXRVYUpGWHd2dmdsZkJBZHpmT3NESkZkZmJwNW9qdUZZOFdTbUNtX3BhNE1qT0NmNHJlTm5GSjU2Yjhfemo2bXMzOHQ5VE1Y?oc=5",
+      "pub_date": "Thu, 25 Jun 2026 12:52:03 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Ramai Rumor BSI, Bank Tak Syariah Indonesia, Benarkah Sudah Tak Sesuai Prinsip Syariah? - Kabar Baitullah",
+      "source": "Kabar Baitullah",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFlqZ3YxZHhabThWQW5KODhVY3RNVTh4eXF2Z2t1WC1WaEthWC1OMDZlLWx5VUw3cWszMzdaUEx6YTNpV3BmVkRzc25MeEk0TGRDRlBhOGExbGZJOGY4TVZIUXRndW5ucUxKLUlmd2NTXzZCZ3ROazdNaUNQYUFzWUtPemRVcW0tQVFVX2RuaGt4S1E2eGplWVpCVHVVQVMtcDdkMnJ1aTVCYXZFc0JSQVE5TWRwS29PZ0dVZTdnT0tqUHdaTWE2SFVaZUNROTZNSkRYcnZGUDBQVjhU0gHiAUFVX3lxTFBJanlsVTUwaXRNZTIxendjY2NlQ3NXU0ZiTlAzQ2FIOVZMWUNNUW1EWnlJRUhTa3ZBTENqajE0NFBjN2U3cWFCdVcxMVJRYTFTYVNoQXd3cmhLeFhVX1hFWm4xSzF5RUh5ZkQ3bUpCSnh1YmZvYnJjNmZhR0prc3UzTndpUUFURG4zMjVfM3ZvU3dTNEVnWENiNEx1MXRnLWJVNnF4QlpsUWV5c1pnNjFsb21FMjVvWWtRMFIxbU5CeWVBTVRtdXBteGw4aUxWcmgwZWZpbm41bkEzNS1CVnd3elE?oc=5",
+      "pub_date": "Thu, 03 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

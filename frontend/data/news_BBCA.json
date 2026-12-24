@@ -1,40 +1,19 @@
 {
   "ticker": "BBCA",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.58,
+  "sentiment_score": 0.38,
   "status_color": "green",
   "distribution": {
-    "positif": 5,
-    "negatif": 0,
+    "positif": 4,
+    "negatif": 1,
     "netral": 1,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Arus Dana Terpecah di Saham BBCA dan BREN",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdENaekxmczk1WDNXRlNkSXhqbkV3d1RtS09ZRDFEMGdFdG5FazBQSVJMMVdqUy1fYjE5YUJYSnlrdE9QUnI1UlB0VjdvN1d6NlQzQTB0YzhieVgyc0hUMFlTQWx6ejhENy14VGlpNTMyejZicEV5OEE4eW9IMC1seg?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 12:45:28 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHRRS01BUmxwbl9TWVJIWkhNa0sxbDBmUGNTa3U1WmZZM1hSRnBmV1FDUVFpbkF0cUVFQlFmS0g4TFVsbXNFMUlrMUplZmtVclE5Q0ZFalZkbUxUZk83NU9QaXhXODFtSXJudk0tQm9lRjJRRHBLUGwyUE1GZzNJZ2YxVC04cXh5TU1DWmZLaDlCcGFEby1BLUNkeU5yalZSSWZtV2V3Z05ocVNXeGRuRFN5Yw?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 23:31:24 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong",
-        "bullish"
-      ]
-    },
-    {
       "title": "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92WEoyellXd1pkSjRwNkQ2Q2JxcV9LeHFwazFiR0w2M0tOUEpvV1Nrdk1BRnIxT2ZfRld1UDdXb0pObXdmaTRrVWcxVGxOM1VIdUs1S3JIYXV5X2xYaFl5cDRuZXdFdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5ckcwdmlHMWhyblJNQUxxc3Y4T3d2Wk9FQV9mMlY0OEhZa1dGcGJUbFdKZEJEWjdqNnVfR2M4Y0NTVWxINlZsVmQ0VnZnMmNJNmVTbzRSaGtLLUloZ2NpOFhHRHZzQQ?oc=5",
       "pub_date": "Tue, 22 Dec 2026 23:31:24 GMT",
       "sentiment_score": 1.0,
       "sentiment_label": "POSITIF",
@@ -55,6 +34,18 @@
       ]
     },
     {
+      "title": "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHRRS01BUmxwbl9TWVJIWkhNa0sxbDBmUGNTa3U1WmZZM1hSRnBmV1FDUVFpbkF0cUVFQlFmS0g4TFVsbXNFMUlrMUplZmtVclE5Q0ZFalZkbUxUZk83NU9QaXhXODFtSXJudk0tQm9lRjJRRHBLUGwyUE1GZzNJZ2YxVC04cXh5TU1DWmZLaDlCcGFEby1BLUNkeU5yalZSSWZtV2V3Z05ocVNXeGRuRFN5Yw?oc=5",
+      "pub_date": "Tue, 22 Dec 2026 23:31:24 GMT",
+      "sentiment_score": 1.0,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong",
+        "bullish"
+      ]
+    },
+    {
       "title": "BCA Perpanjang Pelaksanaan Pembelian Kembali (Buyback) Saham Lanjutan",
       "source": "BCA.co.id",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaVpRbTVmUlVjdkNWRVRBdnhtRnV2aHZIMXVILUgwZDBsNm9CaUtuUzdYTXdJMTg4WFFMYkMzZ0tMb3lSbzI2OVhsSk1MQ0U1S05VMEs5NHFCOWFlWTBkSDBsV1RGYTNvOFRObE92RzNOUlp5OXhvSUZJcnB2ZnExcUJBa0NqM2xaVlNLdE80UFpYSGd0OFhZcE5DOUxEaXRMRl9FWmdON2g0ZnZfZ3had3BPSE5HNTc4X2FNemtnWkdBeUVudTRXOTFOcExyUUROZk9fSHJNS3BHMm5SbG55R1ptLXNmay13bV9V?oc=5",
@@ -66,14 +57,23 @@
       ]
     },
     {
-      "title": "Bank Central Asia (BBCA) Tebar Dividen Interim Rp4,31 Triliun",
-      "source": "BCA Sekuritas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHN2WWdjc1pfX0lUZkN3VWlfOWg4RnVrVWdHb2FmLXkyR0xSaFcwRmd2TEplbHRpa3d0ek9LWmY2WEk0aFIwVTFPZGpPVE1IeVlhWWxSMkNoZmJ6Q1E4c1NVb2lvMnhHcjR6c1NrT0g3YW1DOXVFenJpd0ctbW9PX2ZYMnZCRWFUTDJTakI0VEtFaUpXUGNaTlkxZVl5N1dBY3liMDFNR2NnUDJuNXhrR0RsQQ?oc=5",
-      "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "title": "Arus Dana Terpecah di Saham BBCA dan BREN",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdENaekxmczk1WDNXRlNkSXhqbkV3d1RtS09ZRDFEMGdFdG5FazBQSVJMMVdqUy1fYjE5YUJYSnlrdE9QUnI1UlB0VjdvN1d6NlQzQTB0YzhieVgyc0hUMFlTQWx6ejhENy14VGlpNTMyejZicEV5OEE4eW9IMC1seg?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 12:45:28 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Investor Asing Masih di Posisi Jual, Lepas Saham BREN & BRPT",
+      "source": "Bloomberg Technoz",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUy00YkkyNWI2XzJFUVZVVlJMMHVfSko5Y1YzWllFdld4ZVQwZ3RuUTVwX1NfYTlncHczNmRqd2JBS2d0OWIzSlZ0NFpjdDJKZXkwMWJqMFdtbk9wX1VJZ2l2T3B3Q3FMNGlJTkZHUmEtRTI5enI0NTNMaTZXc1FCY1pDRjViYXc2WFVmSGVIeUdrZUxsZ2RkZHRtOHcyUG5XNWQySlBtaW55ejY0eHc?oc=5",
+      "pub_date": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "sentiment_score": -0.75,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "dividen"
+        "lepas saham"
       ]
     }
   ]

@@ -1,12 +1,12 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.33,
+  "sentiment_score": 0.42,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
+    "positif": 5,
     "negatif": 0,
-    "netral": 2,
+    "netral": 1,
     "total_news": 6
   },
   "articles": [
@@ -14,7 +14,7 @@
       "title": "Dividen BBRI 2026: Jadwal Cum Date, Besaran & Dividend Yield",
       "source": "Ajaib",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmRCOE83WTFoRkExRnRLcUVxTHFoLVg1VFJEV2ItbU1tOGVjNDZ1cVJrY2xkSm1zQlAzMllZa0taUmNjaVRPSm01ZXRJTWlwbXFkZnZkb0psNHFObnRUYmlWb3JTOHptSXFXRzdBOW5TT1F0YmJMTG5KdFN4RHlPVFhDMVdrV1RZRmZGSmh5Q0o?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 07:56:10 GMT",
+      "pub_date": "Thu, 24 Dec 2026 07:46:10 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -33,24 +33,26 @@
       ]
     },
     {
-      "title": "Naik 0,67%, Saham BBRI Topang IHSG Ditutup di Zona Hijau",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2dNNG5JR3pTSFcwcUZZRDRzaDZCSDdSeHRrbm1vWkl4MEZKNXJQLUtlbjE2MjRfTEZBQjJHc3ktRDFfR0huS3ZjODZUazBBWWFZMTVOQktVTWtyc0tFNkdSRm9uNEY4RENxd00xSVZVMkV4eTRYT25naFVoRy1TRGx2MFNEWnVEVkdlWVphbUZJZEFwdmlFc09xV0JlS000TkJCWHc2Mkl1dw?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 11:55:00 GMT",
+      "title": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdOand1UmZobXdpVkQ1OGU3Y3FVMklIcjVXN2JmbUJmcFo5bzBGT3Jqc1F3VG5HN1JuNi1yR0tZazNidHdJc0F0d2EzZHp5QmpyaTdvbldyUEdwX1Jua3BmLXJPT0UzYmxBMzVQR3JJVjhMbG5Mb1U1S1dfRml4Z1dDMVVpVGxNWnFmbkVXaFBYYTZBZUJNbjZIdk1LN3FqVHV3MWt3alpOdnlx?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 05:28:01 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "hijau"
+        "dividen"
       ]
     },
     {
-      "title": "Nasib Baik BBRI setelah Ganti Tahun",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rN0ctYkNkbmZDOUZLRTRVZ2Z0Vm5NLXZnM1pCRWJiY2dwR1Q0bUpvckp2cWM0TUc3RVg4UE5TVG1RdjNxRlFxek1wWjhXQmxEZnZ1MmVFQWhsV2xqQ2R3UjNQUlRLOW5YbUZXVlhucEhZMnVydFFvQQ?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 07:36:18 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "IHSG Menguat 2,23% Sepekan, Saham BBRI dan BMRI Jadi Sorotan Jelang Akhir Tahun",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGhGMzcySWVmaFBBVnpVS1FRQURJNE1icFNqUDlKbHVpc0M3Tk5yZXRKSUFGTExlS0dCMXl2ajlqNGVjaExGLWVXRExvRUNvUWZ2T0RzcS1KUnNka1dEUEM0OUpjcUpneUlsbFFYaWM0NTFTa0RNcGRQa0kzS1lNUGNIal9oMU8wb3gxQmhNTkNVU0RsWXBQYzEtZnpVaERYYzlVTGlZRHBWNmx1a0E1YVBB0gGqAUFVX3lxTFBMbnJMQTZPN05wZmlLSWwzYjhzSS0xa190UW5JYVE0VTBrV1VtQUk3V09NcWhnUlpzUmd6TF9kUWpiOFNQLWwyUmU3eWxOT01QQzBMc0FHRTJkQ2tyWTg3NENyZkotOFdUbmdQWHQ0TUhRX1QzRU9BSE5qZEZkNzRrQldsUFVnMy1td2dDM2FtREliRWg3eEE3Sm94ZlBacnpxbkRzUkpqM2l3?oc=5",
+      "pub_date": "Wed, 23 Dec 2026 22:45:15 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
+      ]
     },
     {
       "title": "Streamlining BUMN, BNI Caplok 67% Saham Sekuritas Milik BRI Rp770 M",
@@ -62,14 +64,14 @@
       "keywords": []
     },
     {
-      "title": "BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Total Nilai Rp 770,5 Miliar",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZC1qTTY1OHpmbFRldHRnajJzQndXSll6YnVhU1hZYzJQcXljSWotdGNkbkhEU3c2d0NacGNkRkY1al9jcEc4ZkdLRXR0bTItM3VQWG9Cb3c0SWExWGpxTjNfcWtmNy00S1BuQi0zc1NsdGhnVExkSWpUai1PZk41WmVGTHVjT3o2eW4zWjdqSzhDVzZ0R2xabW45VzVHSFpSU01LUEVzSHM1R1XSAaQBQVVfeXFMTW1lUnhEQXFRRGtRTE9BbTlxTnp5TTIzdXloc0xJa3BoR21mbzBPTkc3YWJmYnlmTVRHRkhURS1pQWxLNzRNSDE1THpzTWJlay1xS1QyLTF0djQ4Q0JZNmVHYVdjRER4WjBMRDdxWXY1RGVYdXBXdEF6NmxBb3VYcVdnZmlPaXRsZjA2dGhiWnowY29jcHh2a1lCeENtSHMyR0FZN1E?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 04:11:37 GMT",
+      "title": "BRI Tebar Dividen Rp 140/Saham, Cek Jadwalnya",
+      "source": "detikFinance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWZNd2x1ZXZUNEhzaFFWdjZnVGoteUUxcUNJb01pNE95Vi1CVjR5Z1hhVTJ0ZWFGajFBbGZEZmExWnV4RFd1RzlPNUlZSVZVUWVka242RXQ1U1ktS2NpaDU1S2xkNHhhTTVnUVBDcjM0Z3ZVMDNtN1F0NXl5UFRPOGRWVm5EQ2Nxc1EycmhDMGNfYWZXd0s3MDlRb0LSAaIBQVVfeXFMTVlsYTk0ZkI5YTUyMmNKSXozY0pyS1dvWjhvRURrZzJVM0F2Si0yYjdUc0xKM3hfa2hNSmFlQjBOQzZTQ3FETW1OQnVVRVJ4dU5ZcFlZb1ozdGRMQzVjLUVxNXRDUUdiSkRScFlNZ1VET3AzQUpJSV9XcjNHZzNlUXBvWEVHSFlic3NqQlBCOFpqTm5CMDNxMnlraGZBdmJGeGN3?oc=5",
+      "pub_date": "Sat, 19 Dec 2026 05:57:06 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "akuisisi"
+        "dividen"
       ]
     }
   ]

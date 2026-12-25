@@ -1,12 +1,12 @@
 {
   "ticker": "BBNI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
+  "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
-    "positif": 2,
+    "positif": 3,
     "negatif": 0,
-    "netral": 4,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
@@ -20,32 +20,14 @@
       "keywords": []
     },
     {
-      "title": "Saham Big Banks Masih Dibayangi Aksi Jual Asing Jelang Natal",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdfVUl6R3lha2daS3B6VEtRYW5zVHpGMFJkcnZ0V08xZkI1bVZ0SFpRZHBIRUdHZkRyOW16RUpSUTBzQWVhWEdpVmlEX0oxVnpDWVZEbnMyeG02Q0lPM1RyYTBRaEpZa2lXbmhXRlBFWjVWMWx4eVY5N3ZwaU9Fak9VN2tXbHlZVHBLR3RESGFGdHl0bzgzSjZ0Y9IBlAFBVV95cUxOZW5qVXF6aXJ4UkotM1I5M3haUnU1Sm9QZ1RJemVYZFg5RmpCQ2d2MDNHVjlUb0dWSUxkcEl0ZDU3aDdZOG1SMzc5Z1E4c0hwMTgtWllJLWRxZUVpMFhiU0VOVFh0T1Zaa05HcVhTMDB1LXVfSmJwOC1jS19QQzRaTzR4Ym9vQTZ5Uk96VkdkbF9LUXdk?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 07:28:43 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "BBRI Jual 67 Persen Saham BRIDS ke BBNI, Nilainya Capai Rp770,5 Miliar",
-      "source": "KabarBursa.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcE1iXzhQU1U4TlhBWVlaZUN5WExfTmZiR3N3ZEhTSi1MQ2h4TGc0QnJ5X29FRC1ja2J3RnVKTXdJZ2l2SFhOTFpQM0hkbTNUNDZJbnhZWHRVWHFaY1A0U2Y1cUs1aFRYenZhSjc2R2haN0s3RFJ1bVo4NVpYbkkyTko0cHVzbnBaYXJsWDV1OUVDNV8wQzhoWFo3VVByRXhJQzEzVm82NWgyWEVlSjZldQ?oc=5",
-      "pub_date": "Thu, 24 Dec 2026 09:06:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "BNI Borong Saham BRI Danareksa Sekuritas, Intip Alasannya",
-      "source": "The Econopost",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXVTcjlPY1ZvWEsxTHA5ckhsaFVBVkRjQkhWTE53MGZDczFoc1lDbGYtSkxMakVONks0ZGxCazJaNjQyM0hUdUIzcVkzc2NaQWNkT1hCdFAyQlB6UktDRDZXV2t4MkQybVNKbi12NV9TOXZ4UDZSdGNpa0dTUmE5LThfcC0tbXVHNmJnemhQaw?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 23:00:00 GMT",
+      "title": "BNI Akuisisi 67 Persen Saham BRI Danareksa Sekuritas",
+      "source": "Peradaban.id",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12dE1PNkdBV0lPV3h6R1A0U1psdTR2LTljemJ6MW9yRzN3ZFBoTXR6OFg4T1dKZFFrSk9velhXNWx5YXFGU1N5R2JORmR6dzYyQzFETURvckozcjFDdGI3WWJ3MA?oc=5",
+      "pub_date": "Fri, 25 Dec 2026 15:07:33 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "borong"
+        "akuisisi"
       ]
     },
     {
@@ -53,6 +35,26 @@
       "source": "IDNFinancials",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFFkUDY3aEpuT1EwNDk3bElseXNyMUlNRnNIZE81LW9ROGlMUVpscWV1aVJFS0p1Rm93T2JtUmdseUUydk5rSjZLSEJRVWthbzhHUzZxcWY2dWZZLWZhTXNyZlNJbnBMUmt2X2dRYnh4VmU5NU1memFYUGNHNTZiZlI2TTVDZDhXVER6TGJVVnNaNUU0QzZSWktZTDdTQWNGMEplaQ?oc=5",
       "pub_date": "Wed, 23 Dec 2026 05:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BBNI Akuisisi 67% Saham BRI Danareksa Sekuritas Rp770,5 Miliar, Sinyal Konsolidasi Sekuritas BUMN?",
+      "source": "PASBANA",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZk5Wbzl4cWtjZkJOUHA0dGZaWngzVS1TaU4yNGJqYzktQ3ZtOXpnYUVVbElSQ1Y0NHBuVVA3V3lMS2hiMG9jRWhyZ1RQV0pGYnV5aTdmOXhuNmFBWENrdjZDUDhiRVVzM0dQSTl2NXhIOUF2MGlRRHhDMnFEOHMzMUFRRTZDRzZiOXB3SW1UTFJBVlBRQmVLbHZmRjd4dllndzIwZ0NIYlllTHpMRGhYY0NfZmFWOU11TjVvQkdSbXNlUDB4Tk9hMXRWOA?oc=5",
+      "pub_date": "Fri, 25 Dec 2026 04:36:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "akuisisi"
+      ]
+    },
+    {
+      "title": "Konsolidasi Sekuritas BUMN Dimulai, BNI Ambil Alih 402 Juta Saham BRIDS dari BRI",
+      "source": "Kontan TV",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BVXE0LVU3MTNXc2Y0SVFhYUszNGgwdTkxNXpXT3Y2V0lqX0lwekVYNnBHOC0xWWlwOGFxWTVvWTZRMHZOWEZqcUhDdnFFdkFVNWNR?oc=5",
+      "pub_date": "Fri, 25 Dec 2026 05:00:41 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

@@ -1,12 +1,12 @@
 {
   "ticker": "BBCA",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.38,
+  "sentiment_score": 0.5,
   "status_color": "green",
   "distribution": {
     "positif": 4,
-    "negatif": 1,
-    "netral": 1,
+    "negatif": 0,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
@@ -20,17 +20,6 @@
       "keywords": [
         "borong",
         "bullish"
-      ]
-    },
-    {
-      "title": "Saham BBCA Melesat 6,70% ke Rp5.975, Jadi Penggerak Utama Pantulan IHSG",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZmRnN3k1bUFaX1NwNi1YSktUNnlZRVVxVDF5YlRRTkt4eDEwMUYwWEVMRjVWRkcwRlN2STN6YzFOV3RmdVNLVFdyZVhxYTBoSGhQYXcyLWlqU1RmcUJOOVpDVUdCWW9FOFVENnRkY0M0SG5VUmlENm12UQ?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 03:03:45 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "melesat"
       ]
     },
     {
@@ -57,24 +46,33 @@
       ]
     },
     {
-      "title": "Arus Dana Terpecah di Saham BBCA dan BREN",
+      "title": "Saham BBCA Melesat 6,70% ke Rp5.975, Jadi Penggerak Utama Pantulan IHSG",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZmRnN3k1bUFaX1NwNi1YSktUNnlZRVVxVDF5YlRRTkt4eDEwMUYwWEVMRjVWRkcwRlN2STN6YzFOV3RmdVNLVFdyZVhxYTBoSGhQYXcyLWlqU1RmcUJOOVpDVUdCWW9FOFVENnRkY0M0SG5VUmlENm12UQ?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 03:03:45 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "melesat"
+      ]
+    },
+    {
+      "title": "BBCA Diburu pada Desember, Ada Saham Lain yang Diborong sepanjang 2026",
       "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdENaekxmczk1WDNXRlNkSXhqbkV3d1RtS09ZRDFEMGdFdG5FazBQSVJMMVdqUy1fYjE5YUJYSnlrdE9QUnI1UlB0VjdvN1d6NlQzQTB0YzhieVgyc0hUMFlTQWx6ejhENy14VGlpNTMyejZicEV5OEE4eW9IMC1seg?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 12:45:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2dpOGdxYTdvUXptcU5WN2RsektMZHMtNHlkWTQ0aFBDTUtDMjBwNXRTZUs1TjZ3TVI0dDlWS05tODR4TXBEa1Z5TjNOQlBIdm45ekFMbGZpX0ZOMDRrSVVuaVBvLTdiRTZkRWp5V2tpeHBPdURxbE9pNUpnOGZtNHE4Z1lVVVJaMDhiQXlmMklMeU8xeG92eTFpdEk3YUNXY3BfTmFB?oc=5",
+      "pub_date": "Thu, 24 Dec 2026 23:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Investor Asing Masih di Posisi Jual, Lepas Saham BREN & BRPT",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUy00YkkyNWI2XzJFUVZVVlJMMHVfSko5Y1YzWllFdld4ZVQwZ3RuUTVwX1NfYTlncHczNmRqd2JBS2d0OWIzSlZ0NFpjdDJKZXkwMWJqMFdtbk9wX1VJZ2l2T3B3Q3FMNGlJTkZHUmEtRTI5enI0NTNMaTZXc1FCY1pDRjViYXc2WFVmSGVIeUdrZUxsZ2RkZHRtOHcyUG5XNWQySlBtaW55ejY0eHc?oc=5",
-      "pub_date": "Thu, 24 Dec 2026 08:00:00 GMT",
-      "sentiment_score": -0.75,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "lepas saham"
-      ]
+      "title": "Lima Saham Ini Jadi Buruan Asing Jelang Libur Natal, BBCA Teratas",
+      "source": "KabarBursa.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3pXaDZSOXR0b3YzOHFvSTRoZHl2bWc3NUhUMGdCcWgtaUIzTngzcnE1YVdTQ3FFNi01QWk5R2V5aHNac19VZDdMUWRidnlJXzlycm4wdWJsVTlGc3lqY1pmUHQ1cHlscklzUmxDY3NTdk9XRC1DSjlRVW95ZDd0WjlsRnNyRWJFeFBIcEM5Y3ZGeGdSczJ4OXFyaHEyWHVyTGNiZHNueFQwdkk?oc=5",
+      "pub_date": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     }
   ]
 }

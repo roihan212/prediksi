@@ -1,12 +1,12 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.33,
+  "sentiment_score": 0.42,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
+    "positif": 5,
     "negatif": 0,
-    "netral": 2,
+    "netral": 1,
     "total_news": 6
   },
   "articles": [
@@ -14,7 +14,18 @@
       "title": "Dividen Saham Bank Mandiri (BMRI) 2026: Jadwal Cum Date, Besaran & Dividend Yield",
       "source": "Ajaib",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2RYTVFPOVpGeUQ0Q3VNYWFpbW9BOXM1X3NhbmlaYzFwa1dHMFp0aUVGN2pBQkpQZnBGbU5EMTBmREg0Njd2VTNkTzJSU083Q3NBUmpoeWFxVE84dVpKa1dwN1MwQ3NnaTV6QTU0RmpWQmJCeVVtWVVoelp5VXNlUWJzX29YdWZFcHNoY1lNMm0?oc=5",
-      "pub_date": "Thu, 24 Dec 2026 11:08:32 GMT",
+      "pub_date": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdOand1UmZobXdpVkQ1OGU3Y3FVMklIcjVXN2JmbUJmcFo5bzBGT3Jqc1F3VG5HN1JuNi1yR0tZazNidHdJc0F0d2EzZHp5QmpyaTdvbldyUEdwX1Jua3BmLXJPT0UzYmxBMzVQR3JJVjhMbG5Mb1U1S1dfRml4Z1dDMVVpVGxNWnFmbkVXaFBYYTZBZUJNbjZIdk1LN3FqVHV3MWt3alpOdnlx?oc=5",
+      "pub_date": "Mon, 21 Dec 2026 05:28:01 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -31,17 +42,6 @@
       "keywords": []
     },
     {
-      "title": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdOand1UmZobXdpVkQ1OGU3Y3FVMklIcjVXN2JmbUJmcFo5bzBGT3Jqc1F3VG5HN1JuNi1yR0tZazNidHdJc0F0d2EzZHp5QmpyaTdvbldyUEdwX1Jua3BmLXJPT0UzYmxBMzVQR3JJVjhMbG5Mb1U1S1dfRml4Z1dDMVVpVGxNWnFmbkVXaFBYYTZBZUJNbjZIdk1LN3FqVHV3MWt3alpOdnlx?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 05:28:01 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
       "title": "Bank Mandiri Bagikan Dividen Interim Rp12 Triliun Tahun Buku 2026",
       "source": "Kabar SDGs",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME9TdDlYNU1IWndjTHM0SjRzdkZOYkxWc21yMEJscmdrTVdtUEJGWklvbTc1VVJtc3poeUs0OEpNSnIxLU1VQ1VYV3VkTWdvRmxlMk5OWS10Wm9sOXF0SGNlTTFvSTE3SDRuSWpMRnZ3SWpVMEthN2Z2OG5VMnMzaWF5UUdqc2ZseXhVdWZPajd1Ukt0cnc2YWIyR2J3TW5aRVhmY1pkcV9EcWpkQ2lmUmhaTEZaVENN?oc=5",
@@ -53,19 +53,21 @@
       ]
     },
     {
-      "title": "Bos Bank Mandiri Tambah Kepemilikan 302.200 Saham BMRI",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VbUxMQVIzRkgtQ1F5MUx3TWlZZGI1czRWcXNDYlpnb0doUUQ3bDMtSG9reGJpVEhpMWRqTno1MDE2NnlfSXlpNmdpYTFuZzJtZnA1Y1VFUjNlNEJyODF0M1lPckpMQQ?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 03:01:40 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Bank Mandiri Bagi Dividen Interim Kedua Tahun Buku 2026 Sekitar Rp12 Triliun",
+      "source": "pasardana.id",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUZoQWZEVDNzanpkZ0E4NVo2WTBBZWpkS2VaTlFxNXJBUm5ERF9icWJhUjRxX3Jic2I4Wlg4bXYwMXEtRjV0VFJvcVQtaFhpUkJQYUZhV2VMaXRyU0Q5WXhqYXZtMzZPdXdhZUVxTDhvaUNsZ2pvdXNIYjFZT0FSLWVXR3dDU01jSXAyaF82cFJ4OW11MGhEUV9JMktZN2JqYmhJQ2tSQnNUdU9uYXl2UXpBUQ?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 06:02:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
     },
     {
-      "title": "Bank Mandiri Tebar Dividen Rp 12 T, Catat Jadwalnya",
-      "source": "detikFinance",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEk1RlNWVHd0T0VxUkxLMzAxTW9qb1NOS1F5M1JZRG1XaGJBZ0htaEpEaExpZXZRRXFxNUlzN2VNX1RtQ2s3UGw2eTR4ZlllT2xFREZOSzAxcGNoVnRYZDAteTROdW5lY2Vhbzdaa2Q1TUswVHBKdFFDRDNJRWNxaTUweG5aSTBuRVlGYUowSDI4QzRzSFpKcUN6TUhmNEg1YUZBTdIBqgFBVV95cUxPelU2VWpGLU1ZMDF0WnljUnhxVGhqU19hUG85dl9pNmk4T3NNU0RJNlhpcHdfd1B0T0dwam4tNWxGY2J6S1Z5UHVLSG5FRWhhc0NCQU9OTzhFMjBTZUtBMHVicXRtTmUyMTJKeHRqRzVMOUgzaGo1WDQ2dUxnblAwWkphUmtlVDRkRXp4eU5CcXduREV0Y1RHU1p4N2d5UUJXTUFCWE1LQ08zZw?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 06:40:26 GMT",
+      "title": "Bank Mandiri (BMRI) Tebar Dividen Interim Rp 129 Per Saham, Cair 15 Januari 2027",
+      "source": "Kompas.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbkhDaHBJQ3Mwano0YUhhRVhwR2xpUHVUbUlQek5zOTdTYnhTRVVfckRmZ2hNVDFOQXZUd0R4SkpOc0ZqY2JJV0NqTXQzN2ZqeFcxMjhnV2xLeUdyT1F0TGkwMWstODRNM1NLUHdacGRlZUMxRVZWeUUwSTVTVWZMX292ak5LSVNLN1RxWEVvSjNkMmppVDdMTzRWYWVwX3R3YWg3M3lXRTZqb25VQUZMQ1NMUk90VFkyeFhOYkZ1NjJHY19fVFNv?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 03:45:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [

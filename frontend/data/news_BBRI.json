@@ -1,15 +1,55 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.42,
+  "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
-    "positif": 5,
+    "positif": 3,
     "negatif": 0,
-    "netral": 1,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "BRI (BBRI) Jual 67% Saham BRI Danareksa Sekuritas ke BNI Senilai Rp770,5 Miliar",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWFZYVBQcE8xeXhfcFpZSm1TY2Q1ZjVvNDhPSWJrQk5XaVFJcnBBYlVyVjVKYkN3dE1nYmpDWlZKMVgtTDNCZUtsVWw1R1dOeUdnakVPX3lxbEd3VC1WdHlVejVRNHE0M0pDV2NnemNNWkRadi1NM2g2bkRXTnUzdWhRdzdBQQ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 03:00:35 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtTDc5UzN1bWJubGRJUExQa1lnYUxHQlh1NE5lMTNOcG5zdkMzcjB2dnNJdTM0bzBHMENjRGNBUTNGMTFfQWd1Z3BVdHJfYkNhSXZ1WFZzdjZZZVpjVjN4d0E3Z0VHQQ?oc=5",
+      "pub_date": "Sun, 27 Dec 2026 05:38:10 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Borong Saham BBCA dan BMRI, BBRI Justru Dilepas pada Sesi II Senin (28/12)",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHBRN09YTlgyazJyNE1vZTg0SjJsSmMtNExQZ1BKX2NrWDRGWTFtTkpzamNJaWNqeWxDcEptRUJFeEEyVEV0S09ubjE5b1FfVTNGYU5kVERzMUNKSmxBVjFZb2d1aTdKRjc0dzhTR0hEenl6czlEdm9aOUhCcjZsdEoyLU9CSHBILXZ5MllHQUF3V3ViNHhUVVh5OG5CdWhhd3c5ajFKaUNoQlV1MmltQ9IBqgFBVV95cUxPWDFLY1RySjJzRU02Y0hRd0pwMjdvb0ZIbTBoLWxUbjAxRjdaeXlnMDQ3NE1Cc2cxZWRtS1c0QXh5Q0thZDcyQzlKQTJqZGcxWUtwMG9XN2tPVExrd3ljM29qTml2aTBFM3FnVWJvR1lDLUhqWWNwTm5sOW8zN25LdUVLTmMyLU04TUpJVl9qTElKM29KbmhQY2VEdlk5Y09SU1I0dVNmMkVpUQ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 11:32:43 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Berburu Dividen BBRI dan BMRI sebelum Tutup Tahun",
+      "source": "Lotus Andalan Sekuritas",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ1FJRUxuVkdoT1d1NnFLLUhacjBnSjZpcjhfSjdxTEh5NlVQMENOWDFrMGJmVlotb0RIdF9QZ3g1ZFhVX2RVd1RCTWk2MXdDRFQ5ZGVVMjhLWkFNMGFHWmUtQlNscGI5a3RqRmRwdjVOemJqVG5SWFFVWlhGYjFBU3IxTU1NTWxZbWZ6RE9yb1lSUQ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 04:05:38 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
     {
       "title": "Rekomendasi Saham BRI (BBRI) usai Umumkan Dividen Rp21 T",
       "source": "Bloomberg Technoz",
@@ -22,54 +62,10 @@
       ]
     },
     {
-      "title": "Dividen BBRI 2026: Jadwal Cum Date, Besaran & Dividend Yield",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmRCOE83WTFoRkExRnRLcUVxTHFoLVg1VFJEV2ItbU1tOGVjNDZ1cVJrY2xkSm1zQlAzMllZa0taUmNjaVRPSm01ZXRJTWlwbXFkZnZkb0psNHFObnRUYmlWb3JTOHptSXFXRzdBOW5TT1F0YmJMTG5KdFN4RHlPVFhDMVdrV1RZRmZGSmh5Q0o?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 08:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "BNI Akuisisi 67% Saham BRI Danareksa Sekuritas, Total Nilai Rp 770,5 Miliar",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1X2RWRjVuLV9BS3RObW5FcEp2bEtsbEhnZHV1OWFPdHVvd3FqbnRMaWtkZzVYdDBGdHVId2p6dDVBWm9fLUJpaGZmd2FuNVJHVW1tdGJyc0RhWlpzVjlVRmJNMnpuUQ?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 04:11:37 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "akuisisi"
-      ]
-    },
-    {
-      "title": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdOand1UmZobXdpVkQ1OGU3Y3FVMklIcjVXN2JmbUJmcFo5bzBGT3Jqc1F3VG5HN1JuNi1yR0tZazNidHdJc0F0d2EzZHp5QmpyaTdvbldyUEdwX1Jua3BmLXJPT0UzYmxBMzVQR3JJVjhMbG5Mb1U1S1dfRml4Z1dDMVVpVGxNWnFmbkVXaFBYYTZBZUJNbjZIdk1LN3FqVHV3MWt3alpOdnlx?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 05:28:01 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "BBNI Akuisisi 67% Saham BRI Danareksa Sekuritas Rp770,5 Miliar, Sinyal Konsolidasi Sekuritas BUMN?",
-      "source": "PASBANA",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZk5Wbzl4cWtjZkJOUHA0dGZaWngzVS1TaU4yNGJqYzktQ3ZtOXpnYUVVbElSQ1Y0NHBuVVA3V3lMS2hiMG9jRWhyZ1RQV0pGYnV5aTdmOXhuNmFBWENrdjZDUDhiRVVzM0dQSTl2NXhIOUF2MGlRRHhDMnFEOHMzMUFRRTZDRzZiOXB3SW1UTFJBVlBRQmVLbHZmRjd4dllndzIwZ0NIYlllTHpMRGhYY0NfZmFWOU11TjVvQkdSbXNlUDB4Tk9hMXRWOA?oc=5",
-      "pub_date": "Fri, 25 Dec 2026 04:36:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "akuisisi"
-      ]
-    },
-    {
-      "title": "Streamlining BUMN, BNI Caplok 67% Saham Sekuritas Milik BRI Rp770 M",
+      "title": "Dana Asing Kabur Rp1,8 T, Saham Bank dan Tambang Banyak Dilego",
       "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXg2WFJGQ1VrUXZYNFJRYkNYR0pFZk9vSE5IM3VoVE5TYTVKeGZ5Z2JqTzNHY3R6Q1RMRld2emZyWTJuVDhYcXIzTFV6cjN2ZzI3a0RScDlyR1BzblNZUkd2QV9iTU9ROV9JQTJfOUVLX2JUd1pBd2QzcjVvYTNmQXJMWU1ldE13eEZRSDA5dTQxM0tZODRVYmRHZDlEVG40Wl9UY01MOGstM1c0NU1iSkJjRlZJdHliUFVibEVNTHVHcmtpMFHSAcsBQVVfeXFMUEpaNVpuOTRVUTNGVGFTNjZxOWcyNTlkRGlVcUVCX3FzeGNqNDF6MUdxRGJwWnZlTkc4aTlHcDJXVXV3aXZpQ05HM2ZFamtMSmQxWDRkTVo3V1VodDJBN2dXQVFjUGh2STNrRzVScjRxenZtRlBFbF9TMklBa0lKUEl4U0VUWTJjTm1vSDJTN29JYVhpSGM0SGJTd295dDRUYldGTURnVW1ENUNBU0o5ZkVraUZ5c1FaeGZQWTk2WUgtdWVRZ3ZKVlVkZFk?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 01:05:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnBRM0V0WElUYmx5SzhCVFV5dGNudEk4RUVRLVdtR2FOQnBhenZtMDJUajIxRFNIX1ptUnVHVUctZktSdzhSUzNRbjNzdDlTMm1obC1iUmotODNuX2JxT0NscjNvcXkzUjhRRnhpWDI1S3p0MVhjbTZDMVEyd043cGp4TENXU0gtOUhQLTZ0WVVrY1dWWjdKZWcxMzFwRXVGX29PYVY1UnVRRlFjM0lESTRPV2tZNjJYVHBXWHVFUdIBxAFBVV95cUxPVXM5VDNIdmxYV2p1dzBzSHVMRU9mWnJVbGhOQ1dENTJaeFlQaUh2eEpvb05WR21ndU1qTnRLdVhuUkJFLWF0dzNvOEg3LU9Nd1l2eF9jSFVrdFM2b29xMENMVDNvSUZPQmtOekk5NU9iZ0l0MjdEZDdsWmFkVEQxS1c3SzNBM1k2WVUxSGVpNjRwYUJXc0tJUG94SVl0a2Vab2YweXRfSGtONHJlWHYxaXBjYV8tMEtwSFkxVjRRQ2NMczZZ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 00:50:43 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

@@ -1,33 +1,64 @@
 {
   "ticker": "BBNI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.25,
+  "sentiment_score": 0.17,
   "status_color": "green",
   "distribution": {
-    "positif": 3,
+    "positif": 1,
     "negatif": 0,
-    "netral": 3,
+    "netral": 5,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Streamlining BUMN, BNI Caplok 67% Saham Sekuritas Milik BRI Rp770 M",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXg2WFJGQ1VrUXZYNFJRYkNYR0pFZk9vSE5IM3VoVE5TYTVKeGZ5Z2JqTzNHY3R6Q1RMRld2emZyWTJuVDhYcXIzTFV6cjN2ZzI3a0RScDlyR1BzblNZUkd2QV9iTU9ROV9JQTJfOUVLX2JUd1pBd2QzcjVvYTNmQXJMWU1ldE13eEZRSDA5dTQxM0tZODRVYmRHZDlEVG40Wl9UY01MOGstM1c0NU1iSkJjRlZJdHliUFVibEVNTHVHcmtpMFHSAcsBQVVfeXFMUEpaNVpuOTRVUTNGVGFTNjZxOWcyNTlkRGlVcUVCX3FzeGNqNDF6MUdxRGJwWnZlTkc4aTlHcDJXVXV3aXZpQ05HM2ZFamtMSmQxWDRkTVo3V1VodDJBN2dXQVFjUGh2STNrRzVScjRxenZtRlBFbF9TMklBa0lKUEl4U0VUWTJjTm1vSDJTN29JYVhpSGM0SGJTd295dDRUYldGTURnVW1ENUNBU0o5ZkVraUZ5c1FaeGZQWTk2WUgtdWVRZ3ZKVlVkZFk?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 01:05:38 GMT",
+      "title": "BRI (BBRI) Jual 67% Saham BRI Danareksa Sekuritas ke BNI Senilai Rp770,5 Miliar",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWFZYVBQcE8xeXhfcFpZSm1TY2Q1ZjVvNDhPSWJrQk5XaVFJcnBBYlVyVjVKYkN3dE1nYmpDWlZKMVgtTDNCZUtsVWw1R1dOeUdnakVPX3lxbEd3VC1WdHlVejVRNHE0M0pDV2NnemNNWkRadi1NM2g2bkRXTnUzdWhRdzdBQQ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 03:00:35 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "BNI Akuisisi 67 Persen Saham BRI Danareksa Sekuritas",
-      "source": "Peradaban.id",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12dE1PNkdBV0lPV3h6R1A0U1psdTR2LTljemJ6MW9yRzN3ZFBoTXR6OFg4T1dKZFFrSk9velhXNWx5YXFGU1N5R2JORmR6dzYyQzFETURvckozcjFDdGI3WWJ3MA?oc=5",
-      "pub_date": "Fri, 25 Dec 2026 15:07:33 GMT",
-      "sentiment_score": 0.5,
+      "title": "Asing Net Buy BBCA, BMRI, dan BBRI pada Sesi I Senin (28/12), BBNI Catat Net Sell",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa0w1U05sM2N5QlpFX1pqWDhiSk9EeXZRdDJNNm9lRGRtZjluOGdtTzJ2M3dUOWlZME9ac2Z4V0RZSThCWmNrYlVYZmkwTnA2TXo4VmdLdi1GNGZFZXF0b1YwSHZIZWJyektVdktlekd3ZFRrSV9fdTAwaXBYOWN3VUhBbVRtRGl4RU1hcVE0azlaRWswWDMtQzlldzlHMVNXblltTENiOHJQR3hHYlJV0gGoAUFVX3lxTE9PbjJVZFp5bnRVSmpIUFJPOEdfSjFXSjdDam00QmtvbWpLNzNiV0dsaEtNSzlUdkh2bWVQRnZ1SUpDdzlSSENMajhsUk1CbDZRby1XR01pZmhuWmh2Q29Mb211N0hDMkh3dEpJbDF3dW9rMF9IZ0V1VThzOExyV2Ezb2hWNmNzQk1OV25mVG5kV0ZOdUwxN05tckNHRzdjZGZjMTk2UDJfdQ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 06:21:47 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "buy",
+        "sell"
+      ]
+    },
+    {
+      "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oa3BodWVwbG5acmdmQmdQdC1mVUFKS25zYXdQMEVWdm45ZkdXQVF1bGtNVXFmT2xhSDdxazBwYmRNYzRLdzhVaXFscUJueXlXZFpSSDloYU44YnRBRTFVTEVFZlVKQQ?oc=5",
+      "pub_date": "Sun, 27 Dec 2026 05:38:10 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Dana Asing Kabur Rp1,8 T, Saham Bank dan Tambang Banyak Dilego",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnBRM0V0WElUYmx5SzhCVFV5dGNudEk4RUVRLVdtR2FOQnBhenZtMDJUajIxRFNIX1ptUnVHVUctZktSdzhSUzNRbjNzdDlTMm1obC1iUmotODNuX2JxT0NscjNvcXkzUjhRRnhpWDI1S3p0MVhjbTZDMVEyd043cGp4TENXU0gtOUhQLTZ0WVVrY1dWWjdKZWcxMzFwRXVGX29PYVY1UnVRRlFjM0lESTRPV2tZNjJYVHBXWHVFUdIBxAFBVV95cUxPVXM5VDNIdmxYV2p1dzBzSHVMRU9mWnJVbGhOQ1dENTJaeFlQaUh2eEpvb05WR21ndU1qTnRLdVhuUkJFLWF0dzNvOEg3LU9Nd1l2eF9jSFVrdFM2b29xMENMVDNvSUZPQmtOekk5NU9iZ0l0MjdEZDdsWmFkVEQxS1c3SzNBM1k2WVUxSGVpNjRwYUJXc0tJUG94SVl0a2Vab2YweXRfSGtONHJlWHYxaXBjYV8tMEtwSFkxVjRRQ2NMczZZ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 00:50:43 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Laba Bersih BBNI Q3 2026 Naik 7%, Rekomendasi Tetap Buy, Target Harga Saham Rp4.650",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWZMVlVraFlPY1VWRHRibkxReDBfOVpMcFEtOWVFbzNRenhGZlNuVXZ4enVackd6VXc3Qm1WZjktcG9hUWNzR1dyb1BLN21uSmlmYzcyVGdURUNwY3RCUkhUNk5fWHVpdHh0TTR1emlmWDZDMzI0aEd2dHI5ZGUtWXJxY3hfQ1BoS0liZzFKZkVhODFPMnBKTnotbFcycTcySFI4NmNfTDZWX3NVRmVoWWpqY2dQemhfSF9VbWlHX0tKY3Z6a2c?oc=5",
+      "pub_date": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "sentiment_score": 1.0,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "akuisisi"
+        "laba",
+        "buy"
       ]
     },
     {
@@ -38,37 +69,6 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
-    },
-    {
-      "title": "BBNI Akuisisi 67% Saham BRI Danareksa Sekuritas Rp770,5 Miliar, Sinyal Konsolidasi Sekuritas BUMN?",
-      "source": "PASBANA",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZk5Wbzl4cWtjZkJOUHA0dGZaWngzVS1TaU4yNGJqYzktQ3ZtOXpnYUVVbElSQ1Y0NHBuVVA3V3lMS2hiMG9jRWhyZ1RQV0pGYnV5aTdmOXhuNmFBWENrdjZDUDhiRVVzM0dQSTl2NXhIOUF2MGlRRHhDMnFEOHMzMUFRRTZDRzZiOXB3SW1UTFJBVlBRQmVLbHZmRjd4dllndzIwZ0NIYlllTHpMRGhYY0NfZmFWOU11TjVvQkdSbXNlUDB4Tk9hMXRWOA?oc=5",
-      "pub_date": "Fri, 25 Dec 2026 04:36:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "akuisisi"
-      ]
-    },
-    {
-      "title": "Konsolidasi Sekuritas BUMN Dimulai, BNI Ambil Alih 402 Juta Saham BRIDS dari BRI",
-      "source": "Kontan TV",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BVXE0LVU3MTNXc2Y0SVFhYUszNGgwdTkxNXpXT3Y2V0lqX0lwekVYNnBHOC0xWWlwOGFxWTVvWTZRMHZOWEZqcUhDdnFFdkFVNWNR?oc=5",
-      "pub_date": "Fri, 25 Dec 2026 05:00:41 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "BNI Akuisisi 67% Saham BRIDS dari BRI Senilai Rp770,5 Miliar - Bisnis.com",
-      "source": "Bisnis.com - Market",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEFOSWI5a3RIVkxiY1hHWW5ienJEWEQ2VEdHbWtxc3BLbHhkMGUyS3IyNWs4QkRRQ09sTkJZTkJmZW5abElMcEVOdzJPMGFNZDQ2UzRQN0dQTlFFRHJPbE5Dakg5MVNKOHZlZkJia282N241UGJ1ZzFkaGx0UThCdmVoZ0I2SzlhNVd0bkswMlBIV2ZQWHlkSTlDVXNQWmdvWWYwQm5majZ6RzE5MU1Z?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 23:43:14 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "akuisisi"
-      ]
     }
   ]
 }

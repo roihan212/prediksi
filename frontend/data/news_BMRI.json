@@ -1,7 +1,7 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.42,
+  "sentiment_score": 0.5,
   "status_color": "green",
   "distribution": {
     "positif": 5,
@@ -11,10 +11,10 @@
   },
   "articles": [
     {
-      "title": "Dividen Saham Bank Mandiri (BMRI) 2026: Jadwal Cum Date, Besaran & Dividend Yield",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2RYTVFPOVpGeUQ0Q3VNYWFpbW9BOXM1X3NhbmlaYzFwa1dHMFp0aUVGN2pBQkpQZnBGbU5EMTBmREg0Njd2VTNkTzJSU083Q3NBUmpoeWFxVE84dVpKa1dwN1MwQ3NnaTV6QTU0RmpWQmJCeVVtWVVoelp5VXNlUWJzX29YdWZFcHNoY1lNMm0?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "title": "Bank Mandiri (BMRI) Tebar Dividen Interim Kedua, Potensi Kerek Prospek Saham - Bisnis.com",
+      "source": "Bisnis.com - Market",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2hudzJITkJZWFhib09oUnRSbkpMbGtFZXd6bV9EWWxYOC13TE1FUnp4ekRMbkkyV2R5SU8ycUo5ZG02Y0lVNVltOF81Y3p1YUhOYi00QWl2cG55MXlfbXE1b25UUktFSHBwbnJtczJrVHZoUTFJZUpOVTZoT2xIZl9acFlTUEFxY1FPbmRiaUpZMTlzU3F4eUxiTm51ZWJnbXQ1V1V0c2NySDVyNEZNZFFfcUk4OWdsUkNqcklfMXk?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 12:47:08 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -22,56 +22,57 @@
       ]
     },
     {
-      "title": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGdOand1UmZobXdpVkQ1OGU3Y3FVMklIcjVXN2JmbUJmcFo5bzBGT3Jqc1F3VG5HN1JuNi1yR0tZazNidHdJc0F0d2EzZHp5QmpyaTdvbldyUEdwX1Jua3BmLXJPT0UzYmxBMzVQR3JJVjhMbG5Mb1U1S1dfRml4Z1dDMVVpVGxNWnFmbkVXaFBYYTZBZUJNbjZIdk1LN3FqVHV3MWt3alpOdnlx?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 05:28:01 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Bank Mandiri Raih Rating ESG AAA dari MSCI, Ini Dampaknya ke Pendanaan dan Saham BMRI",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUk4zWEZOMGNZTm4yeXZTaTY5bmt2dDMxWGV2aHdYWElPR1pWRUZtQVpoS1Z5S1JldWlsWVE1ekphX3JnbVo4MEdqNnJ5WUVrUHRjYS1rX3RhaWJwbWZJZVlnbGtCdjNPQkR1Y2t0bXVQSjJ2Qzl5Z2t1cWFUSU9ISnpDdHNNYW52b2oxTldKS2JHVlVURE8wYy1WaklGOHIxaVNJNDZyOW8telRseTdtbTI3NkZZcTE3eUE?oc=5",
-      "pub_date": "Sun, 20 Dec 2026 04:00:16 GMT",
+      "title": "Infovesta Nilai Fundamental Bank Mandiri Tetap Kuat",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV1ZSSk5ieXFvc3ZEQTNicW9YREFZVTAybExDai1OckdnZVpBQ3hGZmVjcEtqNXdPM1ZCQkpfcGtFZjZ4eS1rUmpsMzlydm5qX1R0b2JFY1JGUWlnMzBYN2pRVDZPOGlLLWRyM05FalhIcmN5NW9NTEJ1M2t3aE04U2JmTDZFcVNHcEtZSjRR?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 12:23:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
     },
     {
-      "title": "Bank Mandiri Bagikan Dividen Interim Rp12 Triliun Tahun Buku 2026",
-      "source": "Kabar SDGs",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME9TdDlYNU1IWndjTHM0SjRzdkZOYkxWc21yMEJscmdrTVdtUEJGWklvbTc1VVJtc3poeUs0OEpNSnIxLU1VQ1VYV3VkTWdvRmxlMk5OWS10Wm9sOXF0SGNlTTFvSTE3SDRuSWpMRnZ3SWpVMEthN2Z2OG5VMnMzaWF5UUdqc2ZseXhVdWZPajd1Ukt0cnc2YWIyR2J3TW5aRVhmY1pkcV9EcWpkQ2lmUmhaTEZaVENN?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 06:21:19 GMT",
-      "sentiment_score": 0.5,
+      "title": "Dividen BMRI Rp18,20 Triliun, Kredit Tumbuh 15,3% hingga November 2026",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qV2VEV2ZxLWtqWi1palJxWUNhazNDQlgweEFYa3dCbWZJTWtwcmNoYms5RVN5eXhfX1JZLV9FZ3V2RkwxYllsTm9XcGtLemp6WnlhaHVhdS1abEFobHRvcGYtSC1Tdw?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 13:48:11 GMT",
+      "sentiment_score": 1.0,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "dividen"
+        "dividen",
+        "tumbuh"
       ]
     },
     {
-      "title": "Bank Mandiri Bagi Dividen Interim Kedua Tahun Buku 2026 Sekitar Rp12 Triliun",
-      "source": "pasardana.id",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUZoQWZEVDNzanpkZ0E4NVo2WTBBZWpkS2VaTlFxNXJBUm5ERF9icWJhUjRxX3Jic2I4Wlg4bXYwMXEtRjV0VFJvcVQtaFhpUkJQYUZhV2VMaXRyU0Q5WXhqYXZtMzZPdXdhZUVxTDhvaUNsZ2pvdXNIYjFZT0FSLWVXR3dDU01jSXAyaF82cFJ4OW11MGhEUV9JMktZN2JqYmhJQ2tSQnNUdU9uYXl2UXpBUQ?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 06:02:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Bank Mandiri (BMRI) Tebar Dividen Interim Rp 129 Per Saham, Cair 15 Januari 2027",
+      "title": "Dividen Bank Mandiri Naik 95 Persen, Bagaimana Kondisi Fundamental BMRI?",
       "source": "Kompas.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbkhDaHBJQ3Mwano0YUhhRVhwR2xpUHVUbUlQek5zOTdTYnhTRVVfckRmZ2hNVDFOQXZUd0R4SkpOc0ZqY2JJV0NqTXQzN2ZqeFcxMjhnV2xLeUdyT1F0TGkwMWstODRNM1NLUHdacGRlZUMxRVZWeUUwSTVTVWZMX292ak5LSVNLN1RxWEVvSjNkMmppVDdMTzRWYWVwX3R3YWg3M3lXRTZqb25VQUZMQ1NMUk90VFkyeFhOYkZ1NjJHY19fVFNv?oc=5",
-      "pub_date": "Fri, 18 Dec 2026 03:45:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY1h2dWFGYXowLUV1ZzR1c1FZWENkc3pyN1Z4UkZJa1FwSkxwZkNsdnFCbl8walA3UVRPN0IxSlV3WS1hY0ptOHg0V3BjYTJSR3dtQTRicUpFcjcyeHBSal9HWGhET3h5Z3JiS1RLdGxGRWMtZ2lMSkpLTFI0NkRaZENVNWxuTm93Tk43XzBublk0TEEtMGowSkhRa1pGSU1EVmVtX1gtRGpvWmluQ0xvYzlPWTVZQ2R6TXJRam13?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 08:17:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
         "dividen"
+      ]
+    },
+    {
+      "title": "Bank Mandiri (BMRI) Naikkan Dividen Interim 95%, Kinerja dan Kualitas Aset Terjaga",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0JRSF91T0dRYW1Xck03Wkd6NVR4Zi1rdkxZaEgzX2VXVlVzZXI0TUltS2k2MEtLd3NUNEZ5RzFBUlB4N2tTYnhoNDFnelBhLXVBdF9kby1iTlhRZFRWMEEwbm41ZWRmM2FnRFdkZ3huTXZIX2dGellUdGc4bkVYV2Z1Wlh2UU5WR2VGTkQzTW42RHM5TnRyQk9JUlktZk55T1ZzWGNKR0xjdG9oMXB4ZjJSSkzSAawBQVVfeXFMUE0tOHA1WDU0RGxmRVRYcjlqbEdiYVoza1NNNFVXUk9EVXhpTVlmc2JOdXJtQ2pHcUJmVDZ6cFZ2YUxacGpCb2xNSzFnZFVzUTFpR3NmR2EtV2VuM0M5SmhwVHhlSjY2VG16NlNmTUkwdFJNVE81R3VaanJLX3RwT0N0ekliMl9RU21IZFlfdzNiX0RCOTAweDE2Ukdyckx3UzBpWmpjMjJTSDUwTA?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 12:04:43 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Dirut Bank Mandiri (BMRI) Borong 302.200 Saham Senilai Rp1,18 Miliar",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUkyYjhJOWRNTERDMy1WcHFLSEhITlB0c2VqNF9MMFlKVlhjX3N0OHBLVXFlX1g3c1AydlpKdFZjX0tWS0o4VjVZTW5MMUdaQ09iOWxqaGFzUVViLTFyZWo5UUs5LUtnVGl6eWJJLWdQY2h5UUItMVBpX28tZ3lBWk9hZ2tmZTV3U0ViR1BCYy1KamdkcHR3VVNkX3VWUHpTY3c?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 02:42:39 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
       ]
     }
   ]

@@ -1,37 +1,56 @@
 {
   "ticker": "BBCA",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.5,
+  "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
-    "positif": 4,
+    "positif": 3,
     "negatif": 0,
-    "netral": 2,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5ckcwdmlHMWhyblJNQUxxc3Y4T3d2Wk9FQV9mMlY0OEhZa1dGcGJUbFdKZEJEWjdqNnVfR2M4Y0NTVWxINlZsVmQ0VnZnMmNJNmVTbzRSaGtLLUloZ2NpOFhHRHZzQQ?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 23:31:24 GMT",
-      "sentiment_score": 1.0,
+      "title": "Manuver Tajam di Saham BBCA, Aksi Borong Rp 1,7 Triliun",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHlyMzJBaHFrRF9taW4xNGxVVzdOd2F0cnZpeWVKZnVqY2hVN2xFcVFIaFNRUmNfb2hsblNtU0huOVVsNWFiUTM3aTFKYXdSbGYzU2lHdFo3WEVpYl9BTnJ5X0ZCQ0hqX0ZTdUVNQllwTDI3YjlJNlpBZTFabWh4a1dHTXJEcGpRZjhJbkkyR3I?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 13:54:43 GMT",
+      "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "borong",
-        "bullish"
+        "borong"
       ]
     },
     {
-      "title": "Asing Borong Saham BBCA Tiga Pekan Berturut-turut, Analis Prediksi Masih Bullish",
-      "source": "KONTAN",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHRRS01BUmxwbl9TWVJIWkhNa0sxbDBmUGNTa3U1WmZZM1hSRnBmV1FDUVFpbkF0cUVFQlFmS0g4TFVsbXNFMUlrMUplZmtVclE5Q0ZFalZkbUxUZk83NU9QaXhXODFtSXJudk0tQm9lRjJRRHBLUGwyUE1GZzNJZ2YxVC04cXh5TU1DWmZLaDlCcGFEby1BLUNkeU5yalZSSWZtV2V3Z05ocVNXeGRuRFN5Yw?oc=5",
-      "pub_date": "Tue, 22 Dec 2026 23:31:24 GMT",
-      "sentiment_score": 1.0,
+      "title": "Saham BBCA Diborong Asing Rp1,50 Triliun Sepanjang 1\u201323 Desember 2026",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QcU1VdWI5NnZBWkNQN2RzWUpfVzRQYUtvNXdzZHhJVzFpRFE2aTFsblRPUFJlOWluMW5yTEswZGljR01OcTNKcDlqd1pVb1NJZVM0cGVsZ3p2SUJpR1REWGtCQ05TOS1zNHlIUVd1X0tfbU9UUTNMWW1sbkM?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 02:50:35 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Asing Borong Saham BBCA dan BMRI, BBRI Justru Dilepas pada Sesi II Senin (28/12)",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHBRN09YTlgyazJyNE1vZTg0SjJsSmMtNExQZ1BKX2NrWDRGWTFtTkpzamNJaWNqeWxDcEptRUJFeEEyVEV0S09ubjE5b1FfVTNGYU5kVERzMUNKSmxBVjFZb2d1aTdKRjc0dzhTR0hEenl6czlEdm9aOUhCcjZsdEoyLU9CSHBILXZ5MllHQUF3V3ViNHhUVVh5OG5CdWhhd3c5ajFKaUNoQlV1MmltQ9IBqgFBVV95cUxPWDFLY1RySjJzRU02Y0hRd0pwMjdvb0ZIbTBoLWxUbjAxRjdaeXlnMDQ3NE1Cc2cxZWRtS1c0QXh5Q0thZDcyQzlKQTJqZGcxWUtwMG9XN2tPVExrd3ljM29qTml2aTBFM3FnVWJvR1lDLUhqWWNwTm5sOW8zN25LdUVLTmMyLU04TUpJVl9qTElKM29KbmhQY2VEdlk5Y09SU1I0dVNmMkVpUQ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 11:32:43 GMT",
+      "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
-        "borong",
-        "bullish"
+        "borong"
+      ]
+    },
+    {
+      "title": "Asing Net Buy BBCA, BMRI, dan BBRI pada Sesi I Senin (28/12), BBNI Catat Net Sell",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90WUlTMk5PNjJnZkZ1d2FJUkNvVkVCU0tlN1dxaHJLNEN0dDlBUFZkZUQzVjJ3aUdlQUd6V25PWWV1d3NZTi1PbUdXSjlPTXhrWXhmTlhFbWx3NGNoNGlDclh3OU5BZw?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 06:21:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "buy",
+        "sell"
       ]
     },
     {
@@ -46,30 +65,10 @@
       ]
     },
     {
-      "title": "Saham BBCA Melesat 6,70% ke Rp5.975, Jadi Penggerak Utama Pantulan IHSG",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZmRnN3k1bUFaX1NwNi1YSktUNnlZRVVxVDF5YlRRTkt4eDEwMUYwWEVMRjVWRkcwRlN2STN6YzFOV3RmdVNLVFdyZVhxYTBoSGhQYXcyLWlqU1RmcUJOOVpDVUdCWW9FOFVENnRkY0M0SG5VUmlENm12UQ?oc=5",
-      "pub_date": "Mon, 21 Dec 2026 03:03:45 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "melesat"
-      ]
-    },
-    {
-      "title": "BBCA Diburu pada Desember, Ada Saham Lain yang Diborong sepanjang 2026",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2dpOGdxYTdvUXptcU5WN2RsektMZHMtNHlkWTQ0aFBDTUtDMjBwNXRTZUs1TjZ3TVI0dDlWS05tODR4TXBEa1Z5TjNOQlBIdm45ekFMbGZpX0ZOMDRrSVVuaVBvLTdiRTZkRWp5V2tpeHBPdURxbE9pNUpnOGZtNHE4Z1lVVVJaMDhiQXlmMklMeU8xeG92eTFpdEk3YUNXY3BfTmFB?oc=5",
-      "pub_date": "Thu, 24 Dec 2026 23:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Lima Saham Ini Jadi Buruan Asing Jelang Libur Natal, BBCA Teratas",
-      "source": "KabarBursa.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3pXaDZSOXR0b3YzOHFvSTRoZHl2bWc3NUhUMGdCcWgtaUIzTngzcnE1YVdTQ3FFNi01QWk5R2V5aHNac19VZDdMUWRidnlJXzlycm4wdWJsVTlGc3lqY1pmUHQ1cHlscklzUmxDY3NTdk9XRC1DSjlRVW95ZDd0WjlsRnNyRWJFeFBIcEM5Y3ZGeGdSczJ4OXFyaHEyWHVyTGNiZHNueFQwdkk?oc=5",
-      "pub_date": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "title": "IHSG Loyo di Sesi I, Asing Malah Serok 10 Saham Ini",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVNfaEE3bjhrTjhDakh5YjFQb0RnOTFSV1BQZmY3dDdNRVVJa1pXcGlRTnhReDRyTi1PVy1tblduZ045Sk04UHBiekJtS3VWVkI5Qm5aVkJvcDBrUWl2S2VhaXQwSUpwcHB5Nndoc2g0SlFqMGNNNUF5MVFPRjFwdHkxM0Rvd1piX3BRWG1JcEFsaUhIbHZPdS1fR2xQLXNiUkJLRG1NaF9QNXZDM3FpQVp30gG3AUFVX3lxTE5rdTBkck0zd0ZqWkNPa19DbTNpSF85enpXSnp2U1VUa2tPVGdvX3F6ekpZc2lyMFV6XzA2NDBCSFMzUVpzYmZGbXFZZUR2ODRSVDIzZWRQTkpjMVVIb1ZzNGRXX0gycVRtRTkzN3JSNW5jN0kzRlNNV2ZtQzkzdnBvQTFXN1hOaGJod1Vuc0RSR2lKQS1menFzNzZIYksydnNUTXc4VzFTa0x6d2c5YVB4ejBfZUFiZw?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 06:17:11 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

@@ -4,12 +4,43 @@
   "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
-    "positif": 3,
-    "negatif": 0,
-    "netral": 3,
+    "positif": 4,
+    "negatif": 1,
+    "netral": 1,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Saham BBCA Diborong Asing Rp267 Miliar saat IHSG Melemah, Ditutup Naik 0,84% ke Rp6.000",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkQ4cm9DWm5QSUZpd3MyVXV1bGdnelpYVm5yT093SE45VG5JcDdfVmxpVFFhc2xPY0hUTWM0VUM5VnlwVkNuMmVKWVBSZDNJRFFmNDNHRXdJYXVneG5wVGpfT0FGcWNJZFc2OWhKWlgtZWl2NV9WSG5xQkptRzI2ZkZPOVNTZzR1TXpEeG1fNlUybEk?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 02:33:58 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "melemah"
+      ]
+    },
+    {
+      "title": "Kapitalisasi Pasar PT Bank Central Asia Tbk \u2013 IDX:BBCA",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IMWlzOGthMER4bDJWcllLbDFUZ0VjbnRRTW1WaDVlR19mbkRPWEJScEVZS2pZYUdnTEdlZ2pvWTR4OHRYbUhkTDJKb2poenpWbmFUU2lUVE56WU8zWDBxRjV0SHlPMU0xM1ZfYzlxY1hyYzJ2?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 14:49:39 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BBCA Masuk Daftar, Ini 3 Emiten yang Bagikan Dividen 4 Kali pada 2026",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1JfaXltekVOZWF1MUUzWnJ1SHF2Y3JrYVItT0FJWXpHcWVvd3cyYkNGR01ZYmRaMWF0dmJGSFlZSEljTi0ydWpLQWF4dXhVc2NMbXpBNUc0LUloTDRRZEFtc3NYemhJSmlrWGxObjBFY2NiazVIY1VMSlVlNGVJdkt1Sm5RVmdGZGZOblhVZ09jbm8wcGdCa041T28wa0hibkRlRkg4SFE?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 04:26:29 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
     {
       "title": "Manuver Tajam di Saham BBCA, Aksi Borong Rp 1,7 Triliun",
       "source": "investor.id",
@@ -19,38 +50,6 @@
       "sentiment_label": "POSITIF",
       "keywords": [
         "borong"
-      ]
-    },
-    {
-      "title": "Saham BBCA Diborong Asing Rp1,50 Triliun Sepanjang 1\u201323 Desember 2026",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QcU1VdWI5NnZBWkNQN2RzWUpfVzRQYUtvNXdzZHhJVzFpRFE2aTFsblRPUFJlOWluMW5yTEswZGljR01OcTNKcDlqd1pVb1NJZVM0cGVsZ3p2SUJpR1REWGtCQ05TOS1zNHlIUVd1X0tfbU9UUTNMWW1sbkM?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 02:50:35 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Asing Borong Saham BBCA dan BMRI, BBRI Justru Dilepas pada Sesi II Senin (28/12)",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHBRN09YTlgyazJyNE1vZTg0SjJsSmMtNExQZ1BKX2NrWDRGWTFtTkpzamNJaWNqeWxDcEptRUJFeEEyVEV0S09ubjE5b1FfVTNGYU5kVERzMUNKSmxBVjFZb2d1aTdKRjc0dzhTR0hEenl6czlEdm9aOUhCcjZsdEoyLU9CSHBILXZ5MllHQUF3V3ViNHhUVVh5OG5CdWhhd3c5ajFKaUNoQlV1MmltQ9IBqgFBVV95cUxPWDFLY1RySjJzRU02Y0hRd0pwMjdvb0ZIbTBoLWxUbjAxRjdaeXlnMDQ3NE1Cc2cxZWRtS1c0QXh5Q0thZDcyQzlKQTJqZGcxWUtwMG9XN2tPVExrd3ljM29qTml2aTBFM3FnVWJvR1lDLUhqWWNwTm5sOW8zN25LdUVLTmMyLU04TUpJVl9qTElKM29KbmhQY2VEdlk5Y09SU1I0dVNmMkVpUQ?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 11:32:43 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
-    },
-    {
-      "title": "Asing Net Buy BBCA, BMRI, dan BBRI pada Sesi I Senin (28/12), BBNI Catat Net Sell",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90WUlTMk5PNjJnZkZ1d2FJUkNvVkVCU0tlN1dxaHJLNEN0dDlBUFZkZUQzVjJ3aUdlQUd6V25PWWV1d3NZTi1PbUdXSjlPTXhrWXhmTlhFbWx3NGNoNGlDclh3OU5BZw?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 06:21:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "buy",
-        "sell"
       ]
     },
     {
@@ -65,13 +64,15 @@
       ]
     },
     {
-      "title": "IHSG Loyo di Sesi I, Asing Malah Serok 10 Saham Ini",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVNfaEE3bjhrTjhDakh5YjFQb0RnOTFSV1BQZmY3dDdNRVVJa1pXcGlRTnhReDRyTi1PVy1tblduZ045Sk04UHBiekJtS3VWVkI5Qm5aVkJvcDBrUWl2S2VhaXQwSUpwcHB5Nndoc2g0SlFqMGNNNUF5MVFPRjFwdHkxM0Rvd1piX3BRWG1JcEFsaUhIbHZPdS1fR2xQLXNiUkJLRG1NaF9QNXZDM3FpQVp30gG3AUFVX3lxTE5rdTBkck0zd0ZqWkNPa19DbTNpSF85enpXSnp2U1VUa2tPVGdvX3F6ekpZc2lyMFV6XzA2NDBCSFMzUVpzYmZGbXFZZUR2ODRSVDIzZWRQTkpjMVVIb1ZzNGRXX0gycVRtRTkzN3JSNW5jN0kzRlNNV2ZtQzkzdnBvQTFXN1hOaGJod1Vuc0RSR2lKQS1menFzNzZIYksydnNUTXc4VzFTa0x6d2c5YVB4ejBfZUFiZw?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 06:17:11 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Bank Central Asia (BBCA) Tebar Dividen Interim Rp4,31 Triliun",
+      "source": "BCA Sekuritas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHN2WWdjc1pfX0lUZkN3VWlfOWg4RnVrVWdHb2FmLXkyR0xSaFcwRmd2TEplbHRpa3d0ek9LWmY2WEk0aFIwVTFPZGpPVE1IeVlhWWxSMkNoZmJ6Q1E4c1NVb2lvMnhHcjR6c1NrT0g3YW1DOXVFenJpd0ctbW9PX2ZYMnZCRWFUTDJTakI0VEtFaUpXUGNaTlkxZVl5N1dBY3liMDFNR2NnUDJuNXhrR0RsQQ?oc=5",
+      "pub_date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
     }
   ]
 }

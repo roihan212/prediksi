@@ -1,63 +1,42 @@
 {
   "ticker": "BMRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.5,
+  "sentiment_score": 0.33,
   "status_color": "green",
   "distribution": {
     "positif": 5,
-    "negatif": 0,
-    "netral": 1,
+    "negatif": 1,
+    "netral": 0,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Bank Mandiri (BMRI) Tebar Dividen Interim Kedua, Potensi Kerek Prospek Saham - Bisnis.com",
-      "source": "Bisnis.com - Market",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2hudzJITkJZWFhib09oUnRSbkpMbGtFZXd6bV9EWWxYOC13TE1FUnp4ekRMbkkyV2R5SU8ycUo5ZG02Y0lVNVltOF81Y3p1YUhOYi00QWl2cG55MXlfbXE1b25UUktFSHBwbnJtczJrVHZoUTFJZUpOVTZoT2xIZl9acFlTUEFxY1FPbmRiaUpZMTlzU3F4eUxiTm51ZWJnbXQ1V1V0c2NySDVyNEZNZFFfcUk4OWdsUkNqcklfMXk?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 12:47:08 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Infovesta Nilai Fundamental Bank Mandiri Tetap Kuat",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV1ZSSk5ieXFvc3ZEQTNicW9YREFZVTAybExDai1OckdnZVpBQ3hGZmVjcEtqNXdPM1ZCQkpfcGtFZjZ4eS1rUmpsMzlydm5qX1R0b2JFY1JGUWlnMzBYN2pRVDZPOGlLLWRyM05FalhIcmN5NW9NTEJ1M2t3aE04U2JmTDZFcVNHcEtZSjRR?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 12:23:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Dividen BMRI Rp18,20 Triliun, Kredit Tumbuh 15,3% hingga November 2026",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qV2VEV2ZxLWtqWi1palJxWUNhazNDQlgweEFYa3dCbWZJTWtwcmNoYms5RVN5eXhfX1JZLV9FZ3V2RkwxYllsTm9XcGtLemp6WnlhaHVhdS1abEFobHRvcGYtSC1Tdw?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 13:48:11 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen",
-        "tumbuh"
-      ]
-    },
-    {
-      "title": "Dividen Bank Mandiri Naik 95 Persen, Bagaimana Kondisi Fundamental BMRI?",
-      "source": "Kompas.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY1h2dWFGYXowLUV1ZzR1c1FZWENkc3pyN1Z4UkZJa1FwSkxwZkNsdnFCbl8walA3UVRPN0IxSlV3WS1hY0ptOHg0V3BjYTJSR3dtQTRicUpFcjcyeHBSal9HWGhET3h5Z3JiS1RLdGxGRWMtZ2lMSkpLTFI0NkRaZENVNWxuTm93Tk43XzBublk0TEEtMGowSkhRa1pGSU1EVmVtX1gtRGpvWmluQ0xvYzlPWTVZQ2R6TXJRam13?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 08:17:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Bank Mandiri (BMRI) Naikkan Dividen Interim 95%, Kinerja dan Kualitas Aset Terjaga",
+      "title": "Cum Date Dividen Saham BMRI 30 Desember 2026, Cek Yield dan Kinerja Bank Mandiri",
       "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0JRSF91T0dRYW1Xck03Wkd6NVR4Zi1rdkxZaEgzX2VXVlVzZXI0TUltS2k2MEtLd3NUNEZ5RzFBUlB4N2tTYnhoNDFnelBhLXVBdF9kby1iTlhRZFRWMEEwbm41ZWRmM2FnRFdkZ3huTXZIX2dGellUdGc4bkVYV2Z1Wlh2UU5WR2VGTkQzTW42RHM5TnRyQk9JUlktZk55T1ZzWGNKR0xjdG9oMXB4ZjJSSkzSAawBQVVfeXFMUE0tOHA1WDU0RGxmRVRYcjlqbEdiYVoza1NNNFVXUk9EVXhpTVlmc2JOdXJtQ2pHcUJmVDZ6cFZ2YUxacGpCb2xNSzFnZFVzUTFpR3NmR2EtV2VuM0M5SmhwVHhlSjY2VG16NlNmTUkwdFJNVE81R3VaanJLX3RwT0N0ekliMl9RU21IZFlfdzNiX0RCOTAweDE2Ukdyckx3UzBpWmpjMjJTSDUwTA?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 12:04:43 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDZiOWpFME5weHI5TE1Md09kUWR0bkZRZzRnU2ZrX0pjcVB6eTY0TkVxbllzcDAzS1dBWGxGcXBvN2ZORm8wSmExZ3ZhNU5qQjB3SEFlY1NfNFJWYWVoc0stRVVjeFFkWG9NMEI3aTdKX1RyOEJQVzR4NWN1d3ZaU0xsVEdfWDdZVDlpRnp3NGM0bTZ6aWk5azU2NllYYVpRNWRfc3VteDRSa0k3N292ZEEyclhKd9IBrgFBVV95cUxQSmFjVElNOHVmVU5fQzZoc1Z5YlRMMEVZT2VzcEFadVQwYmV4ZVowYXVYNnN3aUJFV3NfcmtfVzJfdWhaWU13OF9WeGdRN0VUZV9IcWVmX0k3bHBPMkNSVEZ3VThoNktEY2JzTUk2VXlEaFFaeDhGa2tBUklwX1c1dUM5SExXcVV6WHdNWXA5OVVOZHBoWlh0VEJOTGE1a1ZudWtYM1FRbDVTRmFZeEE?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 23:35:24 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Cum Date Dividen Saham BMRI 30 Desember 2026, Cek Yield dan Kinerja Bank Mandiri",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CS01XRXhEMTE0WmR0Y1JVc19IVFRZb0ZXTTI0VDU5ZGQ2UXUwUjB5WWpTZzhrWDlRcmJvMEVmOHpCUGNZbDFDdWlvTmM5YWtRY1MtZ1loMV96RmpIb2VaNFAyQ1F2Zw?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 23:35:24 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Proyeksi Jatah Dividen Jumbo Lo Kheng Hong, Danantara, dan INA CS dari Saham BMRI",
+      "source": "Bisnis Indonesia Premium",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3N1MjFsOHQwbFRDUTFVZTdNZW5pTTJyd0Zxa2hqdXN3T0txcHI3U2Z6SW9rQ3BYclZ3aHp2anhJeWN4OFRjVTFFb3hxLXlZNEJTRk9oZl82ZWt1UFRZVXRSeGxJdlRBb3ZYYjk4Z2FxeUhqaVYyVkdvOGVaVFBtZVU3clJXVkFYNTQxRkxfRFRzdjlEc2JZSE5TVFpuMFNVTDZnZGc1VjZ6MExIbzU2LU5xUVUtUk1jWjFnZEJ0S3FZbjJzSndEek8zdHo?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 07:52:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -73,6 +52,28 @@
       "sentiment_label": "POSITIF",
       "keywords": [
         "borong"
+      ]
+    },
+    {
+      "title": "Pegang Saham BMRI? Siap-Siap Cum Date Dividen Sebentar Lagi, Cek Yield dan Jadwalnya - Sinar Harapan",
+      "source": "Sinar Harapan",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblBtNFV2X092TEU2YmVobFI0N1ZVZW9DVkRPNkNzamdFaV9qZk5PU2pyWTgtRmlLRFBVXzF4YVdjNGQycnVYcV9FNnJkWUtwZlJMMEgwQ2t0YmVRQ3NuRXYyTmVYOU9IcXRYaC00RE1naFdxdEZpMVprZng4TEU1N0s2TjlZTlNMRzNEREtEMUt5cnQ4TGJ4MFItRmFuT0FCbk1USWlhNDN6SnBNMUw1ZERLd1drRGxJMDZjNjhja1JGN1MtRmlPNVBn0gHPAUFVX3lxTE5KcW5aSVNScVFPeUcxZUVmYmhybFVEWm0xdURiVFVYN1hnRjltZ2t2dUowUkdFc3l1SUJWUXkyUDhOajJzNUdZa2RJenhpSWdOS0JndzZNZXptUlBEdGdRSE1CZ3lFMEREYkVrdWlIUllSZHdKRUF2RGNrb0RhQ3FmNDFlaGYyRWdGSUlXam9xTmJ4R0tGczJpUS11NWNITWlXQWlQMW9OZENIbTlLM1U3TGZxc1lrOFNydjBYcFVod0FiUmM4b1NCeUUwWl9uNA?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 03:15:34 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
+    },
+    {
+      "title": "Net Sell 2026 Rp 132 T, Ini Saham Paling Diobral dan Diborong Asing",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEpzdjd0UTQ2T0RTWTdqbW1vTUtVR19OM0p5QmxWRkh0TGs5X0c5ZV80SjY1NE5JTmRrem9IdkRRYkFsQkNIcVN4VWNyaXExUERZeFIwRTdSdWtIMWttdURWc2stdGpVUmNWLUJ5RzFkLTE4d0VLbUdNN1QzVHVWbmVCS25iQXRXdHRDZVVuYUI1VzZtZkFZR2xzV19fNW5ydHc?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 13:38:08 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "sell"
       ]
     }
   ]

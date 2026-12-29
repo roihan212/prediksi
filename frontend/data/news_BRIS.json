@@ -1,12 +1,12 @@
 {
   "ticker": "BRIS",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.25,
+  "sentiment_score": 0.17,
   "status_color": "green",
   "distribution": {
-    "positif": 2,
+    "positif": 1,
     "negatif": 0,
-    "netral": 4,
+    "netral": 5,
     "total_news": 6
   },
   "articles": [
@@ -24,6 +24,15 @@
       "source": "KONTAN",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVlYeUV1X1JObVktVDVqeXF1TWZYLTFRMW5PUXYtc2xiUnVVdUNaSk5JQ0t0YzVCYTlEWTdZNGNGNzJBMFNYZnJQTXhvUE5jUUJybHZKNDlFMHpmbnJsMGo5OUpFLWJaVmtOcEdsREo5bVgyeFJfTFlEbTBJMmc1SVJ2eG8wcl85WWU1dlhRRlJwNlYtMkRRa21OMUl1YTF3ZXhXSWlpNkxhRFFoeWN0ag?oc=5",
       "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Memahami Penghapusan BRIS dari Indeks Saham Syariah",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThELWJYTkJBbUlsbGJsSVhHdkFpTVhGQTBXZ3JMNVpuY215X2pPOHhMeGloUnhYZTVqM0o5cDhjZUcyVjJ4TUNVVVpGM0VNd3VGbC1EWGdUQ2V0anRtU2VyOUxVTWZZOUIzaHpVZEMxRk9zd2lTVmEtbk0tcEJuTFQ0MUluXzdJS09iSnoxcmNhUEpndVZLMFE2YjdOMURPV3BNWUpKNGtuckJJWDZtU0Jn?oc=5",
+      "pub_date": "Sat, 05 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -56,17 +65,6 @@
       "keywords": [
         "laba",
         "buy"
-      ]
-    },
-    {
-      "title": "Saham BSI Melesat 9,77%, Kompak dengan Mulai Masuknya Kembali Aliran Dana Asing",
-      "source": "Bank Syariah Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd2ZWRzRJUURQM0ItQ2RlX29kdU5BT25KWEtIMzlwcG0xRF9UWGY4dEI3eXJBMHBOTmFXNE1LSF9qekVObGhQMVZlWEpWbUwtR3JZRzlJUS1UbjNxR0xaeVdobWxnaVRsZ0JBYVJGVXpEMFUzSHVwZ0NvVHlyd1l0VXVSZm5rNmdQMGxCcnRXUjdROXp1Mjhja0RENzVrUzJvVFFUV2JuZXlfX1lua2M0MGkzNHVRLVY2RjY1aTF3?oc=5",
-      "pub_date": "Mon, 20 Jul 2026 03:09:04 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "melesat"
       ]
     }
   ]

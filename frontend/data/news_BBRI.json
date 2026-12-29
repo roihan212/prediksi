@@ -1,12 +1,12 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.25,
+  "sentiment_score": 0.17,
   "status_color": "green",
   "distribution": {
-    "positif": 3,
+    "positif": 2,
     "negatif": 0,
-    "netral": 3,
+    "netral": 4,
     "total_news": 6
   },
   "articles": [
@@ -15,6 +15,15 @@
       "source": "Ajaib",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWFZYVBQcE8xeXhfcFpZSm1TY2Q1ZjVvNDhPSWJrQk5XaVFJcnBBYlVyVjVKYkN3dE1nYmpDWlZKMVgtTDNCZUtsVWw1R1dOeUdnakVPX3lxbEd3VC1WdHlVejVRNHE0M0pDV2NnemNNWkRadi1NM2g2bkRXTnUzdWhRdzdBQQ?oc=5",
       "pub_date": "Mon, 28 Dec 2026 03:00:35 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Modal Asing Mengalir ke Saham BBRI",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RTE9kbXg1a25wR3g0VVNOTVRlMno0QkJHcF9EcmFQc0UzZ2VPSjBaaUJta3hFTGQ0bmoxcHZ6WXVDcmkyMGtTTjFZTm5ZQ0VCN0xRRDJuN1lqclJ0UktDVUVmVkJuM1RGN1poUkpvNXFCMkFIZ0ww?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 05:55:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -29,21 +38,22 @@
       "keywords": []
     },
     {
-      "title": "Asing Borong Saham BBCA dan BMRI, BBRI Justru Dilepas pada Sesi II Senin (28/12)",
+      "title": "Saham Big Banks Tertekan Sepanjang 2026, Valuasi Kian Menarik dengan Potensi Dividen",
       "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHBRN09YTlgyazJyNE1vZTg0SjJsSmMtNExQZ1BKX2NrWDRGWTFtTkpzamNJaWNqeWxDcEptRUJFeEEyVEV0S09ubjE5b1FfVTNGYU5kVERzMUNKSmxBVjFZb2d1aTdKRjc0dzhTR0hEenl6czlEdm9aOUhCcjZsdEoyLU9CSHBILXZ5MllHQUF3V3ViNHhUVVh5OG5CdWhhd3c5ajFKaUNoQlV1MmltQ9IBqgFBVV95cUxPWDFLY1RySjJzRU02Y0hRd0pwMjdvb0ZIbTBoLWxUbjAxRjdaeXlnMDQ3NE1Cc2cxZWRtS1c0QXh5Q0thZDcyQzlKQTJqZGcxWUtwMG9XN2tPVExrd3ljM29qTml2aTBFM3FnVWJvR1lDLUhqWWNwTm5sOW8zN25LdUVLTmMyLU04TUpJVl9qTElKM29KbmhQY2VEdlk5Y09SU1I0dVNmMkVpUQ?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 11:32:43 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHJZZk1DR3A3UWpZdjlIbzhNYmd1TG9Hd0lTc0s2WVp0QkdGaWZwd3JpM3NCVjJfTlZfWEVGTEhoandSc05DY2tkWlYtU3JzSUpRdEtlVlBWUjZOa2RTOVJrcUlOcVdKcV9zeFZrLXNHbTgzclA4ak5VM3pPU3lWWFp6LXpXdHFkeFpBakhIWnRTNGtyb1g1bUdhNFptUVVDYmJFb3R4VVVYU29hYjNuUmR4WGw1R2t5c1HSAbMBQVVfeXFMTTVMN2tGbE5UNk5OR1ZwcUcwX29wME1hYnAtVUdzTEZfbFplbkdleEh3ei12b015QVBJclZIa0dZZjU3TUpOVENXaVl6T0VaOElvSERMd094bXltR2lXLVJ6ajk0SVRySy1HVjJLdURudlVFY0c2N2tORzBrUVR6WVY1SDE3RGppdTVxZmtsNE9Fa1JmeC1fTkJRaXJFcVNxQ1VZZVRNM0FZcDU4eHZ3cUJLX3M?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 11:41:01 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
       "keywords": [
-        "borong"
+        "dividen",
+        "tertekan"
       ]
     },
     {
-      "title": "Berburu Dividen BBRI dan BMRI sebelum Tutup Tahun",
-      "source": "Lotus Andalan Sekuritas",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ1FJRUxuVkdoT1d1NnFLLUhacjBnSjZpcjhfSjdxTEh5NlVQMENOWDFrMGJmVlotb0RIdF9QZ3g1ZFhVX2RVd1RCTWk2MXdDRFQ5ZGVVMjhLWkFNMGFHWmUtQlNscGI5a3RqRmRwdjVOemJqVG5SWFFVWlhGYjFBU3IxTU1NTWxZbWZ6RE9yb1lSUQ?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 04:05:38 GMT",
+      "title": "BBRI & BMRI Tebar Dividen Interim, Ini Batas Akhir Beli Agar Kebagian",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDFtd3lFb2Vsc1NWbGM3VDRxMkNUTkZEMnhidU1IZk9leTVUY0VoMEt3YjFGQWQ4OHc3Q1BZMnRSTWZsZW1DM0VWcU5Db0ZId1R3OGVxTk45U2t2S0wzZG5IcWljaFlsdkxKMjlUcmNPYllQU1JPb3d1dnJrWExwV016ck9uRFpVWFFxNTJMOHJsNEVaZ18ybTVQaUpmOEwzMEpKUFZrWDBFRnZnT2daSkctSUdPYl9ZcmVCM2Z1TWVvM3dreXhj0gHMAUFVX3lxTE1lS0dPRklyZHNPZndYazlOQVFJWWpqMm42S0RsbmlVcU5nb1Z0NFlqNTlXYURIc2t6YXJfSGlZMTZUVjVqRnkxaWJqQTJEcmdGT1NVNEdtYUpSMS1tVHlkaFZKWEZnQVZFcXdYZV9rci1qRFB3U2NrTzJBMUR3bHBIMDhYMWE4X2xWTkxqQnl5NlJaNTZER0FLMWpzTnN2WFo5TTlVLV9iaHBYNHlMdXNtdnBWcVZneHNPWjBUUVcxSDdXcm8wM05ucVphUQ?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 01:45:41 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
@@ -60,15 +70,6 @@
       "keywords": [
         "dividen"
       ]
-    },
-    {
-      "title": "Dana Asing Kabur Rp1,8 T, Saham Bank dan Tambang Banyak Dilego",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnBRM0V0WElUYmx5SzhCVFV5dGNudEk4RUVRLVdtR2FOQnBhenZtMDJUajIxRFNIX1ptUnVHVUctZktSdzhSUzNRbjNzdDlTMm1obC1iUmotODNuX2JxT0NscjNvcXkzUjhRRnhpWDI1S3p0MVhjbTZDMVEyd043cGp4TENXU0gtOUhQLTZ0WVVrY1dWWjdKZWcxMzFwRXVGX29PYVY1UnVRRlFjM0lESTRPV2tZNjJYVHBXWHVFUdIBxAFBVV95cUxPVXM5VDNIdmxYV2p1dzBzSHVMRU9mWnJVbGhOQ1dENTJaeFlQaUh2eEpvb05WR21ndU1qTnRLdVhuUkJFLWF0dzNvOEg3LU9Nd1l2eF9jSFVrdFM2b29xMENMVDNvSUZPQmtOekk5NU9iZ0l0MjdEZDdsWmFkVEQxS1c3SzNBM1k2WVUxSGVpNjRwYUJXc0tJUG94SVl0a2Vab2YweXRfSGtONHJlWHYxaXBjYV8tMEtwSFkxVjRRQ2NMczZZ?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 00:50:43 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     }
   ]
 }

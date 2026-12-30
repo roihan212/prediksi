@@ -1,12 +1,12 @@
 {
   "ticker": "BBRI",
   "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
+  "sentiment_score": 0.25,
   "status_color": "green",
   "distribution": {
-    "positif": 2,
+    "positif": 3,
     "negatif": 0,
-    "netral": 4,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
@@ -20,13 +20,15 @@
       "keywords": []
     },
     {
-      "title": "Modal Asing Mengalir ke Saham BBRI",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RTE9kbXg1a25wR3g0VVNOTVRlMno0QkJHcF9EcmFQc0UzZ2VPSjBaaUJta3hFTGQ0bmoxcHZ6WXVDcmkyMGtTTjFZTm5ZQ0VCN0xRRDJuN1lqclJ0UktDVUVmVkJuM1RGN1poUkpvNXFCMkFIZ0ww?oc=5",
-      "pub_date": "Tue, 29 Dec 2026 05:55:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Para Pemegang Saham BBRI yang Bakal Kecipratan Dividen Jumbo Rp21 Triliun",
+      "source": "Bisnis Indonesia Premium",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS0gwNFZtVnpwTWdvX2tfNEF3c2lxQzYyMy14NUVBU3RsYkZaVEJxV29xcUZreDFtOVl5eWRPZDNOTThybjJCelo0VVpxVmo5bHQyVlNDRjFUc2d1YUViY2txcW1hYWJlczRZWG1ROWtSWmpVbURMcnNkTGU3cThXd250WG9DMHRpdEFTMlJwQ1JMdnRwQnZKZmc1WFdZV2hIMWVKYkVfZmF0NHdMcFNjUTlhOUszREwwekN4OFFLalQ1ZXBB?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 03:30:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
     },
     {
       "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya",
@@ -38,38 +40,35 @@
       "keywords": []
     },
     {
-      "title": "Saham Big Banks Tertekan Sepanjang 2026, Valuasi Kian Menarik dengan Potensi Dividen",
+      "title": "Asing Catat Net Buy Rp263 M di Sesi I, Saham Bank Jadi Buruan",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRlA0MkR0aVFRSEZ3cmJoa3M1c2p0OGdzMllGcm1UQWp5VjZSSW9pOWRabmlGUGZUS3M5LXlhcVdKay1HaHk0NVVrdElUVUtLTlJlVFhQRGlWaUZ1c3BOMnJWclFoLWpxNm5UaGRSa044UzQ3ZFpDb1FwLVR5ZWpOMlFoMGNPZl80TWtTcnJ3Z05kVHZCZG53amZzQUlJSHAtZkh3TUw2ZUN2ejBGRDJrNE4xQmJSVnN3SktwMkNRTdIBxAFBVV95cUxNZGI2VlBBZ2pKNWVvY2xWM1ZVTUF3bGYySC13RlFpaUo2WHhtOVNydktTTXJrVnpfUzA3cThCdU5rT2pzTmxFZGZxR2hIS0ExeGd0Rzh1bUZzbXY0VWREWmtiQUFXMEhDb0s5ZW5CZFYzRExRWlhJTmt0dWpRRlREQ3hDTTBXc0JpVlpLUnpkcXg0d3ZuVkROT1lwNDZEbmpVcDZja3lKcm5JWmxnOVhkdWZjcDQwMGpaU0Exc2tGcFlxSnM4?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 05:37:01 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buy"
+      ]
+    },
+    {
+      "title": "Asing Net Buy BBCA, BMRI, BBRI, dan BRIS Rp 960 Miliar pada Sesi II Rabu (30/12)",
       "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHJZZk1DR3A3UWpZdjlIbzhNYmd1TG9Hd0lTc0s2WVp0QkdGaWZwd3JpM3NCVjJfTlZfWEVGTEhoandSc05DY2tkWlYtU3JzSUpRdEtlVlBWUjZOa2RTOVJrcUlOcVdKcV9zeFZrLXNHbTgzclA4ak5VM3pPU3lWWFp6LXpXdHFkeFpBakhIWnRTNGtyb1g1bUdhNFptUVVDYmJFb3R4VVVYU29hYjNuUmR4WGw1R2t5c1HSAbMBQVVfeXFMTTVMN2tGbE5UNk5OR1ZwcUcwX29wME1hYnAtVUdzTEZfbFplbkdleEh3ei12b015QVBJclZIa0dZZjU3TUpOVENXaVl6T0VaOElvSERMd094bXltR2lXLVJ6ajk0SVRySy1HVjJLdURudlVFY0c2N2tORzBrUVR6WVY1SDE3RGppdTVxZmtsNE9Fa1JmeC1fTkJRaXJFcVNxQ1VZZVRNM0FZcDU4eHZ3cUJLX3M?oc=5",
-      "pub_date": "Tue, 29 Dec 2026 11:41:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGlpV1FaTVhrX2pubU03c3piU1hBY21zbTgxVEVLa2xoakRXeTd0dGpIcjFqNDM5ZUN3azdjVld4bjlNSGdjMzliaFMxX0NQbC1pdmptUzBvVFRWeS1XeVdxSDhiZXRfemprN3RGTk1oOVA2YkJjVFpXX3ptS21WMmxBUHU3cy1rZWdKd2I5a01CUVNyU0lJOW1DQm8tb2NJUThVWEcxaFZpLXYwanfSAacBQVVfeXFMTWtSeU02ZHF3R3gxZl9oU0pTcXVxaWgyaWZJTTR6SWFTRm55ZFZFQUI0dVBPVl9GV0RtWlgyZUlvMnNlUVh5VDR2ejZUcWlTcU50RE0tUjEyd050QzhhU1hZZ0VBZmQ5Zjg0NmNKdkpXMWNqbzlnMGZLUVdRbWZHZ0RBS0N5TkM4STRWZGdaend4NzZ4SkJ3RkRKVmJrV3ppQXNzbmdQOU0?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 11:22:01 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "buy"
+      ]
+    },
+    {
+      "title": "IHSG Hari Terakhir 2026, Saham AMMN jadi Bebani, BBRI Jadi Penopang di Tengah",
+      "source": "The Econopost",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWx3aHBPSmFBdkZxY1lZbkJOTzNpeHRnSGZUUlRINlJjMmZkRk5IVDhhZzBjWXRUR0U4NTlfVzNROElTMVVvMDJVcDBBLVA0cWtNclR6Y3hUWDJIVjczbmlEalR2OWliTVZzNnZnRi1FbUpTbWJiU3BMejhNTW1OWENyLUVTdklHcWdWb2Fabm95ZUtnRkdJa3JyM0swN3FuNGNoSlRQYy0?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 15:41:42 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
-      "keywords": [
-        "dividen",
-        "tertekan"
-      ]
-    },
-    {
-      "title": "BBRI & BMRI Tebar Dividen Interim, Ini Batas Akhir Beli Agar Kebagian",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDFtd3lFb2Vsc1NWbGM3VDRxMkNUTkZEMnhidU1IZk9leTVUY0VoMEt3YjFGQWQ4OHc3Q1BZMnRSTWZsZW1DM0VWcU5Db0ZId1R3OGVxTk45U2t2S0wzZG5IcWljaFlsdkxKMjlUcmNPYllQU1JPb3d1dnJrWExwV016ck9uRFpVWFFxNTJMOHJsNEVaZ18ybTVQaUpmOEwzMEpKUFZrWDBFRnZnT2daSkctSUdPYl9ZcmVCM2Z1TWVvM3dreXhj0gHMAUFVX3lxTE1lS0dPRklyZHNPZndYazlOQVFJWWpqMm42S0RsbmlVcU5nb1Z0NFlqNTlXYURIc2t6YXJfSGlZMTZUVjVqRnkxaWJqQTJEcmdGT1NVNEdtYUpSMS1tVHlkaFZKWEZnQVZFcXdYZV9rci1qRFB3U2NrTzJBMUR3bHBIMDhYMWE4X2xWTkxqQnl5NlJaNTZER0FLMWpzTnN2WFo5TTlVLV9iaHBYNHlMdXNtdnBWcVZneHNPWjBUUVcxSDdXcm8wM05ucVphUQ?oc=5",
-      "pub_date": "Tue, 29 Dec 2026 01:45:41 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
-    },
-    {
-      "title": "Rekomendasi Saham BRI (BBRI) usai Umumkan Dividen Rp21 T",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0RqRlVXM2dMRnlka1FNQzRZR1RvRDREUTJVV3BubS1SQTJ3NDJiSGIxTG84MmtKX1V6RnJaTGZpNHhUWEgtT2lueWdVdkpVNUU2c0JVRG9hclBDbm1HOW9xNlZ2U2dEOTd3WEhJN294MXhWbE1ycXd2ZlJEVWVFZEF2Nk5GY29FbjZDU19MRGFIUnVkZTJXeHA1bTB0LTVRWDIzNmtrMms2dw?oc=5",
-      "pub_date": "Fri, 25 Dec 2026 03:45:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "dividen"
-      ]
+      "keywords": []
     }
   ]
 }

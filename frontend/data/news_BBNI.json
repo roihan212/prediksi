@@ -1,26 +1,23 @@
 {
   "ticker": "BBNI",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.0,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 1,
+    "positif": 0,
     "negatif": 0,
-    "netral": 5,
+    "netral": 6,
     "total_news": 6
   },
   "articles": [
     {
-      "title": "Saham Big Banks Tertekan Sepanjang 2026, Valuasi Kian Menarik dengan Potensi Dividen",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHJZZk1DR3A3UWpZdjlIbzhNYmd1TG9Hd0lTc0s2WVp0QkdGaWZwd3JpM3NCVjJfTlZfWEVGTEhoandSc05DY2tkWlYtU3JzSUpRdEtlVlBWUjZOa2RTOVJrcUlOcVdKcV9zeFZrLXNHbTgzclA4ak5VM3pPU3lWWFp6LXpXdHFkeFpBakhIWnRTNGtyb1g1bUdhNFptUVVDYmJFb3R4VVVYU29hYjNuUmR4WGw1R2t5c1HSAbMBQVVfeXFMTTVMN2tGbE5UNk5OR1ZwcUcwX29wME1hYnAtVUdzTEZfbFplbkdleEh3ei12b015QVBJclZIa0dZZjU3TUpOVENXaVl6T0VaOElvSERMd094bXltR2lXLVJ6ajk0SVRySy1HVjJLdURudlVFY0c2N2tORzBrUVR6WVY1SDE3RGppdTVxZmtsNE9Fa1JmeC1fTkJRaXJFcVNxQ1VZZVRNM0FZcDU4eHZ3cUJLX3M?oc=5",
-      "pub_date": "Tue, 29 Dec 2026 11:41:01 GMT",
+      "title": "Rekomendasi Saham Hari Ini: BBNI, EXCL, ENRG & MYOR",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQVVIdWNoNGZzYzNEWVVUUzFIYm4tSHFkMnAwUGxLRHhHQnl4WG1zUHdab19pU1otZEVjZGxOQ2NJVVJ3QkxjTXJCeDV4ZkphN3FYWUY0aWNfYU9xM2RHWDMzV1Fjc2MyNEFveFNsYk9BVXY1RGdwa3V5MU1DMUNPZUJVZjRJWGNDaTJSdGRGRkhpRDVvUVM2cm5B?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 04:06:34 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
-      "keywords": [
-        "dividen",
-        "tertekan"
-      ]
+      "keywords": []
     },
     {
       "title": "BRI (BBRI) Jual 67% Saham BRI Danareksa Sekuritas ke BNI Senilai Rp770,5 Miliar",
@@ -30,6 +27,18 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "Asing Net Buy BBCA, BBRI, BMRI, dan BRIS pada Sesi I Rabu (30/12), BBNI Net Sell",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFhyNlBSZkhBbjlqWVBmalNUa20wMVNrZUNYMWJHNERGN3lTQWRkOUJGZi1jRnNVVWYwM3ZYbXprUHpFdDdURXhTTEpFak5VRlZsZ2dIdXQzdG53cjlLYW5KdlJ3S21LVFNGMDhUXy1lNmk2VF8xNTN4VDZib2pxZExmUE9aZ3dZUFU4QVBZRkxPbjF5Mm1mejZJc25hdm9CZk90VHA2YXlMXzBG0gGmAUFVX3lxTE0tMXVMUjQxUnBESWJfNWdONTBqSjB2TVRGTUtPOG5saEFJeXA5c2xfcER5WDlpVlhTdGQzZ3dYR3psTjVjVzVkQ0NLN0VyUFg3OTVPUDNTNHRJbjhwN1E1SHFTMXRST2pzeEVJVjZNb0pOeElfQ3E0eEJ5UzJxU05QUWlIYUxSaFZfaVVQR1ppeTRIbVktYi0tMVBDekVJbUxsMFJqNmc?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 06:40:17 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": [
+        "buy",
+        "sell"
+      ]
     },
     {
       "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya",
@@ -50,22 +59,10 @@
       "keywords": []
     },
     {
-      "title": "Laba Bersih BBNI Q3 2026 Naik 7%, Rekomendasi Tetap Buy, Target Harga Saham Rp4.650",
-      "source": "Bareksa.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWZMVlVraFlPY1VWRHRibkxReDBfOVpMcFEtOWVFbzNRenhGZlNuVXZ4enVackd6VXc3Qm1WZjktcG9hUWNzR1dyb1BLN21uSmlmYzcyVGdURUNwY3RCUkhUNk5fWHVpdHh0TTR1emlmWDZDMzI0aEd2dHI5ZGUtWXJxY3hfQ1BoS0liZzFKZkVhODFPMnBKTnotbFcycTcySFI4NmNfTDZWX3NVRmVoWWpqY2dQemhfSF9VbWlHX0tKY3Z6a2c?oc=5",
-      "pub_date": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "sentiment_score": 1.0,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "laba",
-        "buy"
-      ]
-    },
-    {
-      "title": "BBNI ambil alih 67% saham BRIDS, siapkan dana Rp770,5 miliar",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFFkUDY3aEpuT1EwNDk3bElseXNyMUlNRnNIZE81LW9ROGlMUVpscWV1aVJFS0p1Rm93T2JtUmdseUUydk5rSjZLSEJRVWthbzhHUzZxcWY2dWZZLWZhTXNyZlNJbnBMUmt2X2dRYnh4VmU5NU1memFYUGNHNTZiZlI2TTVDZDhXVER6TGJVVnNaNUU0QzZSWktZTDdTQWNGMEplaQ?oc=5",
-      "pub_date": "Wed, 23 Dec 2026 05:00:00 GMT",
+      "title": "IHSG Hari Terakhir 2026, Saham AMMN jadi Bebani, BBRI Jadi Penopang di Tengah",
+      "source": "The Econopost",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWx3aHBPSmFBdkZxY1lZbkJOTzNpeHRnSGZUUlRINlJjMmZkRk5IVDhhZzBjWXRUR0U4NTlfVzNROElTMVVvMDJVcDBBLVA0cWtNclR6Y3hUWDJIVjczbmlEalR2OWliTVZzNnZnRi1FbUpTbWJiU3BMejhNTW1OWENyLUVTdklHcWdWb2Fabm95ZUtnRkdJa3JyM0swN3FuNGNoSlRQYy0?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 15:41:42 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []

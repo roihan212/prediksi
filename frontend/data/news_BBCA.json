@@ -1,49 +1,40 @@
 {
   "ticker": "BBCA",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.17,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": 0.12,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 2,
-    "negatif": 0,
-    "netral": 4,
+    "positif": 3,
+    "negatif": 1,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Saham BBCA Diborong Asing Rp514,5 Miliar di Hari Terakhir Perdagangan 2026",
+      "source": "Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalR6bkEzNmlqeE5QdTZnRVNWN1J0c2F1UnZRTXY0N2dSb0g3OWlwWHVRWmJyYTJEQy13Ykt4MWRzWHFHWjlLRjVkNW1uQVNkVm5LTmJxSXJEaWZkVUpaZXdPWUg2LVUwMlRyMlNsTDd3alZheXB4azFNN003Mm9uVkZEMTNkNGZwcHIyT0hkeGdqOUVi?oc=5",
+      "pub_date": "Thu, 31 Dec 2026 07:21:52 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Investor asing lepas saham senilai Rp103,94 triliun, BBCA terbesar",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS19BVllUUjJIcHlUcUxYNXoxcTBNVE1lRENfdU1INmgzaWFPenRCQnBVTHQ3Y0xVc3ZsT2VKQ2FQSWxZZU5UM0lPZmt6eUk0QmQ4QU1SZDhzM3d2NDhxOGdESy1Tc3ZIblBrMlFDR0kzeTEzb0xRMWJ3TW16M2RLSHMtckdudXFzYmVRbnIzR2o1WVNOM3JOOTM2SDd5NVVwckpGNlN1WG01ZzFvX2c?oc=5",
+      "pub_date": "Thu, 31 Dec 2026 07:20:00 GMT",
+      "sentiment_score": -0.75,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "lepas saham"
+      ]
+    },
     {
       "title": "Kapitalisasi Pasar PT Bank Central Asia Tbk \u2013 IDX:BBCA",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IMWlzOGthMER4bDJWcllLbDFUZ0VjbnRRTW1WaDVlR19mbkRPWEJScEVZS2pZYUdnTEdlZ2pvWTR4OHRYbUhkTDJKb2poenpWbmFUU2lUVE56WU8zWDBxRjV0SHlPMU0xM1ZfYzlxY1hyYzJ2?oc=5",
       "pub_date": "Mon, 28 Dec 2026 14:49:39 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Asing Net Buy BBCA, BMRI, BBRI, dan BRIS Rp 960 Miliar pada Sesi II Rabu (30/12)",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGlpV1FaTVhrX2pubU03c3piU1hBY21zbTgxVEVLa2xoakRXeTd0dGpIcjFqNDM5ZUN3azdjVld4bjlNSGdjMzliaFMxX0NQbC1pdmptUzBvVFRWeS1XeVdxSDhiZXRfemprN3RGTk1oOVA2YkJjVFpXX3ptS21WMmxBUHU3cy1rZWdKd2I5a01CUVNyU0lJOW1DQm8tb2NJUThVWEcxaFZpLXYwanfSAacBQVVfeXFMTWtSeU02ZHF3R3gxZl9oU0pTcXVxaWgyaWZJTTR6SWFTRm55ZFZFQUI0dVBPVl9GV0RtWlgyZUlvMnNlUVh5VDR2ejZUcWlTcU50RE0tUjEyd050QzhhU1hZZ0VBZmQ5Zjg0NmNKdkpXMWNqbzlnMGZLUVdRbWZHZ0RBS0N5TkM4STRWZGdaend4NzZ4SkJ3RkRKVmJrV3ppQXNzbmdQOU0?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 11:22:01 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "buy"
-      ]
-    },
-    {
-      "title": "Saham BBCA Diborong Asing Rp1,50 Triliun Sepanjang 1\u201323 Desember 2026",
-      "source": "Ajaib",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QcU1VdWI5NnZBWkNQN2RzWUpfVzRQYUtvNXdzZHhJVzFpRFE2aTFsblRPUFJlOWluMW5yTEswZGljR01OcTNKcDlqd1pVb1NJZVM0cGVsZ3p2SUJpR1REWGtCQ05TOS1zNHlIUVd1X0tfbU9UUTNMWW1sbkM?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 02:50:35 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Genggaman Asing di Saham BBCA Kian Erat",
-      "source": "investor.id",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83NEZ2MXA3ck0tLTlFREE3Q05TNF9zZV9rWUh1TmZUQUZUZkRhVFJncnpXNGtxTzlucUpCeDlmMTlKZ2dwMFlvMzdoakx6VGJoRGstZ3c5bjhOWThkX1AtLUtHSlJ4WUs2eHgwSV9YWTE0NE5HdEQ3X3VPNTNOUQ?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 06:00:18 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -60,13 +51,26 @@
       ]
     },
     {
-      "title": "BBCA, BMRI, hingga ANTM, Deretan Pemicu IHSG Naik 0,61%",
+      "title": "Manuver Tajam di Saham BBCA, Aksi Borong Rp 1,7 Triliun",
+      "source": "investor.id",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHlyMzJBaHFrRF9taW4xNGxVVzdOd2F0cnZpeWVKZnVqY2hVN2xFcVFIaFNRUmNfb2hsblNtU0huOVVsNWFiUTM3aTFKYXdSbGYzU2lHdFo3WEVpYl9BTnJ5X0ZCQ0hqX0ZTdUVNQllwTDI3YjlJNlpBZTFabWh4a1dHTXJEcGpRZjhJbkkyR3I?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 13:54:43 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
+    },
+    {
+      "title": "Menutup 2026, Investor Asing Borong Saham RI Hampir Rp1 Triliun",
       "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHEwSzRGRllEQ1ZJWl9FVDRxeDA0bFRFTVY3NWJoUnlnbWRNVlZURUdmTW5nVGdhc0JmSmlSbFJtVWU0VnlFak9YbHNLTXhXN0FQQWFuMzM0NThHckdhWHg3MEdVb0tyUW9qZzVnbk50VElTeF9RNlRYYTV5bnU5OGVEam5TOUVqTWdWRm9EM3hEdkMzNHVsWVFmLWtPem5rOW10N2Fn?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 11:45:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQzBtY0dmcWRVNmlNbkdYdkFrSFMzNmlCd0FmVTktQUxNOW5ucnVIM0ViWmJZMUUyTlZncWpzOUxrb3lyVGQyQnJXQ2NlNFZfV25pc3E1VVFrTnJrRFYxeFNZaEVZUExqbkt5TkZfZFR3NWgzZE94dU9NVUdIOVpIYmNtaDBNNHE3M3k1QmU0TnlmenVvcGFpc2JQX01yLVBMRU9uSkF5Q0FDUS05MDdWcVItMHo?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 23:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "borong"
+      ]
     }
   ]
 }

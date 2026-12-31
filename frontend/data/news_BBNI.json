@@ -1,12 +1,12 @@
 {
   "ticker": "BBNI",
   "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.0,
+  "sentiment_score": -0.04,
   "status_color": "yellow",
   "distribution": {
-    "positif": 0,
-    "negatif": 0,
-    "netral": 6,
+    "positif": 1,
+    "negatif": 1,
+    "netral": 4,
     "total_news": 6
   },
   "articles": [
@@ -20,6 +20,17 @@
       "keywords": []
     },
     {
+      "title": "Investor asing lepas saham senilai Rp103,94 triliun, BBCA terbesar",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS19BVllUUjJIcHlUcUxYNXoxcTBNVE1lRENfdU1INmgzaWFPenRCQnBVTHQ3Y0xVc3ZsT2VKQ2FQSWxZZU5UM0lPZmt6eUk0QmQ4QU1SZDhzM3d2NDhxOGdESy1Tc3ZIblBrMlFDR0kzeTEzb0xRMWJ3TW16M2RLSHMtckdudXFzYmVRbnIzR2o1WVNOM3JOOTM2SDd5NVVwckpGNlN1WG01ZzFvX2c?oc=5",
+      "pub_date": "Thu, 31 Dec 2026 07:20:00 GMT",
+      "sentiment_score": -0.75,
+      "sentiment_label": "NEGATIF",
+      "keywords": [
+        "lepas saham"
+      ]
+    },
+    {
       "title": "BRI (BBRI) Jual 67% Saham BRI Danareksa Sekuritas ke BNI Senilai Rp770,5 Miliar",
       "source": "Ajaib",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWFZYVBQcE8xeXhfcFpZSm1TY2Q1ZjVvNDhPSWJrQk5XaVFJcnBBYlVyVjVKYkN3dE1nYmpDWlZKMVgtTDNCZUtsVWw1R1dOeUdnakVPX3lxbEd3VC1WdHlVejVRNHE0M0pDV2NnemNNWkRadi1NM2g2bkRXTnUzdWhRdzdBQQ?oc=5",
@@ -27,18 +38,6 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
-    },
-    {
-      "title": "Asing Net Buy BBCA, BBRI, BMRI, dan BRIS pada Sesi I Rabu (30/12), BBNI Net Sell",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFhyNlBSZkhBbjlqWVBmalNUa20wMVNrZUNYMWJHNERGN3lTQWRkOUJGZi1jRnNVVWYwM3ZYbXprUHpFdDdURXhTTEpFak5VRlZsZ2dIdXQzdG53cjlLYW5KdlJ3S21LVFNGMDhUXy1lNmk2VF8xNTN4VDZib2pxZExmUE9aZ3dZUFU4QVBZRkxPbjF5Mm1mejZJc25hdm9CZk90VHA2YXlMXzBG0gGmAUFVX3lxTE0tMXVMUjQxUnBESWJfNWdONTBqSjB2TVRGTUtPOG5saEFJeXA5c2xfcER5WDlpVlhTdGQzZ3dYR3psTjVjVzVkQ0NLN0VyUFg3OTVPUDNTNHRJbjhwN1E1SHFTMXRST2pzeEVJVjZNb0pOeElfQ3E0eEJ5UzJxU05QUWlIYUxSaFZfaVVQR1ppeTRIbVktYi0tMVBDekVJbUxsMFJqNmc?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 06:40:17 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": [
-        "buy",
-        "sell"
-      ]
     },
     {
       "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya",
@@ -50,22 +49,27 @@
       "keywords": []
     },
     {
-      "title": "Dana Asing Kabur Rp1,8 T, Saham Bank dan Tambang Banyak Dilego",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnBRM0V0WElUYmx5SzhCVFV5dGNudEk4RUVRLVdtR2FOQnBhenZtMDJUajIxRFNIX1ptUnVHVUctZktSdzhSUzNRbjNzdDlTMm1obC1iUmotODNuX2JxT0NscjNvcXkzUjhRRnhpWDI1S3p0MVhjbTZDMVEyd043cGp4TENXU0gtOUhQLTZ0WVVrY1dWWjdKZWcxMzFwRXVGX29PYVY1UnVRRlFjM0lESTRPV2tZNjJYVHBXWHVFUdIBxAFBVV95cUxPVXM5VDNIdmxYV2p1dzBzSHVMRU9mWnJVbGhOQ1dENTJaeFlQaUh2eEpvb05WR21ndU1qTnRLdVhuUkJFLWF0dzNvOEg3LU9Nd1l2eF9jSFVrdFM2b29xMENMVDNvSUZPQmtOekk5NU9iZ0l0MjdEZDdsWmFkVEQxS1c3SzNBM1k2WVUxSGVpNjRwYUJXc0tJUG94SVl0a2Vab2YweXRfSGtONHJlWHYxaXBjYV8tMEtwSFkxVjRRQ2NMczZZ?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 00:50:43 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Saham Big Bank Berpeluang Menguat pada 2027, Cek Rekomendasi BBRI, BBCA, BMRI, BBNI",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXp4OE9Eb2tnMmpiT2plUGUwbzFRNVg0M2NLTU9ENzRXcldaWGJuYVZmVDBZTHVFT2JBYkZlbFJobEp1OTZQR3pab0tnN0VqbE94MGVxbjFJbmVzMy03WDhhOUtSZHIxV0NUTmItaFhuT3V2d2NuMlh6V3ZqdVhLUnUyNm0zS3dtNGZncFhYZ2NaMFhCMnVyeGV1aHJmM0xsd096UnpOVzlKQWpjcVMyYmV0WEbSAa4BQVVfeXFMTk83cmdKSTBTb3RYMFJFMHl0ZUJNSmZ1b09sUDhIUFRPekVfWUl2ejBzcENlakc2dWRrRHZwRXlrX0dfSGw5MGFKQmZ5ekFkdGs5c1dHeE5KeG9SSWl2REVkQWExOXlIMkh6aTNDTFh3OUdMOFQxckYzUXJPaEV1T1hkV3d4MWdFR3VPR0JUR3ppX3dDaVhDTF9WQjk0UXNUVmZaNlh0bnhpNlIxNk5B?oc=5",
+      "pub_date": "Tue, 29 Dec 2026 23:06:44 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
+      ]
     },
     {
-      "title": "IHSG Hari Terakhir 2026, Saham AMMN jadi Bebani, BBRI Jadi Penopang di Tengah",
-      "source": "The Econopost",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWx3aHBPSmFBdkZxY1lZbkJOTzNpeHRnSGZUUlRINlJjMmZkRk5IVDhhZzBjWXRUR0U4NTlfVzNROElTMVVvMDJVcDBBLVA0cWtNclR6Y3hUWDJIVjczbmlEalR2OWliTVZzNnZnRi1FbUpTbWJiU3BMejhNTW1OWENyLUVTdklHcWdWb2Fabm95ZUtnRkdJa3JyM0swN3FuNGNoSlRQYy0?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 15:41:42 GMT",
+      "title": "IHSG Tutup 2026 Melesat, Big Banks Jadi Magnet Transaksi, BBNI Anjlok",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2R1c0dVS19uY1QtVnl0ZmNUX3ZKR1B0SmhsWWhLYW10VTkxRW9KUHpRM1lvUzF4djl4ZVJkMVd0VHY0QTJobFhteXZQSE9qdzdkX2pmZEpIV3RYSXNUMDA2RGJnVTlIQl9xSnk5VDB1WWtONzhvUmFpLWhhd1hDWnZxTjRGRkNDcmE0eDR1THVTV0JaWUNsbzZCbw?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 09:42:00 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
-      "keywords": []
+      "keywords": [
+        "melesat",
+        "anjlok"
+      ]
     }
   ]
 }

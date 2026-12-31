@@ -1,12 +1,12 @@
 {
   "ticker": "BBRI",
-  "overall_sentiment": "BULLISH / POSITIF",
-  "sentiment_score": 0.25,
-  "status_color": "green",
+  "overall_sentiment": "NETRAL / KONSOLIDASI",
+  "sentiment_score": -0.04,
+  "status_color": "yellow",
   "distribution": {
-    "positif": 3,
-    "negatif": 0,
-    "netral": 3,
+    "positif": 2,
+    "negatif": 2,
+    "netral": 2,
     "total_news": 6
   },
   "articles": [
@@ -40,35 +40,37 @@
       "keywords": []
     },
     {
-      "title": "Asing Catat Net Buy Rp263 M di Sesi I, Saham Bank Jadi Buruan",
-      "source": "CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRlA0MkR0aVFRSEZ3cmJoa3M1c2p0OGdzMllGcm1UQWp5VjZSSW9pOWRabmlGUGZUS3M5LXlhcVdKay1HaHk0NVVrdElUVUtLTlJlVFhQRGlWaUZ1c3BOMnJWclFoLWpxNm5UaGRSa044UzQ3ZFpDb1FwLVR5ZWpOMlFoMGNPZl80TWtTcnJ3Z05kVHZCZG53amZzQUlJSHAtZkh3TUw2ZUN2ejBGRDJrNE4xQmJSVnN3SktwMkNRTdIBxAFBVV95cUxNZGI2VlBBZ2pKNWVvY2xWM1ZVTUF3bGYySC13RlFpaUo2WHhtOVNydktTTXJrVnpfUzA3cThCdU5rT2pzTmxFZGZxR2hIS0ExeGd0Rzh1bUZzbXY0VWREWmtiQUFXMEhDb0s5ZW5CZFYzRExRWlhJTmt0dWpRRlREQ3hDTTBXc0JpVlpLUnpkcXg0d3ZuVkROT1lwNDZEbmpVcDZja3lKcm5JWmxnOVhkdWZjcDQwMGpaU0Exc2tGcFlxSnM4?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 05:37:01 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "title": "Asing Kabur Rp104,52 Triliun Sepanjang 2026, IHSG Anjlok 40,78%",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkdJUTBuZkx6ZkNLOW5hWjVRUEtjc2hscWtKai04OThDeml4VTl1M2hfd2tkakxkenl2Nko5OUhOUmt0RGNydDZLeVR3dUlTekRaSTVWbGpFUHFsWXAyMWVSZDNlZDdGV0JmcTF4M3RpeEMxMTF6MHppbldNNDc4d1hRZzJHVDBCM2FDN1UwSjBKdjFqalE?oc=5",
+      "pub_date": "Thu, 31 Dec 2026 09:08:00 GMT",
+      "sentiment_score": -0.5,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "buy"
+        "anjlok"
       ]
     },
     {
-      "title": "Asing Net Buy BBCA, BMRI, BBRI, dan BRIS Rp 960 Miliar pada Sesi II Rabu (30/12)",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGlpV1FaTVhrX2pubU03c3piU1hBY21zbTgxVEVLa2xoakRXeTd0dGpIcjFqNDM5ZUN3azdjVld4bjlNSGdjMzliaFMxX0NQbC1pdmptUzBvVFRWeS1XeVdxSDhiZXRfemprN3RGTk1oOVA2YkJjVFpXX3ptS21WMmxBUHU3cy1rZWdKd2I5a01CUVNyU0lJOW1DQm8tb2NJUThVWEcxaFZpLXYwanfSAacBQVVfeXFMTWtSeU02ZHF3R3gxZl9oU0pTcXVxaWgyaWZJTTR6SWFTRm55ZFZFQUI0dVBPVl9GV0RtWlgyZUlvMnNlUVh5VDR2ejZUcWlTcU50RE0tUjEyd050QzhhU1hZZ0VBZmQ5Zjg0NmNKdkpXMWNqbzlnMGZLUVdRbWZHZ0RBS0N5TkM4STRWZGdaend4NzZ4SkJ3RkRKVmJrV3ppQXNzbmdQOU0?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 11:22:01 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
+      "title": "Investor asing lepas saham senilai Rp103,94 triliun, BBCA terbesar",
+      "source": "IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS19BVllUUjJIcHlUcUxYNXoxcTBNVE1lRENfdU1INmgzaWFPenRCQnBVTHQ3Y0xVc3ZsT2VKQ2FQSWxZZU5UM0lPZmt6eUk0QmQ4QU1SZDhzM3d2NDhxOGdESy1Tc3ZIblBrMlFDR0kzeTEzb0xRMWJ3TW16M2RLSHMtckdudXFzYmVRbnIzR2o1WVNOM3JOOTM2SDd5NVVwckpGNlN1WG01ZzFvX2c?oc=5",
+      "pub_date": "Thu, 31 Dec 2026 07:20:00 GMT",
+      "sentiment_score": -0.75,
+      "sentiment_label": "NEGATIF",
       "keywords": [
-        "buy"
+        "lepas saham"
       ]
     },
     {
-      "title": "IHSG Hari Terakhir 2026, Saham AMMN jadi Bebani, BBRI Jadi Penopang di Tengah",
-      "source": "The Econopost",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWx3aHBPSmFBdkZxY1lZbkJOTzNpeHRnSGZUUlRINlJjMmZkRk5IVDhhZzBjWXRUR0U4NTlfVzNROElTMVVvMDJVcDBBLVA0cWtNclR6Y3hUWDJIVjczbmlEalR2OWliTVZzNnZnRi1FbUpTbWJiU3BMejhNTW1OWENyLUVTdklHcWdWb2Fabm95ZUtnRkdJa3JyM0swN3FuNGNoSlRQYy0?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 15:41:42 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
+      "title": "Dividen BRI Rp140 per Saham Cair 15 Januari 2027, Ini Batas Akhir Beli BBRI",
+      "source": "Ibukotakini",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUm02d2hRZmpjZC1NRVZBWWs3QVY0eVJRSWNsWjUwV1pKYWFLdS1qNGtoMjhZbmNJTU0ybWdmaktXN3BiNHJNWElMZXdxYzllcW1WVURlR0ItRlJLLW5hRzFlY0FHbi1yVC15MUVkMmlicmpRNEJFdnFMdG01UmNwTkpVOWVqa0REQ1lEOVByVm1hRmh6NGJ3UXpGeUlxMzNCXzJXME1UONIBpgFBVV95cUxQSGtHWmdhYU1DajRFVHdrVGFTZ3VvTGlSd0tqOHl5LVZtcjlXcGYtZUhYZWlhWjN3eU9mVXNPdk03TlpUWDEwdGpRUFZvcGZwN3hlLUd6anhFR052R1E5N215RmhFRmdUNmF4X0xKTUJVZi1iTHp2RFBmSTZPZ3lsT3k1c3kzNEJSbS1PbG5HNDk1RmlSOFIya1JxUmI5dm9hcWk5NEZB?oc=5",
+      "pub_date": "Sun, 27 Dec 2026 10:27:34 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "dividen"
+      ]
     }
   ]
 }

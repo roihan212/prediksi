@@ -1,15 +1,24 @@
 {
   "ticker": "BBCA",
   "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.12,
+  "sentiment_score": 0.04,
   "status_color": "yellow",
   "distribution": {
-    "positif": 3,
+    "positif": 2,
     "negatif": 1,
-    "netral": 2,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
+    {
+      "title": "Kapitalisasi Pasar PT Bank Central Asia Tbk \u2013 IDX:BBCA",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IMWlzOGthMER4bDJWcllLbDFUZ0VjbnRRTW1WaDVlR19mbkRPWEJScEVZS2pZYUdnTEdlZ2pvWTR4OHRYbUhkTDJKb2poenpWbmFUU2lUVE56WU8zWDBxRjV0SHlPMU0xM1ZfYzlxY1hyYzJ2?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 14:49:39 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
     {
       "title": "Saham BBCA Diborong Asing Rp514,5 Miliar di Hari Terakhir Perdagangan 2026",
       "source": "Ajaib",
@@ -29,15 +38,6 @@
       "keywords": [
         "lepas saham"
       ]
-    },
-    {
-      "title": "Kapitalisasi Pasar PT Bank Central Asia Tbk \u2013 IDX:BBCA",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IMWlzOGthMER4bDJWcllLbDFUZ0VjbnRRTW1WaDVlR19mbkRPWEJScEVZS2pZYUdnTEdlZ2pvWTR4OHRYbUhkTDJKb2poenpWbmFUU2lUVE56WU8zWDBxRjV0SHlPMU0xM1ZfYzlxY1hyYzJ2?oc=5",
-      "pub_date": "Mon, 28 Dec 2026 14:49:39 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
     },
     {
       "title": "BCA Perpanjang Pelaksanaan Pembelian Kembali (Buyback) Saham Lanjutan",
@@ -62,15 +62,13 @@
       ]
     },
     {
-      "title": "Menutup 2026, Investor Asing Borong Saham RI Hampir Rp1 Triliun",
-      "source": "Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQzBtY0dmcWRVNmlNbkdYdkFrSFMzNmlCd0FmVTktQUxNOW5ucnVIM0ViWmJZMUUyTlZncWpzOUxrb3lyVGQyQnJXQ2NlNFZfV25pc3E1VVFrTnJrRFYxeFNZaEVZUExqbkt5TkZfZFR3NWgzZE94dU9NVUdIOVpIYmNtaDBNNHE3M3k1QmU0TnlmenVvcGFpc2JQX01yLVBMRU9uSkF5Q0FDUS05MDdWcVItMHo?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 23:00:00 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "borong"
-      ]
+      "title": "Ditinggal Domestik tapi Diborong Asing Rp 2,17 Triliun, Saatnya Akumulasi Saham BBCA?",
+      "source": "KONTAN",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYi1nLU5YMHVPTHBkd29hZVZaTHpfT3dsMk44MlJ3d25GQXZPTG5iU25MMVNURWp2U3E3SFNTbGFNejRRNFRZeWlxM2hYb3B0T1NkQVg0eHBHZ3g4clUzY2VQMGZtVXZhdkdIRXZSUllOTVJ6Ui13U2sta3J3Q2hHWVlFZnpEYTJZWGpnR2U4RmFDUUEtVmpmbzA0S2s2VGdkYXdqM2NnZDZLaXV2NnZwVl9PajhWY2c?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     }
   ]
 }

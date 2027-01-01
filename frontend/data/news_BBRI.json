@@ -1,12 +1,12 @@
 {
   "ticker": "BBRI",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": -0.04,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.25,
+  "status_color": "green",
   "distribution": {
-    "positif": 2,
-    "negatif": 2,
-    "netral": 2,
+    "positif": 3,
+    "negatif": 0,
+    "netral": 3,
     "total_news": 6
   },
   "articles": [
@@ -40,36 +40,34 @@
       "keywords": []
     },
     {
-      "title": "Asing Kabur Rp104,52 Triliun Sepanjang 2026, IHSG Anjlok 40,78%",
-      "source": "Emitennews.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkdJUTBuZkx6ZkNLOW5hWjVRUEtjc2hscWtKai04OThDeml4VTl1M2hfd2tkakxkenl2Nko5OUhOUmt0RGNydDZLeVR3dUlTekRaSTVWbGpFUHFsWXAyMWVSZDNlZDdGV0JmcTF4M3RpeEMxMTF6MHppbldNNDc4d1hRZzJHVDBCM2FDN1UwSjBKdjFqalE?oc=5",
-      "pub_date": "Thu, 31 Dec 2026 09:08:00 GMT",
-      "sentiment_score": -0.5,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "anjlok"
-      ]
-    },
-    {
-      "title": "Investor asing lepas saham senilai Rp103,94 triliun, BBCA terbesar",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS19BVllUUjJIcHlUcUxYNXoxcTBNVE1lRENfdU1INmgzaWFPenRCQnBVTHQ3Y0xVc3ZsT2VKQ2FQSWxZZU5UM0lPZmt6eUk0QmQ4QU1SZDhzM3d2NDhxOGdESy1Tc3ZIblBrMlFDR0kzeTEzb0xRMWJ3TW16M2RLSHMtckdudXFzYmVRbnIzR2o1WVNOM3JOOTM2SDd5NVVwckpGNlN1WG01ZzFvX2c?oc=5",
-      "pub_date": "Thu, 31 Dec 2026 07:20:00 GMT",
-      "sentiment_score": -0.75,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "lepas saham"
-      ]
-    },
-    {
-      "title": "Dividen BRI Rp140 per Saham Cair 15 Januari 2027, Ini Batas Akhir Beli BBRI",
-      "source": "Ibukotakini",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUm02d2hRZmpjZC1NRVZBWWs3QVY0eVJRSWNsWjUwV1pKYWFLdS1qNGtoMjhZbmNJTU0ybWdmaktXN3BiNHJNWElMZXdxYzllcW1WVURlR0ItRlJLLW5hRzFlY0FHbi1yVC15MUVkMmlicmpRNEJFdnFMdG01UmNwTkpVOWVqa0REQ1lEOVByVm1hRmh6NGJ3UXpGeUlxMzNCXzJXME1UONIBpgFBVV95cUxQSGtHWmdhYU1DajRFVHdrVGFTZ3VvTGlSd0tqOHl5LVZtcjlXcGYtZUhYZWlhWjN3eU9mVXNPdk03TlpUWDEwdGpRUFZvcGZwN3hlLUd6anhFR052R1E5N215RmhFRmdUNmF4X0xKTUJVZi1iTHp2RFBmSTZPZ3lsT3k1c3kzNEJSbS1PbG5HNDk1RmlSOFIya1JxUmI5dm9hcWk5NEZB?oc=5",
-      "pub_date": "Sun, 27 Dec 2026 10:27:34 GMT",
+      "title": "BRI (BBRI) Bagi Dividen Interim Rp140 Per Saham, Cek Jadwalnya",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3F2NlE1SVBRbzlrYml2MGVOOE5Qc3BxXzZOQUF2ejJLTTBSbDM3YW5DRng1RzlINDZrUmZRRklOZVVxS1FyZDVhWi1Yc015TVZtTUU5a3R4cXlYOGplemZwaFV0dXpjSlBZUmN2WkFEVmlWUXZHeWZzTUU1UFdncTl0MldwYm02WG9HWjYyV0xFT1JuYU1KT3hremNhWEZROF9CbVhGMXFDVUEydkpCcGhGRGF2UGlUdFNacUpWLVTSAcYBQVVfeXFMTVBDLXVjRHlJcjNHMzRVSHhLMXE0Z0JXN2ZvWW9vS2tNRUllYjVyYS1ob0t5V1hmaGdnXzVSM0xHVjBfUjFrMnJSZXNVQUpyNkZnQnY1MnBoM1Zyc1hMMmZYeEpzUjZ6MWV2SXBjZkFjUktaUy1hNTF2TEVLeHB0aWhLdEd4bnNLbzJVUUJJM003NUpJU3NSd2N2SlRpWlRQV25BTFd6aERYOThkWDNMOTVJYTdWdmtwcFg4NnJWOEd0bUVWUDh3?oc=5",
+      "pub_date": "Fri, 18 Dec 2026 08:00:00 GMT",
       "sentiment_score": 0.5,
       "sentiment_label": "POSITIF",
       "keywords": [
         "dividen"
+      ]
+    },
+    {
+      "title": "Rupiah Bebani IHSG, Serok Saham BBRI, UNVR, dan ICBP",
+      "source": "Emitennews.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanBDejJQM2tobU9VUjlVUlZTazJQRUVQbHN0SHVKTlNUZVlqNEtMbXAwTkl6LUd6UjBTVnZaSVFlRGVLSlBSNWoxRDlvZ05kSHlTWFRWNklJcklpRmdBUmpDWjdYTFlfVWU2ckVobHdiMEVHMlA0bks4WGxuRlpfWjBwNA?oc=5",
+      "pub_date": "Wed, 30 Dec 2026 01:45:00 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "BRI Konsisten Tumbuhkan Fundamental Terus Menguat di Usia ke 131 Tahun",
+      "source": "Pasardana",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmNtaEtuR3RjLVhISGYwS05OR25Kb2UwZkJmcUxodUMxZVItRWtMQkxPRUVucndBb043Qlh1dWFvV2dIRUs0TkJXRnptZUxqQ2FMRmRwV00tbkZSY1FTY21hQ0RraWp0bDE3blBkN2k1b3p1ZDJuUnFuTVc0RE9IQU9JdUpiMFRTTHkwSTIzSmVDcWpaNXQzWS1iNTdoUkRoSUVzR3dhV3NsQQ?oc=5",
+      "pub_date": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "sentiment_score": 0.5,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "menguat"
       ]
     }
   ]

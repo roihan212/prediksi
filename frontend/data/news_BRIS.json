@@ -1,8 +1,8 @@
 {
   "ticker": "BRIS",
-  "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": 0.08,
-  "status_color": "yellow",
+  "overall_sentiment": "BULLISH / POSITIF",
+  "sentiment_score": 0.17,
+  "status_color": "green",
   "distribution": {
     "positif": 1,
     "negatif": 0,
@@ -20,15 +20,13 @@
       "keywords": []
     },
     {
-      "title": "Asing Net Buy BBCA, BMRI, BBRI, dan BRIS Rp 960 Miliar pada Sesi II Rabu (30/12)",
+      "title": "Prospek Saham BUMN 2027: Ini Sektor dan Saham yang Layak Dicermati",
       "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGlpV1FaTVhrX2pubU03c3piU1hBY21zbTgxVEVLa2xoakRXeTd0dGpIcjFqNDM5ZUN3azdjVld4bjlNSGdjMzliaFMxX0NQbC1pdmptUzBvVFRWeS1XeVdxSDhiZXRfemprN3RGTk1oOVA2YkJjVFpXX3ptS21WMmxBUHU3cy1rZWdKd2I5a01CUVNyU0lJOW1DQm8tb2NJUThVWEcxaFZpLXYwanfSAacBQVVfeXFMTWtSeU02ZHF3R3gxZl9oU0pTcXVxaWgyaWZJTTR6SWFTRm55ZFZFQUI0dVBPVl9GV0RtWlgyZUlvMnNlUVh5VDR2ejZUcWlTcU50RE0tUjEyd050QzhhU1hZZ0VBZmQ5Zjg0NmNKdkpXMWNqbzlnMGZLUVdRbWZHZ0RBS0N5TkM4STRWZGdaend4NzZ4SkJ3RkRKVmJrV3ppQXNzbmdQOU0?oc=5",
-      "pub_date": "Wed, 30 Dec 2026 11:22:01 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "buy"
-      ]
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NEdkdraHFyLVdSQXFtdkIzNlVEcWZzX1FfU3QyMWNVVnNrYkh3aF9Vd2k2R1NoNlY3ZmphanY3Y0pZMkFvS1V1UjdQRVJ1V21LN1NLNE5vRDJMdkxBbVBWSWtGR0xiWkFpNFM1VXN5aXFzbEJmMVVvdDJOcVdlWndoYVN6bklEX2RtSVFpbXJKTG1WYl9nSV95Rk1wTmtEV1FB?oc=5",
+      "pub_date": "Fri, 01 Jan 2027 06:52:46 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     },
     {
       "title": "BEI Keluarkan BRIS dari Lima Indeks Saham Syariah",
@@ -49,22 +47,25 @@
       "keywords": []
     },
     {
-      "title": "Saham BRIS Menarik Dicermati di Tengah Tantangan Likuiditas Perbankan",
-      "source": "TopBusiness.id",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenVlR2NMNnliQmNrdGswRkNCNk9TQTA5T2ZpZDJfSFo3SzU0ZlBTSEQ0OGhfUU1XWDRROXFYdnRvc24wSXhtel9Qa3poR1prVFFCckt0enhBcFpKWG9CVm12cmJBbTMyck9yUzlYWlVIQTBZeW1BSENkcGVZYkJ3ZGRZdmJENmhYbFBfSVJqeGxLcG9pRFpYZ1RyQVREbmRRLVo2Ym4yYWpfRDNH?oc=5",
-      "pub_date": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NETRAL",
-      "keywords": []
-    },
-    {
-      "title": "Proyeksi BRIS \u2014 Target Harga untuk 2027",
+      "title": "Proyeksi BRIS \u2014 Target Harga untuk 2028",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQ0xtU1JSV2xtRWc1MWhPLWMwVndlV05JZVBZLWF1RG1RS09oVXRVYUpGWHd2dmdsZkJBZHpmT3NESkZkZmJwNW9qdUZZOFdTbUNtX3BhNE1qT0NmNHJlTm5GSjU2Yjhfemo2bXMzOHQ5VE1Y?oc=5",
       "pub_date": "Thu, 25 Jun 2026 12:52:03 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
+    },
+    {
+      "title": "Laba BRIS Naik 10%, Rekomendasi Buy Target Harga Rp2.450",
+      "source": "Bareksa.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmtFNFJUSzMtOEl2WE9NVFpHSVFabmpueHNRLVQtajlvS2RWendSS1ctaFV0TFBoaXdORkVVdmk1eEhqRXlHcGJOMzJVLVNoTTFYWGJ5Q1h1czh5a1hxMzFHcFVJQlk3elJsTGZBcWhJR1NNTDZyS25vNHhBc0VKNlFPdVZxWVlUQlJaRjNzbXduYVA2NWplRnJGSFZZVWRzeTVz?oc=5",
+      "pub_date": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "sentiment_score": 1.0,
+      "sentiment_label": "POSITIF",
+      "keywords": [
+        "laba",
+        "buy"
+      ]
     }
   ]
 }

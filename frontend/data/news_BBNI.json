@@ -1,12 +1,12 @@
 {
   "ticker": "BBNI",
   "overall_sentiment": "NETRAL / KONSOLIDASI",
-  "sentiment_score": -0.04,
+  "sentiment_score": 0.0,
   "status_color": "yellow",
   "distribution": {
-    "positif": 1,
-    "negatif": 1,
-    "netral": 4,
+    "positif": 0,
+    "negatif": 0,
+    "netral": 6,
     "total_news": 6
   },
   "articles": [
@@ -20,21 +20,19 @@
       "keywords": []
     },
     {
-      "title": "Investor asing lepas saham senilai Rp103,94 triliun, BBCA terbesar",
-      "source": "IDNFinancials",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS19BVllUUjJIcHlUcUxYNXoxcTBNVE1lRENfdU1INmgzaWFPenRCQnBVTHQ3Y0xVc3ZsT2VKQ2FQSWxZZU5UM0lPZmt6eUk0QmQ4QU1SZDhzM3d2NDhxOGdESy1Tc3ZIblBrMlFDR0kzeTEzb0xRMWJ3TW16M2RLSHMtckdudXFzYmVRbnIzR2o1WVNOM3JOOTM2SDd5NVVwckpGNlN1WG01ZzFvX2c?oc=5",
-      "pub_date": "Thu, 31 Dec 2026 07:20:00 GMT",
-      "sentiment_score": -0.75,
-      "sentiment_label": "NEGATIF",
-      "keywords": [
-        "lepas saham"
-      ]
-    },
-    {
       "title": "BRI (BBRI) Jual 67% Saham BRI Danareksa Sekuritas ke BNI Senilai Rp770,5 Miliar",
       "source": "Ajaib",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWFZYVBQcE8xeXhfcFpZSm1TY2Q1ZjVvNDhPSWJrQk5XaVFJcnBBYlVyVjVKYkN3dE1nYmpDWlZKMVgtTDNCZUtsVWw1R1dOeUdnakVPX3lxbEd3VC1WdHlVejVRNHE0M0pDV2NnemNNWkRadi1NM2g2bkRXTnUzdWhRdzdBQQ?oc=5",
       "pub_date": "Mon, 28 Dec 2026 03:00:35 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
+    },
+    {
+      "title": "Prospek Saham BUMN 2027: Ini Sektor dan Saham yang Layak Dicermati",
+      "source": "kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NEdkdraHFyLVdSQXFtdkIzNlVEcWZzX1FfU3QyMWNVVnNrYkh3aF9Vd2k2R1NoNlY3ZmphanY3Y0pZMkFvS1V1UjdQRVJ1V21LN1NLNE5vRDJMdkxBbVBWSWtGR0xiWkFpNFM1VXN5aXFzbEJmMVVvdDJOcVdlWndoYVN6bklEX2RtSVFpbXJKTG1WYl9nSV95Rk1wTmtEV1FB?oc=5",
+      "pub_date": "Fri, 01 Jan 2027 06:52:46 GMT",
       "sentiment_score": 0.0,
       "sentiment_label": "NETRAL",
       "keywords": []
@@ -49,17 +47,6 @@
       "keywords": []
     },
     {
-      "title": "Saham Big Bank Berpeluang Menguat pada 2027, Cek Rekomendasi BBRI, BBCA, BMRI, BBNI",
-      "source": "kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXp4OE9Eb2tnMmpiT2plUGUwbzFRNVg0M2NLTU9ENzRXcldaWGJuYVZmVDBZTHVFT2JBYkZlbFJobEp1OTZQR3pab0tnN0VqbE94MGVxbjFJbmVzMy03WDhhOUtSZHIxV0NUTmItaFhuT3V2d2NuMlh6V3ZqdVhLUnUyNm0zS3dtNGZncFhYZ2NaMFhCMnVyeGV1aHJmM0xsd096UnpOVzlKQWpjcVMyYmV0WEbSAa4BQVVfeXFMTk83cmdKSTBTb3RYMFJFMHl0ZUJNSmZ1b09sUDhIUFRPekVfWUl2ejBzcENlakc2dWRrRHZwRXlrX0dfSGw5MGFKQmZ5ekFkdGs5c1dHeE5KeG9SSWl2REVkQWExOXlIMkh6aTNDTFh3OUdMOFQxckYzUXJPaEV1T1hkV3d4MWdFR3VPR0JUR3ppX3dDaVhDTF9WQjk0UXNUVmZaNlh0bnhpNlIxNk5B?oc=5",
-      "pub_date": "Tue, 29 Dec 2026 23:06:44 GMT",
-      "sentiment_score": 0.5,
-      "sentiment_label": "POSITIF",
-      "keywords": [
-        "menguat"
-      ]
-    },
-    {
       "title": "IHSG Tutup 2026 Melesat, Big Banks Jadi Magnet Transaksi, BBNI Anjlok",
       "source": "Emitennews.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2R1c0dVS19uY1QtVnl0ZmNUX3ZKR1B0SmhsWWhLYW10VTkxRW9KUHpRM1lvUzF4djl4ZVJkMVd0VHY0QTJobFhteXZQSE9qdzdkX2pmZEpIV3RYSXNUMDA2RGJnVTlIQl9xSnk5VDB1WWtONzhvUmFpLWhhd1hDWnZxTjRGRkNDcmE0eDR1THVTV0JaWUNsbzZCbw?oc=5",
@@ -70,6 +57,15 @@
         "melesat",
         "anjlok"
       ]
+    },
+    {
+      "title": "Dana Asing Kabur Rp1,8 T, Saham Bank dan Tambang Banyak Dilego",
+      "source": "CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnBRM0V0WElUYmx5SzhCVFV5dGNudEk4RUVRLVdtR2FOQnBhenZtMDJUajIxRFNIX1ptUnVHVUctZktSdzhSUzNRbjNzdDlTMm1obC1iUmotODNuX2JxT0NscjNvcXkzUjhRRnhpWDI1S3p0MVhjbTZDMVEyd043cGp4TENXU0gtOUhQLTZ0WVVrY1dWWjdKZWcxMzFwRXVGX29PYVY1UnVRRlFjM0lESTRPV2tZNjJYVHBXWHVFUdIBxAFBVV95cUxPVXM5VDNIdmxYV2p1dzBzSHVMRU9mWnJVbGhOQ1dENTJaeFlQaUh2eEpvb05WR21ndU1qTnRLdVhuUkJFLWF0dzNvOEg3LU9Nd1l2eF9jSFVrdFM2b29xMENMVDNvSUZPQmtOekk5NU9iZ0l0MjdEZDdsWmFkVEQxS1c3SzNBM1k2WVUxSGVpNjRwYUJXc0tJUG94SVl0a2Vab2YweXRfSGtONHJlWHYxaXBjYV8tMEtwSFkxVjRRQ2NMczZZ?oc=5",
+      "pub_date": "Mon, 28 Dec 2026 00:50:43 GMT",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NETRAL",
+      "keywords": []
     }
   ]
 }
